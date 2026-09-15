@@ -12,7 +12,7 @@ Assumptions: all origins and destinations are OSU location.
 Tools: Java desktop application, Swing interface, visual map/route display.
 
 ## Represent
-Instructions on the map.
+
 
 ## Plan
 ### Step 1: Data gathering: campus building locations, CABS stops, coordinates, CABS routes and order of stops along each route.
@@ -33,9 +33,9 @@ Instructions on the map.
   Find Route button
   Directions panel
   Map panel
-### Step 4: Test with real campus trips
 
 ## Implement
-Swing Java
+Build the navigation logic in Java first, then create the desktop interface using Swing, followed by the visual map display
 
 ## Evaluate
+Test multiple real OSU trips and verify that the suggested stop, bus route, destination stop, walking segments, and walking-vs-CABS recommendation are reasonable
