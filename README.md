@@ -12,13 +12,14 @@ Assumptions: all origins and destinations are OSU location.
 Tools: Java desktop application, Swing interface, visual map/route display.
 
 ## Represent
+<img width="7760" height="4400" alt="image" src="https://github.com/user-attachments/assets/b5fba5be-700f-4a02-b8a0-b0cd38305c6e" />
 
 
 ## Plan
 ### Step 1: Data gathering: campus building locations, CABS stops, coordinates, CABS routes and order of stops along each route.
 ### Step 2: Build navigation logic without graphic, something like:
   ```
-  Origin: Torres House
+  Origin: Houston House
   Destination: Agricultural Administration
   
   Route:
