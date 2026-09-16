@@ -12,7 +12,7 @@ Assumptions: all origins and destinations are OSU location.
 Tools: Java desktop application, Swing interface, visual map/route display.
 
 ## Represent
-<img width="7760" height="4400" alt="image" src="https://github.com/user-attachments/assets/b5fba5be-700f-4a02-b8a0-b0cd38305c6e" />
+![Route Sketch](RouteSketch.png)
 
 
 ## Plan
