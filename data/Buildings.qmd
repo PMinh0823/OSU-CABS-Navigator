@@ -1,0 +1,98 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis version="3.44.14-Solothurn">
+  <identifier>Buildings</identifier>
+  <parentidentifier></parentidentifier>
+  <language>ENG</language>
+  <type>dataset</type>
+  <title>Buildings</title>
+  <abstract>This feature class represents general building bounds of current standing structures. Buildings are defined as places that people gather for work or places where people live. This layer gives the user a broader idea of where a building might be with respect to other buildings. Details for each polygon feature can be found in the attribute table of this layer.
+OSU-owned buildings are represented in this layer during their construction. Demolished buildings (deleted features) are removed and placed in an archive/demo layer for historic record. 
+This layer contributes to the OSU basemap topology. This is a highly prioritized dataset. Accuracy varies across the dataset. 
+Important Attribute Fields
+Building Number: The unique building ID number assigned by OSU.
+Building Name: The full name for a building or the building address if not named by other means.
+Link: A static URL link to the building's image page on the OSU website.
+Name (#): The building name concatenated with the building number.
+Address: The street address of the building. This data is copied from the Address Point layer.
+City: The city the building is located in. This data is copied from the Address Point layer.
+State: The state the building is located in. This data is copied from the Address Point layer.
+Zip: The 5- or 9-digit zip code the building is located in. This data is copied from the Address Point layer.
+County: The county the building is located in. This data is copied from the Address Point layer.
+Gross Area: The entire area of the building's interior (all floors). This data is pulled from the Space Information and Management System (SIMS).
+Campus: The campus the building is located on. This field is domain restricted.
+Owner: The ownership of the building. This field is domain restricted.
+Region: The subsection of the campus that the building is located in. This field is not domain restricted.
+Zone: The subsection of the region that the building is located in. This field is not domain restricted.
+Status: The current construction/demolition progress status. This field is domain restricted.
+Maintenance: The department responsible for maintenance of the building. This field is domain restricted.
+Institution Type: The primary usage of the building. This field is domain restricted.
+Framework District: The name of the framework district of the building. This field is domain restricted.
+LEEDCert: The sustainability certification and details of the building. Currently unused; for future development.
+Campus Map: The name to be displayed for the building on the campus map. This may not be the full/actual name of the building. Common names or abbreviations may be used. This field is used for labeling the building differently than the full name. This field is not domain restricted.
+
+This feature class contains the buildings of The Ohio State University (OSU) represented as polygons. This data is maintained for building footprints (or "roofprints" in some cases) of OSU-owned and neighboring buildings that create a "building buffer" around OSU assets (low priority). This data is updated periodically. This layer was digitized from computer-aided design (CAD) drawing files and aerial imagery. For more information, contact Facilities Information and Technology Services (FITS).</abstract>
+  <keywords vocabulary="Search keys">
+    <keyword>OSU</keyword>
+    <keyword>building</keyword>
+    <keyword>footprints</keyword>
+    <keyword>building names</keyword>
+    <keyword>topology</keyword>
+  </keywords>
+  <keywords vocabulary="gmd:topicCategory">
+    <keyword>OSU building layer</keyword>
+  </keywords>
+  <contact>
+    <contactAddress>
+      <type>physical</type>
+      <address>2003 Millikin Rd.</address>
+      <city>Columbus</city>
+      <administrativearea>Ohio</administrativearea>
+      <postalcode>43210</postalcode>
+      <country>US</country>
+    </contactAddress>
+    <name>Larisa Kruger</name>
+    <organization>The Ohio State University Facilities Information and Technology Services</organization>
+    <position>GIS Manager</position>
+    <voice>6142929521</voice>
+    <fax></fax>
+    <email>kruger.57@osu.edu</email>
+    <role></role>
+  </contact>
+  <links/>
+  <history>Layer was built though Global Information Systems Facilities Information and Technology Services(GIS-FITS)</history>
+  <history>Data source: OSU database data</history>
+  <dates>
+    <date type="Published" value="2015-05-28T00:00:00"/>
+  </dates>
+  <fees></fees>
+  <rights>The Ohio State University: Facilities Information and Technology Services (FITS)</rights>
+  <encoding></encoding>
+  <crs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+      <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+      <srsid>3857</srsid>
+      <srid>3857</srid>
+      <authid>EPSG:3857</authid>
+      <description>WGS 84 / Pseudo-Mercator</description>
+      <projectionacronym>merc</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </crs>
+  <extent>
+    <spatial crs="EPSG:3857" maxy="41.88789799999999985" minx="-119.07067600000000596" maxz="0" miny="22.51337499999999991" dimensions="2" minz="0" maxx="-76.8332369999999969"/>
+    <temporal>
+      <period>
+        <start>2015-05-28T04:00:00Z</start>
+        <end></end>
+      </period>
+    </temporal>
+    <temporal>
+      <period>
+        <start></start>
+        <end></end>
+      </period>
+    </temporal>
+  </extent>
+</qgis>
