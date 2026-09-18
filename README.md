@@ -12,8 +12,8 @@ Assumptions: all origins and destinations are OSU location.
 Tools: Java desktop application, Swing interface, visual map/route display.
 
 ## Represent
+![QGIS Data Visualization](qgis_data_visualization.png)
 ![Route Sketch](RouteSketch.png)
-
 
 ## Plan
 ### Step 1: Data gathering: campus building locations, CABS stops, coordinates, CABS routes and order of stops along each route.
