@@ -17,7 +17,19 @@ Tools: Java desktop application, Swing interface, visual map/route display.
 
 ## Plan
 ### Step 1: Data gathering: campus building locations, CABS stops, coordinates, CABS routes and order of stops along each route.
-### Step 2: Build navigation logic without graphic, something like:
+### Step 2: Navigation logic:
+  ```
+  1. Find the nearest CABS stop to the origin.
+  2. Find the nearest CABS stop to the destination.
+  3. Check whether both stops are on the same route.
+  4. Generate: 
+  - walk to stop
+  - take route
+  - get off at stop
+  - walk to destination
+  5. Also calculate direct walking distance and compare whether walking is easier.
+  ```
+### Step 3: Test for output, without graphic:
   ```
   Origin: Houston House
   Destination: Agricultural Administration
@@ -28,7 +40,7 @@ Tools: Java desktop application, Swing interface, visual map/route display.
   3. Get off at Midwest Campus (Westbound) stop
   4. Walk to Agricultural Administration
   ```
-### Step 3: Turn it into Swing app:
+### Step 4: Turn it into Swing app:
   Origin input/search box
   Destination input/search box
   Find Route button
