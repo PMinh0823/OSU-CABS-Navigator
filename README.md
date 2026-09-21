@@ -4,12 +4,12 @@ A Java-based point-to-point CABS (campus area bus system) navigation app that he
 # DR. PIE
 
 ## Define
-Problem: The current Ohio State app CABS map shows routes and buses, but it does not guide users from an origin to a destination, lacking point-to-point navigation.
-Input: starting location & destination.
-Output: which CABS stop to walk to & which bus/route to take & where to get off & where to walk afterward & if walking the whole way is easier.
-Limitations: single-route only, no transfers, no current-location feature, manually enter/search origin and destination, no live bus positions, static CABS route data.
-Assumptions: all origins and destinations are OSU location.
-Tools: Java desktop application, Swing interface, visual map/route display.
+Problem: The current Ohio State app CABS map shows routes and buses, but it does not guide users from an origin to a destination, lacking point-to-point navigation\
+Input: starting location & destination.\
+Output: which CABS stop to walk to & which bus/route to take & where to get off & where to walk afterward & if walking the whole way is easier.\
+Limitations: single-route only, no transfers, no current-location feature, manually enter/search origin and destination, no live bus positions, static CABS route data.\
+Assumptions: all origins and destinations are OSU location.\
+Tools: Java desktop application, Swing interface, visual map/route display.\
 
 ## Represent
 ![QGIS Data Visualization](qgis_data_visualization.png)
