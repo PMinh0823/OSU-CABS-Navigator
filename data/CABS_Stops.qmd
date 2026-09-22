@@ -40,7 +40,7 @@ Provides a spot where a bus will show up to along its route around campus. Layer
   <history>Layer was Brought in as reference data for Global Information Systems Facilities Information and Technology Services(GIS-FITS)</history>
   <history>Data source: OSU database data</history>
   <dates>
-    <date type="Published" value="2015-10-12T00:00:00"/>
+    <date value="2015-10-12T00:00:00" type="Published"/>
   </dates>
   <fees></fees>
   <rights>The Ohio State University: Facilities Information and Technology Services (FITS)</rights>
@@ -59,7 +59,7 @@ Provides a spot where a bus will show up to along its route around campus. Layer
     </spatialrefsys>
   </crs>
   <extent>
-    <spatial crs="EPSG:3857" minx="-83.04293800000000658" maxx="-82.99581700000000239" miny="39.98703799999999831" maxy="40.02004399999999862" dimensions="2" minz="0" maxz="0"/>
+    <spatial dimensions="2" crs="EPSG:3857" minx="-83.04293800000000658" maxx="-82.99581700000000239" miny="39.98703799999999831" maxy="40.02004399999999862" minz="0" maxz="0"/>
     <temporal>
       <period>
         <start>2015-10-12T04:00:00Z</start>
