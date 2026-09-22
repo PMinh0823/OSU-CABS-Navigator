@@ -8,7 +8,7 @@ Problem: The current Ohio State app CABS map shows routes and buses, but it does
 Input: starting location & destination.\
 Output: which CABS stop to walk to & which bus/route to take & where to get off & where to walk afterward & if walking the whole way is easier.\
 Limitations: single-route only, no transfers, no current-location feature, manually enter/search origin and destination, no live bus positions, static CABS route data.\
-Assumptions: all origins and destinations are OSU location.\
+Assumptions: all origins and destinations are OSU location; each maximum walking distance from origin to stop and from stop to destination is 0.5 mile, about 10 mins walk\
 Tools: Java desktop application, Swing interface, visual map/route display.\
 
 ## Represent
@@ -19,14 +19,10 @@ Tools: Java desktop application, Swing interface, visual map/route display.\
 ### Step 1: Data gathering: campus building locations, CABS stops, coordinates, CABS routes and order of stops along each route.
 ### Step 2: Navigation logic:
   ```
-  1. Find the nearest CABS stop to the origin.
-  2. Find the nearest CABS stop to the destination.
-  3. Check whether both stops are on the same route.
-  4. Generate: 
-  - walk to stop
-  - take route
-  - get off at stop
-  - walk to destination
+  1. Find all stops within 0.5 mile of origin.
+  2. Find all stops within 0.5 mile of destination.
+  3. Try to find a common route between those nearby stops .
+  4. Rank each by walking distance (total < 1 mile).
   5. Also calculate direct walking distance and compare whether walking is easier.
   ```
 ### Step 3: Test for output, without graphic:
