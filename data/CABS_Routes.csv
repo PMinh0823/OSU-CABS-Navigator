@@ -1,0 +1,35 @@
+route,stop_order,stop_name
+BE,1,Buckeye Lot Loop
+BE,2,Midwest Campus (EB)
+BE,3,St. John's Arena (EB)
+BE,4,Knowlton Hall
+BE,5,Fontana Lab
+BE,6,15th & High St
+BE,7,High St & Chittenden Ave
+BE,8,12th Ave (EB) Temporary Stop during College Rd Construction
+BE,9,Blackburn House
+BE,10,Mason Hall
+BE,11,St. John's Arena (WB)
+BE,12,Midwest Campus (WB)
+BE,13,Fred Taylor And Irving Schottenstein Drive
+CC,1,Mount Hall
+CC,2,Carmack 5 + Stop 2
+CC,3,Carmack 5 + Stop 1
+CC,4,Research Center
+CC,5,Kinnear Rd Lot
+CC,6,Blankenship Hall
+CC,7,Midwest Campus (EB)
+CC,8,St. John's Arena (EB)
+CC,9,Knowlton Hall
+CC,10,Fontana Lab
+CC,11,15th & High St
+CC,12,12th Ave (EB) Temporary Stop during College Rd Construction
+CC,13,Siebert Hall
+CC,14,Mack Hall
+CC,15,Herrick Dr Transit Hub
+CC,16,11th & Worthington
+CC,17,12th Ave (WB) Temporary Stop during College Rd Construction
+CC,18,Blackburn House
+CC,19,Mason Hall
+CC,20,St. John's Arena (WB)
+CC,21,Midwest Campus (WB)
