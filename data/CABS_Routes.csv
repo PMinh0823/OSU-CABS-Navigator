@@ -44,3 +44,23 @@ CLS,8,Fred Taylor And Irving Schottenstein Drive
 CLS,9,Buckeye Lot Loop
 CLS,10,Midwest Campus (EB)
 CLS,11,Mid Towers (SB)
+ER,1,15th & High St
+ER,2,Ohio Union
+ER,3,11th & High St (EB)
+ER,4,Indianola Ave (EB)
+ER,5,Chittenden Ave (NB)
+ER,6,15th Ave (NB)
+ER,7,18th Ave (NB)
+ER,8,Lane Ave (NB)
+ER,9,Alden Ave (NB)
+ER,10,Maynard Ave (NB)
+ER,11,Tompkins St (SB)
+ER,12,Maynard Ave (SB)
+ER,13,Alden Ave (SB)
+ER,14,Lane Ave (SB)
+ER,15,18th Ave (SB)
+ER,16,15th Ave (SB)
+ER,17,Chittenden Ave (SB)
+ER,18,Indianola Ave (WB)
+ER,19,11th & High St (WB)
+ER,20,Arps Hall
