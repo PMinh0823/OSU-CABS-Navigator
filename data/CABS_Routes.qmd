@@ -39,7 +39,7 @@ Help facilitate getting around campus using bus as a mode to travel. Also expedi
   <history>Layer was Brought in as reference data for Global Information Systems Facilities Information and Technology Services(GIS-FITS)</history>
   <history>Data source: OSU database data</history>
   <dates>
-    <date type="Published" value="2015-10-12T00:00:00"/>
+    <date value="2015-10-12T00:00:00" type="Published"/>
   </dates>
   <fees></fees>
   <rights>The Ohio State University: Facilities Information and Technology Services (FITS)</rights>
@@ -58,7 +58,7 @@ Help facilitate getting around campus using bus as a mode to travel. Also expedi
     </spatialrefsys>
   </crs>
   <extent>
-    <spatial crs="EPSG:3857" minx="-83.0430419999999998" maxx="-82.9970390000000009" miny="39.99182700000000068" maxy="40.01946600000000132" dimensions="2" minz="0" maxz="0"/>
+    <spatial dimensions="2" crs="EPSG:3857" minx="-83.0430419999999998" maxx="-82.9970390000000009" miny="39.99182700000000068" maxy="40.01946600000000132" minz="0" maxz="0"/>
     <temporal>
       <period>
         <start>2015-10-12T04:00:00Z</start>
