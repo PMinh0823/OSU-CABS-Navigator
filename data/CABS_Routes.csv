@@ -64,3 +64,24 @@ ER,17,Chittenden Ave (SB)
 ER,18,Indianola Ave (WB)
 ER,19,11th & High St (WB)
 ER,20,Arps Hall
+MC,1,Carmack 2
+MC,2,Carmack 3
+MC,3,Carmack 5 + Stop 1
+MC,4,Carmack 5 + Stop 2
+MC,5,University Hospital
+MC,6,Doan Hall
+NWC,1,Waterman Lab
+NWC,2,Mount Hall
+NWC,3,Blankenship Hall
+NWC,4,Midwest Campus (EB)
+NWC,5,St. John's Arena (EB)
+NWC,6,Knowlton Hall
+NWC,7,Fontana Lab
+NWC,8,Arps Hall
+NWC,9,Blackburn House
+NWC,10,Mason Hall
+NWC,11,St. John's Arena (WB)
+NWC,12,Midwest Campus (WB)
+NWC,13,Fisher Commons
+NWC,14,Stores & Receiving
+NWC,15,Service Annex
