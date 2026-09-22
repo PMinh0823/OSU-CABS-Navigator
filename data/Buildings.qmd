@@ -62,7 +62,7 @@ This feature class contains the buildings of The Ohio State University (OSU) rep
   <history>Layer was built though Global Information Systems Facilities Information and Technology Services(GIS-FITS)</history>
   <history>Data source: OSU database data</history>
   <dates>
-    <date type="Published" value="2015-05-28T00:00:00"/>
+    <date value="2015-05-28T00:00:00" type="Published"/>
   </dates>
   <fees></fees>
   <rights>The Ohio State University: Facilities Information and Technology Services (FITS)</rights>
@@ -81,7 +81,7 @@ This feature class contains the buildings of The Ohio State University (OSU) rep
     </spatialrefsys>
   </crs>
   <extent>
-    <spatial crs="EPSG:3857" maxy="41.88789799999999985" minx="-119.07067600000000596" maxz="0" miny="22.51337499999999991" dimensions="2" minz="0" maxx="-76.8332369999999969"/>
+    <spatial dimensions="2" crs="EPSG:3857" minx="-119.07067600000000596" maxx="-76.8332369999999969" miny="22.51337499999999991" maxy="41.88789799999999985" minz="0" maxz="0"/>
     <temporal>
       <period>
         <start>2015-05-28T04:00:00Z</start>
