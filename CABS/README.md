@@ -26,7 +26,7 @@ Matching duplicate building/stop names are collapsed. Coordinate differences bel
 
 Distances use the Haversine formula and are printed in meters and miles. They are approximate straight-line distances, not walking distances. Current stop coordinates have roughly three decimal places, which limits accuracy and produces some ties; equal distances sort by stop name.
 
-`src/CsvReader.java` handles CSV quoting. `src/CampusData.java` holds the data models, loading, ordered routes, and distance calculation. `src/App.java` provides the console interaction.
+`src/CsvbuildingsReader.java` handles CSV quoting. `src/CampusData.java` holds the data models, loading, ordered routes, and distance calculation. `src/App.java` provides the console interaction.
 
 Run regression checks from `CABS`:
 
