@@ -1,896 +1,896 @@
 BLDG_NAME,Address,Latitude,Longitude
-Galbreath Equine Center,685 Vernon Tharp St,"40.00119862","-83.02869861"
-Animal Science Building,2029 Fyffe Ct,"40.00363109","-83.02864867"
-"Ackerman Rd, 600",600 Ackerman Rd,"40.02007886","-83.02976835"
-Library Book Depository,2700 Kenny Rd,"40.01532159","-83.03620333"
-Stores and Receiving,2650 Kenny Rd,"40.01431382","-83.03555851"
-Printing Facility,2500 Kenny Rd,"40.01138284","-83.03433746"
-Waterman - Rothenbuhler Honey Bee Lab,2501 Carmack Rd,"40.01119055","-83.0406593"
-Turfgrass Foundation,2710 North Star Rd,"40.01360208","-83.04663208"
-Clinical Research and Innovation Facility,1960 Kenny Rd,"39.99944983","-83.0337253"
-"Kinnear Rd, 1275-1305",1275 Kinnear Rd,"39.99731478","-83.04246221"
-State of Ohio Computer Center,1320 Arthur Adams Dr,"40.00512874","-83.04659921"
-Sea Grant Boat Storage,1258 Kinnear Rd,"39.99980848","-83.0419671"
-Waterman - Turf Shed 1,2551 Carmack Rd,"40.01417674","-83.04544415"
-Waterman - Laboratory Headquarters,2490 Carmack Rd,"40.010336","-83.04005196"
-Quonset Hut 8,2383 Wood Ave,"40.00854445","-83.03393543"
-Quonset Hut 9,2381 Wood Ave,"40.00840763","-83.0338668"
-Grounds Maintenance Equipment Storage,2379 Wood Ave,"40.00827519","-83.03380757"
-Quonset Hut 11,2381 Wood Ave,"40.0079679","-83.03355194"
-Waterman - North Pole Barn,2623 Kenny Rd,"40.01489463","-83.04030533"
-Refuse Vehicle Storage,2564 Kenny Rd,"40.01260105","-83.03331935"
-Zoology Research Laboratory,1292 Kinnear Rd,"40.00045286","-83.04350089"
-Lacquer Paint House,1314 Kinnear Rd,"39.99979074","-83.04429814"
-"Ackerman Rd, 660",660 Ackerman Rd,"40.01890529","-83.03061545"
-Recreation Service,2200 Carmack Rd,"40.00566219","-83.03932984"
-"Kinnear Rd, 1165",1165 Kinnear Rd,"39.99741933","-83.03946659"
-"Kenny Rd, 1900",1900 Kenny Rd,"39.99840704","-83.03434362"
-"Kinnear Rd, 930 - Storage",930 Kinnear Rd,"39.99883468","-83.03240322"
-"Kinnear Rd, 1100",1100 Kinnear Rd,"39.99874651","-83.03782313"
-"Kinnear Rd, 960",960 Kinnear Rd,"39.99856903","-83.03367737"
-"Kenny Rd, 1929",1929 Kenny Rd,"39.99877781","-83.03557316"
-ElectroScience Laboratory,1320 Kinnear Rd,"39.99928514","-83.04512715"
-"Kinnear Rd, 1212-1218",1212-1218 Kinnear Rd,"39.99923032","-83.04029375"
-Research Center,1314 Kinnear Rd,"39.9990979","-83.0434438"
-Animal House Kinnear Research Center,1314 Kinnear Rd,"39.99952129","-83.04308026"
-Power House,1306 Kinnear Rd,"40.00001783","-83.04397711"
-"Kinnear Rd, 1224",1224 Kinnear Rd,"39.99990471","-83.0400604"
-Gas House 1,1224 Kinnear Rd,"40.0002555","-83.04043283"
-"Kenny Rd, 2006-2030",2006-2030 Kenny Rd,"40.00031651","-83.0332809"
-Center for Integrative Medicine,2000-2002 Kenny Rd,"40.00031545","-83.03421571"
-Morehouse Medical Plaza - Tower,2050 Kenny Rd,"40.00085331","-83.03386517"
-Reactor,1298 Kinnear Rd,"40.00112436","-83.04379943"
-Reactor Annex,1296 Kinnear Rd,"40.0013168","-83.04376079"
-Morehouse Medical Plaza - Concourse,2050 Kenny Rd,"40.00129371","-83.03154418"
-Morehouse Medical Plaza - Pavilion,2050 Kenny Rd,"40.00132283","-83.03287566"
-Bevis Hall,1080 Carmack Rd,"40.00287251","-83.03811302"
-Biotechnology Support Facility,1096 Carmack Rd,"40.00285581","-83.03874222"
-Adventure Recreation Center,855 Woody Hayes Dr,"40.00268456","-83.03176181"
-Rightmire Hall,1060 Carmack Rd,"40.00316116","-83.03744128"
-Scott Hall,1090 Carmack Rd,"40.00341844","-83.0387053"
-Pressey Hall,1070 Carmack Rd,"40.00394173","-83.03794182"
-Mount Hall,1050 Carmack Rd,"40.00405648","-83.0367706"
-Recreation Field Support and Utility,1048 Carmack Rd,"40.0045374","-83.03679375"
-Poultry Brooding House 2,722 W Lane Ave,"40.0072305","-83.02960829"
-Poultry Breeding House 3,708 W Lane Ave,"40.00738136","-83.02928301"
-"North Star Rd, 2470",2470 North Star Rd,"40.00846312","-83.04693935"
-Waterman - South Storage 2,2530 Carmack Rd,"40.01103499","-83.03836588"
-"Kinnear Rd, 760",760 Kinnear Rd,"39.99802775","-83.02913414"
-Salt Storage Shed,2570 Kenny Rd,"40.01224613","-83.03459517"
-Service Building Annex,2578 Kenny Rd,"40.01234885","-83.0358935"
-"Ackerman Rd, 700",700 Ackerman Rd,"40.01975019","-83.03312134"
-Steelwood Athletic Training Facility,1160 Steelwood Rd,"39.99600783","-83.03836571"
-"Kinnear Rd, 1315",1315 Kinnear Rd,"39.9971129","-83.04400189"
-Parker Food Science and Technology,2015 Fyffe Ct,"40.0029238","-83.02870006"
-Edison Joining Technology Center,1248 Arthur Adams Dr,"40.00625156","-83.04297216"
-"Kinnear Rd, 1260",1260 Kinnear Rd,"40.00004432","-83.04208351"
-Corrosive Storage,1264 Kinnear Rd,"40.00076305","-83.04205226"
-Waterman - South Storage 1,2510 Carmack Rd,"40.01084721","-83.03948922"
-OSU Histology Laboratory,1507 Chambers Rd,"39.99357645","-83.04772696"
-"Ackerman Rd, 690 - Shelter House",690 Ackerman Rd,"40.01945464","-83.03127181"
-"Ackerman Rd, 690 - Middle Storage",690 Ackerman Rd,"40.01924343","-83.03155186"
-"Ackerman Rd, 650",650 Ackerman Rd,"40.01899831","-83.02985918"
-"Kinnear Rd, 1245-1255",1245 Kinnear Rd,"39.99714962","-83.04122407"
-Satellite Communications Facility,1318 Kinnear Rd,"40.0026381","-83.04463609"
-Campus Shop,2469 Wood Ave,"40.01006119","-83.03457019"
-ElectroScience Laboratory Complex,1330 Kinnear Rd,"39.99890708","-83.04512908"
-Aquatic Ecology Laboratory Storage,1292 Kinnear Rd,"40.00044233","-83.04357352"
-Zoology Storage,1294 Kinnear Rd,"40.00015499","-83.04270122"
-Substation West Campus,1989 Kenny Road,"39.99970161","-83.03649937"
-Center for Automotive Research,930 Kinnear Rd,"39.99827884","-83.03277791"
-Sherman Studio Art Center,1055 Carmack Rd,"39.99973803","-83.03770611"
-Bulk Chemical Warehouse,2600 Kenny Rd,"40.01351979","-83.03507633"
-Waterman - Hort Shed 1,2511 Carmack Rd,"40.0113487959529","-83.0387625834979"
-Waterman - North Storage Shed 1,2623 Kenny Rd,"40.01499935","-83.0398659"
-enCORE Solar House,2235 Fred Taylor Dr,"40.00869521","-83.0299466"
-Sea Grant Boat Storage Shed 1,1258 Kinnear Rd,"39.99954421","-83.04204316"
-Sea Grant Boat Storage Shed 2,1258 Kinnear Rd,"39.99953","-83.04198024"
-"Ackerman Rd, 640",640 Ackerman Rd,"40.01955787","-83.0297919"
-"Ackerman Rd, 670",670 Ackerman Rd,"40.01954373","-83.03046938"
-"Ackerman Rd, 630",630 Ackerman Rd,"40.02003412","-83.02898894"
-"Ackerman Rd, 680",680 Ackerman Rd,"40.01996243","-83.03042543"
-Waterman - Pump House,2500 Carmack Rd,"40.0075133749843","-83.0375101863488"
-Bus Shelter 14 - Blankenship Hall,901 Woody Hayes Dr,"40.0031728816729","-83.0333386554954"
-Fisher Commons,900 Nettle Dr,"40.00565084","-83.03379149"
-Jameson Crane Sports Medicine Institute,2835 Fred Taylor Dr,"40.017874428187","-83.0319242609926"
-Bus Shelter 75 - Buckeye Lot Loop,2701 Fred Taylor Dr,"40.0159664151308","-83.0306716935348"
-Bus Shelter 94 - Carmack Lot 5 W,2133 Carmack Rd,"40.0027917026073","-83.0424467175499"
-Bus Shelter 95 - Carmack Lot 5 E,2133 Carmack Rd,"40.002907106509","-83.0411092100073"
-Aquatic Ecology Laboratory Boathouse,1296 Kinnear Rd,"40.0006021212663","-83.0435253482115"
-Zoology Research Laboratory Shed,1292 Kinnear Rd,"40.0006175015826","-83.042796334958"
-"W Lane Ave, 1285-1307",1285-1307 W Lane Ave,"40.00628283","-83.04451026"
-Child Care Center Garage,725 Ackerman Rd,"40.0167811582968","-83.0288078003416"
-Gas House 21,930 Kinnear Rd,"39.9979914999545","-83.0324760718833"
-Kunz-Brundige Extension Building,2548 Carmack Rd,"40.010954","-83.037663"
-Brine Building,2458 Wood Ave,"40.01031578","-83.03376333"
-Bus Shelter 404 - Carmack 3,1177 Carmack Rd,"40.00088084","-83.04017538"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Central Sterile Supply,2814 Kenny Rd,"40.0167943013882","-83.0361818753154"
-Cogeneration Plant,942 John H Herrick Dr,"40.0021659419582","-83.0290759896973"
-Waterman - Chemical Storage Building,,"40.0146606244329","-83.039928668837"
-Bus Shelter 18 - Kinnear Rd,1121 Kinnear Rd,"40.001743","-83.01039294"
-Andelyn Biosciences,1180 Arthur Adams Dr,"40.0064028552907","-83.0415739632155"
-Blankenship Hall,901 Woody Hayes Dr,"40.00231797","-83.03370875"
-4-H Center - Hoop Greenhouse A,2201 Fred Taylor Dr,"40.00793623","-83.02970933"
-4-H Center - Hoop Greenhouse D,2201 Fred Taylor Dr,"40.00756071","-83.02971494"
-4-H Center - Hoop Greenhouse B,2201 Fred Taylor Dr,"40.00779973","-83.02969812"
-4-H Center - Hoop Greenhouse C,2201 Fred Taylor Dr,"40.0076959","-83.02970589"
-Waterman - CEARC,2515 Carmack Rd,"40.0121487740192","-83.0395958213766"
-Equine Arena,836 John H Herrick Dr,"40.00075269","-83.0288126"
-Pelotonia Research Center,2255 Kenny Rd,"40.0051732804349","-83.0353333249338"
-Energy Advancement and Innovation Center,2281 Kenny Rd,"40.0058858654396","-83.0348617312896"
-James Outpatient Care,2121 Kenny Rd,"40.0021885024209","-83.0352458306515"
+Galbreath Equine Center,685 Vernon Tharp St,40.00119862,-83.02869861
+Animal Science Building,2029 Fyffe Ct,40.00363109,-83.02864867
+Ackerman Rd 600,600 Ackerman Rd,40.02007886,-83.02976835
+Library Book Depository,2700 Kenny Rd,40.01532159,-83.03620333
+Stores and Receiving,2650 Kenny Rd,40.01431382,-83.03555851
+Printing Facility,2500 Kenny Rd,40.01138284,-83.03433746
+Waterman - Rothenbuhler Honey Bee Lab,2501 Carmack Rd,40.01119055,-83.0406593
+Turfgrass Foundation,2710 North Star Rd,40.01360208,-83.04663208
+Clinical Research and Innovation Facility,1960 Kenny Rd,39.99944983,-83.0337253
+Kinnear Rd 1275-1305,1275 Kinnear Rd,39.99731478,-83.04246221
+State of Ohio Computer Center,1320 Arthur Adams Dr,40.00512874,-83.04659921
+Sea Grant Boat Storage,1258 Kinnear Rd,39.99980848,-83.0419671
+Waterman - Turf Shed 1,2551 Carmack Rd,40.01417674,-83.04544415
+Waterman - Laboratory Headquarters,2490 Carmack Rd,40.010336,-83.04005196
+Quonset Hut 8,2383 Wood Ave,40.00854445,-83.03393543
+Quonset Hut 9,2381 Wood Ave,40.00840763,-83.0338668
+Grounds Maintenance Equipment Storage,2379 Wood Ave,40.00827519,-83.03380757
+Quonset Hut 11,2381 Wood Ave,40.0079679,-83.03355194
+Waterman - North Pole Barn,2623 Kenny Rd,40.01489463,-83.04030533
+Refuse Vehicle Storage,2564 Kenny Rd,40.01260105,-83.03331935
+Zoology Research Laboratory,1292 Kinnear Rd,40.00045286,-83.04350089
+Lacquer Paint House,1314 Kinnear Rd,39.99979074,-83.04429814
+Ackerman Rd 660,660 Ackerman Rd,40.01890529,-83.03061545
+Recreation Service,2200 Carmack Rd,40.00566219,-83.03932984
+Kinnear Rd 1165,1165 Kinnear Rd,39.99741933,-83.03946659
+Kenny Rd 1900,1900 Kenny Rd,39.99840704,-83.03434362
+Kinnear Rd 930 - Storage,930 Kinnear Rd,39.99883468,-83.03240322
+Kinnear Rd 1100,1100 Kinnear Rd,39.99874651,-83.03782313
+Kinnear Rd 960,960 Kinnear Rd,39.99856903,-83.03367737
+Kenny Rd 1929,1929 Kenny Rd,39.99877781,-83.03557316
+ElectroScience Laboratory,1320 Kinnear Rd,39.99928514,-83.04512715
+Kinnear Rd 1212-1218,1212-1218 Kinnear Rd,39.99923032,-83.04029375
+Research Center,1314 Kinnear Rd,39.9990979,-83.0434438
+Animal House Kinnear Research Center,1314 Kinnear Rd,39.99952129,-83.04308026
+Power House,1306 Kinnear Rd,40.00001783,-83.04397711
+Kinnear Rd 1224,1224 Kinnear Rd,39.99990471,-83.0400604
+Gas House 1,1224 Kinnear Rd,40.0002555,-83.04043283
+Kenny Rd 2006-2030,2006-2030 Kenny Rd,40.00031651,-83.0332809
+Center for Integrative Medicine,2000-2002 Kenny Rd,40.00031545,-83.03421571
+Morehouse Medical Plaza - Tower,2050 Kenny Rd,40.00085331,-83.03386517
+Reactor,1298 Kinnear Rd,40.00112436,-83.04379943
+Reactor Annex,1296 Kinnear Rd,40.0013168,-83.04376079
+Morehouse Medical Plaza - Concourse,2050 Kenny Rd,40.00129371,-83.03154418
+Morehouse Medical Plaza - Pavilion,2050 Kenny Rd,40.00132283,-83.03287566
+Bevis Hall,1080 Carmack Rd,40.00287251,-83.03811302
+Biotechnology Support Facility,1096 Carmack Rd,40.00285581,-83.03874222
+Adventure Recreation Center,855 Woody Hayes Dr,40.00268456,-83.03176181
+Rightmire Hall,1060 Carmack Rd,40.00316116,-83.03744128
+Scott Hall,1090 Carmack Rd,40.00341844,-83.0387053
+Pressey Hall,1070 Carmack Rd,40.00394173,-83.03794182
+Mount Hall,1050 Carmack Rd,40.00405648,-83.0367706
+Recreation Field Support and Utility,1048 Carmack Rd,40.0045374,-83.03679375
+Poultry Brooding House 2,722 W Lane Ave,40.0072305,-83.02960829
+Poultry Breeding House 3,708 W Lane Ave,40.00738136,-83.02928301
+North Star Rd 2470,2470 North Star Rd,40.00846312,-83.04693935
+Waterman - South Storage 2,2530 Carmack Rd,40.01103499,-83.03836588
+Kinnear Rd 760,760 Kinnear Rd,39.99802775,-83.02913414
+Salt Storage Shed,2570 Kenny Rd,40.01224613,-83.03459517
+Service Building Annex,2578 Kenny Rd,40.01234885,-83.0358935
+Ackerman Rd 700,700 Ackerman Rd,40.01975019,-83.03312134
+Steelwood Athletic Training Facility,1160 Steelwood Rd,39.99600783,-83.03836571
+Kinnear Rd 1315,1315 Kinnear Rd,39.9971129,-83.04400189
+Parker Food Science and Technology,2015 Fyffe Ct,40.0029238,-83.02870006
+Edison Joining Technology Center,1248 Arthur Adams Dr,40.00625156,-83.04297216
+Kinnear Rd 1260,1260 Kinnear Rd,40.00004432,-83.04208351
+Corrosive Storage,1264 Kinnear Rd,40.00076305,-83.04205226
+Waterman - South Storage 1,2510 Carmack Rd,40.01084721,-83.03948922
+OSU Histology Laboratory,1507 Chambers Rd,39.99357645,-83.04772696
+Ackerman Rd 690 - Shelter House,690 Ackerman Rd,40.01945464,-83.03127181
+Ackerman Rd 690 - Middle Storage,690 Ackerman Rd,40.01924343,-83.03155186
+Ackerman Rd 650,650 Ackerman Rd,40.01899831,-83.02985918
+Kinnear Rd 1245-1255,1245 Kinnear Rd,39.99714962,-83.04122407
+Satellite Communications Facility,1318 Kinnear Rd,40.0026381,-83.04463609
+Campus Shop,2469 Wood Ave,40.01006119,-83.03457019
+ElectroScience Laboratory Complex,1330 Kinnear Rd,39.99890708,-83.04512908
+Aquatic Ecology Laboratory Storage,1292 Kinnear Rd,40.00044233,-83.04357352
+Zoology Storage,1294 Kinnear Rd,40.00015499,-83.04270122
+Substation West Campus,1989 Kenny Road,39.99970161,-83.03649937
+Center for Automotive Research,930 Kinnear Rd,39.99827884,-83.03277791
+Sherman Studio Art Center,1055 Carmack Rd,39.99973803,-83.03770611
+Bulk Chemical Warehouse,2600 Kenny Rd,40.01351979,-83.03507633
+Waterman - Hort Shed 1,2511 Carmack Rd,40.0113488,-83.03876258
+Waterman - North Storage Shed 1,2623 Kenny Rd,40.01499935,-83.0398659
+enCORE Solar House,2235 Fred Taylor Dr,40.00869521,-83.0299466
+Sea Grant Boat Storage Shed 1,1258 Kinnear Rd,39.99954421,-83.04204316
+Sea Grant Boat Storage Shed 2,1258 Kinnear Rd,39.99953,-83.04198024
+Ackerman Rd 640,640 Ackerman Rd,40.01955787,-83.0297919
+Ackerman Rd 670,670 Ackerman Rd,40.01954373,-83.03046938
+Ackerman Rd 630,630 Ackerman Rd,40.02003412,-83.02898894
+Ackerman Rd 680,680 Ackerman Rd,40.01996243,-83.03042543
+Waterman - Pump House,2500 Carmack Rd,40.00751337,-83.03751019
+Bus Shelter 14 - Blankenship Hall,901 Woody Hayes Dr,40.00317288,-83.03333866
+Fisher Commons,900 Nettle Dr,40.00565084,-83.03379149
+Jameson Crane Sports Medicine Institute,2835 Fred Taylor Dr,40.01787443,-83.03192426
+Bus Shelter 75 - Buckeye Lot Loop,2701 Fred Taylor Dr,40.01596642,-83.03067169
+Bus Shelter 94 - Carmack Lot 5 W,2133 Carmack Rd,40.0027917,-83.04244672
+Bus Shelter 95 - Carmack Lot 5 E,2133 Carmack Rd,40.00290711,-83.04110921
+Aquatic Ecology Laboratory Boathouse,1296 Kinnear Rd,40.00060212,-83.04352535
+Zoology Research Laboratory Shed,1292 Kinnear Rd,40.0006175,-83.04279633
+W Lane Ave 1285-1307,1285-1307 W Lane Ave,40.00628283,-83.04451026
+Child Care Center Garage,725 Ackerman Rd,40.01678116,-83.0288078
+Gas House 21,930 Kinnear Rd,39.9979915,-83.03247607
+Kunz-Brundige Extension Building,2548 Carmack Rd,40.010954,-83.037663
+Brine Building,2458 Wood Ave,40.01031578,-83.03376333
+Bus Shelter 404 - Carmack 3,1177 Carmack Rd,40.00088084,-83.04017538
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Central Sterile Supply,2814 Kenny Rd,40.0167943,-83.03618188
+Cogeneration Plant,942 John H Herrick Dr,40.00216594,-83.02907599
+Waterman - Chemical Storage Building,,40.01466062,-83.03992867
+Bus Shelter 18 - Kinnear Rd,1121 Kinnear Rd,40.001743,-83.01039294
+Andelyn Biosciences,1180 Arthur Adams Dr,40.00640286,-83.04157396
+Blankenship Hall,901 Woody Hayes Dr,40.00231797,-83.03370875
+4-H Center - Hoop Greenhouse A,2201 Fred Taylor Dr,40.00793623,-83.02970933
+4-H Center - Hoop Greenhouse D,2201 Fred Taylor Dr,40.00756071,-83.02971494
+4-H Center - Hoop Greenhouse B,2201 Fred Taylor Dr,40.00779973,-83.02969812
+4-H Center - Hoop Greenhouse C,2201 Fred Taylor Dr,40.0076959,-83.02970589
+Waterman - CEARC,2515 Carmack Rd,40.01214877,-83.03959582
+Equine Arena,836 John H Herrick Dr,40.00075269,-83.0288126
+Pelotonia Research Center,2255 Kenny Rd,40.00517328,-83.03533332
+Energy Advancement and Innovation Center,2281 Kenny Rd,40.00588587,-83.03486173
+James Outpatient Care,2121 Kenny Rd,40.0021885,-83.03524583
 Water Tanks,,,
 Mobile Boilers 1-6,,,
-Waterman - Commodity Barn,2439 Carmack Rd,"40.00910231","-83.04265743"
-Waterman - Multispecies Animal Learning Complex,2477 Carmack Rd,"40.00996087","-83.0422639"
+Waterman - Commodity Barn,2439 Carmack Rd,40.00910231,-83.04265743
+Waterman - Multispecies Animal Learning Complex,2477 Carmack Rd,40.00996087,-83.0422639
 Chiller Skids 1-9,,,
-Waterman - Nutrient Handling Facility,2445 Carmack Rd,"40.00916682","-83.04349661"
-Parking Garage - James Outpatient Care,2061 Kenny Rd,"40.0011071458661","-83.0352887183931"
-Waterman - Dairy,2433 Carmack Rd,"40.00888591","-83.04179006"
-Waterman - Student Farm High Tunnel,2511 Carmack Rd,"40.0090083918","-83.0371847295"
-Commercial Vehicle Innovation Laboratory,920 Kinnear Rd,"39.99930975","-83.0325471"
-"Kinnear Rd, 1200",1200 Kinnear Rd,"39.9986886","-83.0402752"
-Science Village,1381 Kinnear Rd,"39.9979843","-83.04574968"
-Fuel Station - Compressed Natural Gas,2578 Kenny Rd,"40.0127700683","-83.0362557652"
-Fuel Station - Diesel,2578 Kenny Rd,"40.0128504195","-83.0359581859"
-Fuel Station - Gasoline,2578 Kenny Rd,"40.0125969845","-83.0351880114"
-Timashev Technology Tower,951 W Lane Ave,"40.006446","-83.035380"
-"Chatham Ln, 941",941 Chatham Ln,"40.01902538","-83.03762138"
+Waterman - Nutrient Handling Facility,2445 Carmack Rd,40.00916682,-83.04349661
+Parking Garage - James Outpatient Care,2061 Kenny Rd,40.00110715,-83.03528872
+Waterman - Dairy,2433 Carmack Rd,40.00888591,-83.04179006
+Waterman - Student Farm High Tunnel,2511 Carmack Rd,40.00900839,-83.03718473
+Commercial Vehicle Innovation Laboratory,920 Kinnear Rd,39.99930975,-83.0325471
+Kinnear Rd 1200,1200 Kinnear Rd,39.9986886,-83.0402752
+Science Village,1381 Kinnear Rd,39.9979843,-83.04574968
+Fuel Station - Compressed Natural Gas,2578 Kenny Rd,40.01277007,-83.03625577
+Fuel Station - Diesel,2578 Kenny Rd,40.01285042,-83.03595819
+Fuel Station - Gasoline,2578 Kenny Rd,40.01259698,-83.03518801
+Timashev Technology Tower,951 W Lane Ave,40.006446,-83.03538
+Chatham Ln 941,941 Chatham Ln,40.01902538,-83.03762138
 MALC Outbuilding,,,
 MALC Outbuilding,,,
 MALC Outbuilding,,,
-Bus Shelter 102 - Stores and Receiving,2600 Kenny Rd,"40.0135788219","-83.0356927973"
-FAES International Programs Office,"921 Chatham Ln, Ste 111","40.0192198019198","-83.0367112093879"
-Pharmacy Medication Management Program,"921 Chatham Ln, Ste 100","40.0192095471401","-83.0364961588807"
-OSU Center for Human Resource Research,"921 Chatham Ln, Ste 200","40.01913503","-83.03661305"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Parking Garage - Neil Ave,1801 Neil Ave,"39.99762339","-83.01742797"
-Converse Hall,2121 Tuttle Park Pl,"40.00509444","-83.01748953"
-Plumb Hall,2027 Coffey Rd,"40.00355924","-83.02666443"
-Agricultural Administration,2120 Fyffe Rd,"40.00542636","-83.02722587"
-Agricultural Engineering Building,590 Woody Hayes Dr,"40.00551784","-83.02498459"
-"Chiller Plant, South Campus Central",1740 Cannon Dr,"39.99662417","-83.02140535"
-Evans Hall,520 King Ave,"39.99105724","-83.02004795"
-Parking Garage - SafeAuto Hospitals,1585 Westpark St,"39.99345837","-83.01824208"
-"Herrick Dr, 393",393 John H Herrick Dr,"39.99705209","-83.01769688"
-Women's Field House,1790 Cannon Dr,"39.99810491","-83.02107561"
-Lincoln Tower,1800 Cannon Dr,"39.99846301","-83.02196661"
-Veterinary Medicine Academic,1900 Coffey Rd,"39.99952908","-83.02660826"
-Recreation and Physical Activity Center,337 Annie & John Glenn Ave,"39.9995101","-83.0183801"
-Morrill Tower,1900 Cannon Dr,"40.00003865","-83.02187836"
-Sisson Hall,1920 Coffey Rd,"40.00001366","-83.02565221"
-Goss Laboratory,1925 Coffey Rd,"39.99999697","-83.02755092"
-Physical Activity and Education Services - PAES,305 Annie & John Glenn Ave,"39.99983294","-83.01723863"
-Ornamental Plant Germplasm Center,670 Vernon Tharp St,"40.00191214","-83.02776636"
-Howlett Hall,2001 Fyffe Ct,"40.00272238","-83.02809523"
-Kottman Hall,2021 Coffey Rd,"40.00265631","-83.02684494"
-Ice Rink,390 Woody Hayes Dr,"40.0052673","-83.01826165"
-French Field House,460 Woody Hayes Dr,"40.00538261","-83.02040663"
-St John Arena,410 Woody Hayes Dr,"40.00533238","-83.0191574"
-McCorkle Aquatic Pavilion,1847 Neil Ave,"39.99837771","-83.01793427"
-OSU Electric Substation,1735 Cannon Dr,"39.99671651","-83.02253584"
-Gas Meter House,1925 Coffey Rd,"39.99954256","-83.02770963"
-Veterinary Medical Center,601 Vernon Tharp St,"40.00086499","-83.02768459"
-Learning Gardens Storage Shed,680 Vernon Tharp St,"40.00217422","-83.02844739"
-University Hospital - Doan Hall,410 W 10th Ave,"39.99561579","-83.01762976"
-"Twelfth Ave, 395 W",395 W 12th Ave,"39.99594271","-83.01792301"
-Comprehensive Cancer Center,410 W 12th Ave,"39.99658566","-83.01829262"
-Wiseman Hall,400 W 12th Ave,"39.99665128","-83.01806205"
-Tzagournis Medical Research Facility,420 W 12th Ave,"39.99643129","-83.01875106"
-Biomedical Research Tower,460 W 12th Ave,"39.99651244","-83.0193251"
-Biological Sciences Greenhouses,332 W 12th Ave,"39.99671921","-83.01744542"
-Parking Garage - Twelfth Ave,340 W 12th Ave,"39.99650726","-83.01740631"
-Riffe Building,496 W 12th Ave,"39.99674263","-83.02043704"
-Biological Sciences Building,484 W 12th Ave,"39.99649622","-83.02007965"
-Parks Hall,500 W 12th Ave,"39.99638371","-83.02093848"
-Parking Garage - Biological Science Building,484 W 12th Ave,"39.99635088","-83.02005397"
-Harding Hospital,1670 Upham Dr,"39.99563476","-83.01996908"
-Davis Heart and Lung Research Institute,473 W 12th Ave,"39.99567514","-83.01924594"
-Ross Heart Hospital,452 W 10th Ave,"39.99448108","-83.01843745"
-Atwell Hall,453 W 10th Ave,"39.9936196","-83.01875209"
-"Institute of Brain, Behavior and Immunology",460 Medical Center Dr,"39.99287527","-83.01880099"
-Davis Medical Research Center,480 Medical Center Dr,"39.99258136","-83.02013659"
-Dodd Hall,480 Medical Center Dr,"39.99285523","-83.01984032"
-McCampbell Hall,1581 Dodd Dr,"39.9935717","-83.02053873"
-Prior Hall,376 W 10th Ave,"39.99477158","-83.0170996"
-Howlett Greenhouses,680 Vernon Tharp St,"40.00210284","-83.02832483"
-University Hospital - Rhodes Hall,450 W 10th Ave,"39.99515458","-83.01805434"
-Bus Shelter 24 - St John Arena WB,380 Woody Hayes Dr,"40.0043070713","-83.0207602451"
-Bus Shelter 25 - Ag Campus WB,628 Woody Hayes Dr,"40.00457578","-83.02641389"
-Bus Shelter 20 - Ag Campus EB,629 Woody Hayes Dr,"40.00424973","-83.02653617"
-James Cancer Hospital,460 W 10th Ave,"39.99495612","-83.01966815"
-Bus Shelter 51 - RPAC Plaza,1901 Tuttle Park Pl,"40.000521977713","-83.0181986258651"
-Bus Shelter 23 - Mid Towers NB,1880 Cannon Dr,"39.9994281818202","-83.0222714584334"
-Bus Shelter 32 - Med Center and 9th Ave,325 Medical Center Dr,"39.9930498827488","-83.0172394977098"
-Gas House 22,2178 Olentangy River Rd,"40.0054998833934","-83.0230376474932"
-Ornamental Plant Germplasm Storage,670 Vernon Tharp St,"40.002191","-83.027793"
-Covered Walkway - Med Center,,"39.99658681","-83.01780528"
-Herrick Dr Transit Hub,384 John H Herrick Dr,"39.99765031","-83.01810148"
-Pump House - Cannon Dr,1543 Cannon Dr,"39.9918742331204","-83.0223978671074"
-Parking Garage - Wexner Medical Center,527 W 10th Ave,"39.9931513930257","-83.0213822512967"
-Stanton Veterinary Clinic,655 Vernon L Tharp St,"40.0010400270957","-83.0261652422607"
-University Hospital,520 W 10th Ave,"39.99494709","-83.02117783"
-Herrick Meter Building,621 John H Herrick Dr,"39.99771405","-83.02452751"
-Parking Garage - Old Cannon,1512 Old Cannon Dr,"39.9917219234193","-83.0198295015969"
-Coffey Rd Recreation Complex,1966 Coffey Rd,"40.0018199","-83.0259906"
-Ohio Stadium,411 Woody Hayes Dr,"40.00167046","-83.01972909"
-Maintenance Building,2000 Tuttle Park Pl,"40.0022105","-83.01753341"
-Water Treatment,1966 Tuttle Park Pl,"40.00136975","-83.01714332"
-Smith Electrical Substation,1960 Tuttle Park Pl,"40.0010852","-83.01763519"
-Underground Pump Station - Cannon Dr,1920 Cannon Dr,"40.00023328","-83.02110571"
-Chadwick Learning Gardens Gazebo,2001 Fyffe Ct,"40.003044","-83.027502"
-Parking Garage - Tuttle Park Pl,2050 Tuttle Park Pl,"40.00285342","-83.0171453"
-Bus Shelter 22 - Mid Towers SB,1880 Cannon Dr,"39.9992508372","-83.0225700768"
-Bus Shelter 401 - University Hospital W,500 W 12th Ave,"39.9958226583","-83.0207432696"
-Bus Shelter 401 - University Hospital E,500 W 12th Ave,"39.9958283337","-83.0206475616"
-Bus Shelter 21 - St John Arena EB,379 Woody Hayes Dr,"40.0040557612","-83.0207472852"
-Ohio Stadium Broadcast Support,1924 Cannon Dr,"40.000375","-83.021716"
-Recreation and Physical Activity Center,337 Annie & John Glenn Ave,"39.9995101","-83.0183801"
-Orton Hall,155 S Oval Mall,"39.99832824","-83.01193358"
-Hayes Hall,108 N Oval Mall,"40.00053815","-83.01116118"
-Hale Hall,154 W 12th Ave,"39.99701838","-83.01176493"
-Parking Garage - Ninth Ave W,355 W 9th Ave,"39.99273798","-83.01666659"
-Telecommunications Network Center,320 W 8th Ave,"39.99247931","-83.01522755"
-Mershon Center,1501 Neil Ave,"39.99182518","-83.014346"
-Pennsylvania Place,1478 Pennsylvania Ave,"39.99146045","-83.01481562"
-Jesse Owens Recreation Center South,175 W 11th Ave,"39.99501105","-83.01186051"
-Parking Garage - Eleventh Ave,229 W 11th Ave,"39.9951312","-83.01301546"
-William Hall Complex - Neil Building,1578 Neil Ave,"39.99383921","-83.01398829"
-William Hall Complex - Scholars House West,239 W 10th Ave,"39.99409928","-83.01351541"
-Pomerene Alumnae Scholarship House,231 W 10th Ave,"39.99407885","-83.01327442"
-Hanley Alumnae Scholarship House,225 W 10th Ave,"39.99409215","-83.01312409"
-William Hall Complex - Scholars House East,221 W 10th Ave,"39.99407695","-83.012897"
-William Hall Complex - Worthington Building,203 W 10th Ave,"39.9939961","-83.01251588"
-Siebert Hall,184 W 11th Ave,"39.99596568","-83.01228292"
-Paterson Hall,191 W 12th Ave,"39.99639008","-83.01253395"
-Fechko Alumnae Scholarship House,220-222 W 11th Ave,"39.99582458","-83.01325237"
-Canfield Hall,236 W 11th Ave,"39.99600422","-83.01349155"
-"Eleventh Ave, 53 W",53 W 11th Ave,"39.99511373","-83.00872633"
-"Eleventh Ave, 45 W",45 W 11th Ave,"39.99512087","-83.00858569"
-Barrett House,88 W Woodruff Ave,"40.00471762","-83.01101708"
-Norton House,2114 Neil Ave,"40.00482563","-83.013875"
-Archer House,2130 Neil Ave,"40.00527853","-83.0140993"
-Gateway C,1590 N High St,"39.99438927","-83.0062499"
-Gateway A,1595 N High St,"39.99466684","-83.00735996"
-Gateway B,1620 N High St,"39.99524398","-83.00666945"
-Parking Garage - Lane Ave,2105 Neil Ave,"40.00561224","-83.01617021"
-Mack Hall,1698 Neil Ave,"39.99598476","-83.0141905"
-Bradley Hall,221 W 12th Ave,"39.99656235","-83.01329387"
-Oxley Hall,1712 Neil Ave,"39.99654916","-83.01439966"
-Kennedy Commons,251 W 12th Ave,"39.99659471","-83.01398858"
-Kuhn Honors and Scholars House,220 W 12th Ave,"39.99733634","-83.01337357"
-Faculty Club,181 S Oval Mall,"39.99825997","-83.01269447"
-Psychology Building,1835 Neil Ave,"39.99852017","-83.01626613"
-Cunz Hall,1841 Neil Ave,"39.99865913","-83.01703571"
-Lazenby Hall,1827 Neil Ave Mall,"39.99857556","-83.01571289"
-Thompson Library,1858 Neil Ave Mall,"39.99925188","-83.01488152"
-Wilce Student Health Center,1875 Millikin Rd,"39.99958173","-83.01642728"
-Townshend Hall,1885 Neil Ave Mall,"39.99977583","-83.01579784"
-Independence Hall,1923 Neil Ave Mall,"40.00035766","-83.01575914"
-University Hall,230 N Oval Mall,"40.00052277","-83.01443196"
-Bricker Hall,190 N Oval Mall,"40.00062997","-83.01338995"
-Derby Hall,154 N Oval Mall,"40.00075608","-83.01242693"
-Hopkins Hall,128 N Oval Mall,"40.00087349","-83.01154836"
-Parking Garage - Arps,1990 College Rd,"40.00276967","-83.00996725"
-Pfahl Hall,280 W Woodruff Ave,"40.00432615","-83.01647741"
-Gerlach Hall,2108 Neil Ave,"40.00492136","-83.01489497"
-Jennings Hall,1735 Neil Ave,"39.99673985","-83.0156515"
-Parking Garage - Ninth Ave E,345 W 9th Ave,"39.99297309","-83.01557041"
-"Eleventh Ave, 33 W",33 W 11th Ave,"39.99501532","-83.00806834"
-Gateway D,1550 N High St,"39.99378009","-83.00620601"
-Younkin Success Center,1640 Neil Ave,"39.99483229","-83.01412854"
-"Highland St, 1615",1615 Highland St,"39.99478552","-83.01111431"
-German House,141 W 11th Ave,"39.99522027","-83.01112952"
-Mendenhall Laboratory,125 S Oval Mall,"39.99839396","-83.01114826"
-Wexner Center for the Arts,1871 N High St,"40.00082115","-83.00948504"
-"Chilled Water Plant, East Regional",30 W 18th Ave,"40.00264794","-83.0092664"
-Postle Hall,305 W 12th Ave,"39.99605682","-83.01614904"
-University Hospital - Pavilion,300 W 10th Ave,"39.99561053","-83.01644197"
-Aronoff Laboratory,318 W 12th Ave,"39.99678149","-83.01676517"
-Campbell Hall,1787 Neil Ave,"39.99775633","-83.01581751"
-Graves Hall,333 W 10th Ave,"39.99386197","-83.01585119"
-Newton Hall,295 W 10th Ave,"39.99398816","-83.01486554"
-Bus Shelter 44 - Ohio Union NB,1740 College Rd,"39.9978650140372","-83.0095650494792"
-Bus Shelter 43 - Ohio Union SB,1741 College Rd,"39.9978136661598","-83.0098297702932"
-Bus Shelter 55 - Blackburn House,116 W Woodruff Ave,"40.00401006","-83.01267848"
-Bus Shelter 58 - Fontana Lab,145 W Woodruff Ave,"40.0038264285489","-83.0128893860122"
-Bus Shelter 56 - Mason Hall,282 W Woodruff Ave,"40.0041226661981","-83.0155655950086"
-Bus Shelter 57 - Knowlton Hall,275 W Woodruff Ave,"40.0039781717356","-83.0161411189449"
-Curl Hall,80 W Woodruff Ave,"40.00428073","-83.01095109"
-Nosker House,124 W Woodruff Ave,"40.00484522","-83.01210824"
-Mirror Lake Pump House,1782 Neil Ave,"39.9979634125005","-83.0133192836673"
-"Highland St, 1619",1619 Highland St,"39.99489287","-83.01113462"
-Residence on Tenth,230 W 10th Ave,"39.9945947","-83.01292946"
-Bus Shelter 34 - Meiling Hall,370 W 9th Ave,"39.9934368007","-83.0167045482"
-Davis Tower,North Residential Town Square,"40.004958","-83.012943"
-"Highland St, 1596",1596 Highland St,"39.994478","-83.010739"
-"Neil Ave, 1618-1624",1618-1624 Neil Ave,"39.99451536","-83.01416092"
-Hughes Hall,1899 College Rd,"40.00087263","-83.01078816"
-"Theatre, Film and Media Arts Building",1932 College Rd,"40.0017902410817","-83.0101716327005"
-Morrison Tower,196 W 11th Ave,"39.99583711","-83.01278661"
-Mershon Auditorium,1871 N High St,"40.00054269","-83.00895461"
-Optometry Clinic,1664 Neil Ave,"39.9953445927001","-83.0140852292595"
-Heminger Hall,1577 Neil Ave,"39.9935607031221","-83.014780986786"
-"Eleventh Ave, 75 W",75 W 11th Ave,"39.9951718258586","-83.0094077707187"
+Bus Shelter 102 - Stores and Receiving,2600 Kenny Rd,40.01357882,-83.0356928
+FAES International Programs Office,921 Chatham Ln Ste 111,40.0192198,-83.03671121
+Pharmacy Medication Management Program,921 Chatham Ln Ste 100,40.01920955,-83.03649616
+OSU Center for Human Resource Research,921 Chatham Ln Ste 200,40.01913503,-83.03661305
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Parking Garage - Neil Ave,1801 Neil Ave,39.99762339,-83.01742797
+Converse Hall,2121 Tuttle Park Pl,40.00509444,-83.01748953
+Plumb Hall,2027 Coffey Rd,40.00355924,-83.02666443
+Agricultural Administration,2120 Fyffe Rd,40.00542636,-83.02722587
+Agricultural Engineering Building,590 Woody Hayes Dr,40.00551784,-83.02498459
+Chiller Plant South Campus Central,1740 Cannon Dr,39.99662417,-83.02140535
+Evans Hall,520 King Ave,39.99105724,-83.02004795
+Parking Garage - SafeAuto Hospitals,1585 Westpark St,39.99345837,-83.01824208
+Herrick Dr 393,393 John H Herrick Dr,39.99705209,-83.01769688
+Women's Field House,1790 Cannon Dr,39.99810491,-83.02107561
+Lincoln Tower,1800 Cannon Dr,39.99846301,-83.02196661
+Veterinary Medicine Academic,1900 Coffey Rd,39.99952908,-83.02660826
+Recreation and Physical Activity Center,337 Annie & John Glenn Ave,39.9995101,-83.0183801
+Morrill Tower,1900 Cannon Dr,40.00003865,-83.02187836
+Sisson Hall,1920 Coffey Rd,40.00001366,-83.02565221
+Goss Laboratory,1925 Coffey Rd,39.99999697,-83.02755092
+Physical Activity and Education Services - PAES,305 Annie & John Glenn Ave,39.99983294,-83.01723863
+Ornamental Plant Germplasm Center,670 Vernon Tharp St,40.00191214,-83.02776636
+Howlett Hall,2001 Fyffe Ct,40.00272238,-83.02809523
+Kottman Hall,2021 Coffey Rd,40.00265631,-83.02684494
+Ice Rink,390 Woody Hayes Dr,40.0052673,-83.01826165
+French Field House,460 Woody Hayes Dr,40.00538261,-83.02040663
+St John Arena,410 Woody Hayes Dr,40.00533238,-83.0191574
+McCorkle Aquatic Pavilion,1847 Neil Ave,39.99837771,-83.01793427
+OSU Electric Substation,1735 Cannon Dr,39.99671651,-83.02253584
+Gas Meter House,1925 Coffey Rd,39.99954256,-83.02770963
+Veterinary Medical Center,601 Vernon Tharp St,40.00086499,-83.02768459
+Learning Gardens Storage Shed,680 Vernon Tharp St,40.00217422,-83.02844739
+University Hospital - Doan Hall,410 W 10th Ave,39.99561579,-83.01762976
+Twelfth Ave 395 W,395 W 12th Ave,39.99594271,-83.01792301
+Comprehensive Cancer Center,410 W 12th Ave,39.99658566,-83.01829262
+Wiseman Hall,400 W 12th Ave,39.99665128,-83.01806205
+Tzagournis Medical Research Facility,420 W 12th Ave,39.99643129,-83.01875106
+Biomedical Research Tower,460 W 12th Ave,39.99651244,-83.0193251
+Biological Sciences Greenhouses,332 W 12th Ave,39.99671921,-83.01744542
+Parking Garage - Twelfth Ave,340 W 12th Ave,39.99650726,-83.01740631
+Riffe Building,496 W 12th Ave,39.99674263,-83.02043704
+Biological Sciences Building,484 W 12th Ave,39.99649622,-83.02007965
+Parks Hall,500 W 12th Ave,39.99638371,-83.02093848
+Parking Garage - Biological Science Building,484 W 12th Ave,39.99635088,-83.02005397
+Harding Hospital,1670 Upham Dr,39.99563476,-83.01996908
+Davis Heart and Lung Research Institute,473 W 12th Ave,39.99567514,-83.01924594
+Ross Heart Hospital,452 W 10th Ave,39.99448108,-83.01843745
+Atwell Hall,453 W 10th Ave,39.9936196,-83.01875209
+Institute of Brain Behavior and Immunology,460 Medical Center Dr,39.99287527,-83.01880099
+Davis Medical Research Center,480 Medical Center Dr,39.99258136,-83.02013659
+Dodd Hall,480 Medical Center Dr,39.99285523,-83.01984032
+McCampbell Hall,1581 Dodd Dr,39.9935717,-83.02053873
+Prior Hall,376 W 10th Ave,39.99477158,-83.0170996
+Howlett Greenhouses,680 Vernon Tharp St,40.00210284,-83.02832483
+University Hospital - Rhodes Hall,450 W 10th Ave,39.99515458,-83.01805434
+Bus Shelter 24 - St John Arena WB,380 Woody Hayes Dr,40.00430707,-83.02076025
+Bus Shelter 25 - Ag Campus WB,628 Woody Hayes Dr,40.00457578,-83.02641389
+Bus Shelter 20 - Ag Campus EB,629 Woody Hayes Dr,40.00424973,-83.02653617
+James Cancer Hospital,460 W 10th Ave,39.99495612,-83.01966815
+Bus Shelter 51 - RPAC Plaza,1901 Tuttle Park Pl,40.00052198,-83.01819863
+Bus Shelter 23 - Mid Towers NB,1880 Cannon Dr,39.99942818,-83.02227146
+Bus Shelter 32 - Med Center and 9th Ave,325 Medical Center Dr,39.99304988,-83.0172395
+Gas House 22,2178 Olentangy River Rd,40.00549988,-83.02303765
+Ornamental Plant Germplasm Storage,670 Vernon Tharp St,40.002191,-83.027793
+Covered Walkway - Med Center,,39.99658681,-83.01780528
+Herrick Dr Transit Hub,384 John H Herrick Dr,39.99765031,-83.01810148
+Pump House - Cannon Dr,1543 Cannon Dr,39.99187423,-83.02239787
+Parking Garage - Wexner Medical Center,527 W 10th Ave,39.99315139,-83.02138225
+Stanton Veterinary Clinic,655 Vernon L Tharp St,40.00104003,-83.02616524
+University Hospital,520 W 10th Ave,39.99494709,-83.02117783
+Herrick Meter Building,621 John H Herrick Dr,39.99771405,-83.02452751
+Parking Garage - Old Cannon,1512 Old Cannon Dr,39.99172192,-83.0198295
+Coffey Rd Recreation Complex,1966 Coffey Rd,40.0018199,-83.0259906
+Ohio Stadium,411 Woody Hayes Dr,40.00167046,-83.01972909
+Maintenance Building,2000 Tuttle Park Pl,40.0022105,-83.01753341
+Water Treatment,1966 Tuttle Park Pl,40.00136975,-83.01714332
+Smith Electrical Substation,1960 Tuttle Park Pl,40.0010852,-83.01763519
+Underground Pump Station - Cannon Dr,1920 Cannon Dr,40.00023328,-83.02110571
+Chadwick Learning Gardens Gazebo,2001 Fyffe Ct,40.003044,-83.027502
+Parking Garage - Tuttle Park Pl,2050 Tuttle Park Pl,40.00285342,-83.0171453
+Bus Shelter 22 - Mid Towers SB,1880 Cannon Dr,39.99925084,-83.02257008
+Bus Shelter 401 - University Hospital W,500 W 12th Ave,39.99582266,-83.02074327
+Bus Shelter 401 - University Hospital E,500 W 12th Ave,39.99582833,-83.02064756
+Bus Shelter 21 - St John Arena EB,379 Woody Hayes Dr,40.00405576,-83.02074729
+Ohio Stadium Broadcast Support,1924 Cannon Dr,40.000375,-83.021716
+Recreation and Physical Activity Center,337 Annie & John Glenn Ave,39.9995101,-83.0183801
+Orton Hall,155 S Oval Mall,39.99832824,-83.01193358
+Hayes Hall,108 N Oval Mall,40.00053815,-83.01116118
+Hale Hall,154 W 12th Ave,39.99701838,-83.01176493
+Parking Garage - Ninth Ave W,355 W 9th Ave,39.99273798,-83.01666659
+Telecommunications Network Center,320 W 8th Ave,39.99247931,-83.01522755
+Mershon Center,1501 Neil Ave,39.99182518,-83.014346
+Pennsylvania Place,1478 Pennsylvania Ave,39.99146045,-83.01481562
+Jesse Owens Recreation Center South,175 W 11th Ave,39.99501105,-83.01186051
+Parking Garage - Eleventh Ave,229 W 11th Ave,39.9951312,-83.01301546
+William Hall Complex - Neil Building,1578 Neil Ave,39.99383921,-83.01398829
+William Hall Complex - Scholars House West,239 W 10th Ave,39.99409928,-83.01351541
+Pomerene Alumnae Scholarship House,231 W 10th Ave,39.99407885,-83.01327442
+Hanley Alumnae Scholarship House,225 W 10th Ave,39.99409215,-83.01312409
+William Hall Complex - Scholars House East,221 W 10th Ave,39.99407695,-83.012897
+William Hall Complex - Worthington Building,203 W 10th Ave,39.9939961,-83.01251588
+Siebert Hall,184 W 11th Ave,39.99596568,-83.01228292
+Paterson Hall,191 W 12th Ave,39.99639008,-83.01253395
+Fechko Alumnae Scholarship House,220-222 W 11th Ave,39.99582458,-83.01325237
+Canfield Hall,236 W 11th Ave,39.99600422,-83.01349155
+Eleventh Ave 53 W,53 W 11th Ave,39.99511373,-83.00872633
+Eleventh Ave 45 W,45 W 11th Ave,39.99512087,-83.00858569
+Barrett House,88 W Woodruff Ave,40.00471762,-83.01101708
+Norton House,2114 Neil Ave,40.00482563,-83.013875
+Archer House,2130 Neil Ave,40.00527853,-83.0140993
+Gateway C,1590 N High St,39.99438927,-83.0062499
+Gateway A,1595 N High St,39.99466684,-83.00735996
+Gateway B,1620 N High St,39.99524398,-83.00666945
+Parking Garage - Lane Ave,2105 Neil Ave,40.00561224,-83.01617021
+Mack Hall,1698 Neil Ave,39.99598476,-83.0141905
+Bradley Hall,221 W 12th Ave,39.99656235,-83.01329387
+Oxley Hall,1712 Neil Ave,39.99654916,-83.01439966
+Kennedy Commons,251 W 12th Ave,39.99659471,-83.01398858
+Kuhn Honors and Scholars House,220 W 12th Ave,39.99733634,-83.01337357
+Faculty Club,181 S Oval Mall,39.99825997,-83.01269447
+Psychology Building,1835 Neil Ave,39.99852017,-83.01626613
+Cunz Hall,1841 Neil Ave,39.99865913,-83.01703571
+Lazenby Hall,1827 Neil Ave Mall,39.99857556,-83.01571289
+Thompson Library,1858 Neil Ave Mall,39.99925188,-83.01488152
+Wilce Student Health Center,1875 Millikin Rd,39.99958173,-83.01642728
+Townshend Hall,1885 Neil Ave Mall,39.99977583,-83.01579784
+Independence Hall,1923 Neil Ave Mall,40.00035766,-83.01575914
+University Hall,230 N Oval Mall,40.00052277,-83.01443196
+Bricker Hall,190 N Oval Mall,40.00062997,-83.01338995
+Derby Hall,154 N Oval Mall,40.00075608,-83.01242693
+Hopkins Hall,128 N Oval Mall,40.00087349,-83.01154836
+Parking Garage - Arps,1990 College Rd,40.00276967,-83.00996725
+Pfahl Hall,280 W Woodruff Ave,40.00432615,-83.01647741
+Gerlach Hall,2108 Neil Ave,40.00492136,-83.01489497
+Jennings Hall,1735 Neil Ave,39.99673985,-83.0156515
+Parking Garage - Ninth Ave E,345 W 9th Ave,39.99297309,-83.01557041
+Eleventh Ave 33 W,33 W 11th Ave,39.99501532,-83.00806834
+Gateway D,1550 N High St,39.99378009,-83.00620601
+Younkin Success Center,1640 Neil Ave,39.99483229,-83.01412854
+Highland St 1615,1615 Highland St,39.99478552,-83.01111431
+German House,141 W 11th Ave,39.99522027,-83.01112952
+Mendenhall Laboratory,125 S Oval Mall,39.99839396,-83.01114826
+Wexner Center for the Arts,1871 N High St,40.00082115,-83.00948504
+Chilled Water Plant East Regional,30 W 18th Ave,40.00264794,-83.0092664
+Postle Hall,305 W 12th Ave,39.99605682,-83.01614904
+University Hospital - Pavilion,300 W 10th Ave,39.99561053,-83.01644197
+Aronoff Laboratory,318 W 12th Ave,39.99678149,-83.01676517
+Campbell Hall,1787 Neil Ave,39.99775633,-83.01581751
+Graves Hall,333 W 10th Ave,39.99386197,-83.01585119
+Newton Hall,295 W 10th Ave,39.99398816,-83.01486554
+Bus Shelter 44 - Ohio Union NB,1740 College Rd,39.99786501,-83.00956505
+Bus Shelter 43 - Ohio Union SB,1741 College Rd,39.99781367,-83.00982977
+Bus Shelter 55 - Blackburn House,116 W Woodruff Ave,40.00401006,-83.01267848
+Bus Shelter 58 - Fontana Lab,145 W Woodruff Ave,40.00382643,-83.01288939
+Bus Shelter 56 - Mason Hall,282 W Woodruff Ave,40.00412267,-83.0155656
+Bus Shelter 57 - Knowlton Hall,275 W Woodruff Ave,40.00397817,-83.01614112
+Curl Hall,80 W Woodruff Ave,40.00428073,-83.01095109
+Nosker House,124 W Woodruff Ave,40.00484522,-83.01210824
+Mirror Lake Pump House,1782 Neil Ave,39.99796341,-83.01331928
+Highland St 1619,1619 Highland St,39.99489287,-83.01113462
+Residence on Tenth,230 W 10th Ave,39.9945947,-83.01292946
+Bus Shelter 34 - Meiling Hall,370 W 9th Ave,39.9934368,-83.01670455
+Davis Tower,North Residential Town Square,40.004958,-83.012943
+Highland St 1596,1596 Highland St,39.994478,-83.010739
+Neil Ave 1618-1624,1618-1624 Neil Ave,39.99451536,-83.01416092
+Hughes Hall,1899 College Rd,40.00087263,-83.01078816
+Theatre Film and Media Arts Building,1932 College Rd,40.00179024,-83.01017163
+Morrison Tower,196 W 11th Ave,39.99583711,-83.01278661
+Mershon Auditorium,1871 N High St,40.00054269,-83.00895461
+Optometry Clinic,1664 Neil Ave,39.99534459,-83.01408523
+Heminger Hall,1577 Neil Ave,39.9935607,-83.01478099
+Eleventh Ave 75 W,75 W 11th Ave,39.99517183,-83.00940777
 St. Stephen's Episcopal Church,30 W Woodruff Ave,,
-University Square North,14 E 15th Ave,"40.000572495944","-83.0076911120617"
-University Square South,15 E 15th Ave,"39.9992401136102","-83.00742844231"
-WOSU,1800 N Pearl St,"39.9991877690328","-83.0068523177365"
-Creative Living 2,150 W 10th Ave,"39.9947038","-83.0115209"
-Enarson Classroom Building,2009 Millikin Rd,"40.00216943","-83.01683347"
-Generator Building,1982 Tuttle Park Pl,"40.00172751","-83.01690044"
-Dreese Laboratories,2015 Neil Ave,"40.00222129","-83.01599036"
-Baker Systems Engineering,1971 Neil Ave,"40.00159622","-83.01591664"
-Fry Hall,338 W 10th Ave,"39.99465239","-83.01635848"
-Meiling Hall,370 W 9th Ave,"39.99412359","-83.01688932"
-Pomerene Hall,1760 Neil Ave,"39.99735998","-83.01446185"
-Eighteenth Avenue Library,175 W 18th Ave,"40.0016329","-83.01333843"
-Hagerty Hall,1775 College Rd,"39.99860531","-83.01030783"
-North Recreation Center,149 W Lane Ave,"40.00528535","-83.01277456"
-Knowlton Hall,275 W Woodruff Ave,"40.00359907","-83.01678866"
-Engineering Research and Education Laboratories,2041 College Rd,"40.00353364","-83.01168483"
-Fontana Laboratories,140 W 19th Ave,"40.0033461930114","-83.0124051842146"
-CBEC,151 W Woodruff Ave,"40.00342244","-83.0134007"
-Physics Research Building,191 W Woodruff Ave,"40.00334823","-83.01424878"
-Smith Laboratory,174 W 18th Ave,"40.00243085","-83.01328279"
-McPherson Chemical Laboratory,140 W 18th Ave,"40.00252216","-83.01232949"
-Celeste Laboratory of Chemistry,120 W 18th Ave,"40.00269732","-83.01176721"
-Evans Laboratory,88 W 18th Ave,"40.00266349","-83.01109553"
-Newman and Wolfrom Laboratory of Chemistry,100 W 18th Ave,"40.0023758","-83.01136588"
-"Eighteenth Ave, 209 W",209 W 18th Ave,"40.00154113","-83.01416752"
-Mathematics Tower,231 W 18th Ave,"40.00150997","-83.01442906"
-Mathematics Building,231 W 18th Ave,"40.00147664","-83.01475734"
-Cockins Hall,1958 Neil Ave,"40.00124804","-83.01501866"
-Dulles Hall,230 Annie & John Glenn Ave,"40.00110502","-83.01440883"
-Denney Hall,164 Annie & John Glenn Ave,"40.00130993","-83.01252836"
-Stillman Hall,1947 College Rd,"40.00186513","-83.01099502"
-Scott Laboratory,201 W 19th Ave,"40.00231227","-83.01417566"
-Caldwell Laboratory,2024 Neil Ave,"40.00243311","-83.01503371"
-Journalism Building,242 W 18th Ave,"40.00199533","-83.01504486"
-Hitchcock Hall,2070 Neil Ave,"40.00357404","-83.01528456"
-Bolz Hall,2036 Neil Ave Mall,"40.00310156","-83.01502321"
-Parking Garage - Northwest,271 Ives Dr,"40.00295087","-83.01618113"
-Central Service Building,2003 Millikin Rd,"40.00180119","-83.01661558"
-McCracken Power Plant,2001 Millikin Rd,"40.00115169","-83.0166511"
+University Square North,14 E 15th Ave,40.0005725,-83.00769111
+University Square South,15 E 15th Ave,39.99924011,-83.00742844
+WOSU,1800 N Pearl St,39.99918777,-83.00685232
+Creative Living 2,150 W 10th Ave,39.9947038,-83.0115209
+Enarson Classroom Building,2009 Millikin Rd,40.00216943,-83.01683347
+Generator Building,1982 Tuttle Park Pl,40.00172751,-83.01690044
+Dreese Laboratories,2015 Neil Ave,40.00222129,-83.01599036
+Baker Systems Engineering,1971 Neil Ave,40.00159622,-83.01591664
+Fry Hall,338 W 10th Ave,39.99465239,-83.01635848
+Meiling Hall,370 W 9th Ave,39.99412359,-83.01688932
+Pomerene Hall,1760 Neil Ave,39.99735998,-83.01446185
+Eighteenth Avenue Library,175 W 18th Ave,40.0016329,-83.01333843
+Hagerty Hall,1775 College Rd,39.99860531,-83.01030783
+North Recreation Center,149 W Lane Ave,40.00528535,-83.01277456
+Knowlton Hall,275 W Woodruff Ave,40.00359907,-83.01678866
+Engineering Research and Education Laboratories,2041 College Rd,40.00353364,-83.01168483
+Fontana Laboratories,140 W 19th Ave,40.00334619,-83.01240518
+CBEC,151 W Woodruff Ave,40.00342244,-83.0134007
+Physics Research Building,191 W Woodruff Ave,40.00334823,-83.01424878
+Smith Laboratory,174 W 18th Ave,40.00243085,-83.01328279
+McPherson Chemical Laboratory,140 W 18th Ave,40.00252216,-83.01232949
+Celeste Laboratory of Chemistry,120 W 18th Ave,40.00269732,-83.01176721
+Evans Laboratory,88 W 18th Ave,40.00266349,-83.01109553
+Newman and Wolfrom Laboratory of Chemistry,100 W 18th Ave,40.0023758,-83.01136588
+Eighteenth Ave 209 W,209 W 18th Ave,40.00154113,-83.01416752
+Mathematics Tower,231 W 18th Ave,40.00150997,-83.01442906
+Mathematics Building,231 W 18th Ave,40.00147664,-83.01475734
+Cockins Hall,1958 Neil Ave,40.00124804,-83.01501866
+Dulles Hall,230 Annie & John Glenn Ave,40.00110502,-83.01440883
+Denney Hall,164 Annie & John Glenn Ave,40.00130993,-83.01252836
+Stillman Hall,1947 College Rd,40.00186513,-83.01099502
+Scott Laboratory,201 W 19th Ave,40.00231227,-83.01417566
+Caldwell Laboratory,2024 Neil Ave,40.00243311,-83.01503371
+Journalism Building,242 W 18th Ave,40.00199533,-83.01504486
+Hitchcock Hall,2070 Neil Ave,40.00357404,-83.01528456
+Bolz Hall,2036 Neil Ave Mall,40.00310156,-83.01502321
+Parking Garage - Northwest,271 Ives Dr,40.00295087,-83.01618113
+Central Service Building,2003 Millikin Rd,40.00180119,-83.01661558
+McCracken Power Plant,2001 Millikin Rd,40.00115169,-83.0166511
 Non-OSU,,,
-Bus Shelter 606 - Siebert Hall,184 W 11th Ave,"39.9955575680","-83.0119679429"
-Bus Shelter 410 - Eleventh Ave Garage,229 W 11th Ave,"39.9953948701","-83.0123088586"
-Bus Shelter 59 - Arps Hall,1990 College Rd,"40.0027177356","-83.0105755631"
-Weigel Hall,1866 College Rd,"40.000686","-83.0098319"
-Timashev Family Music Building,1900 College Rd,"40.001015898286","-83.010059111684"
-Ramseyer Hall,29 W Woodruff Ave,"40.00330585","-83.00963518"
-Arps Hall,1945 N High St,"40.00193109","-83.00946551"
-Blackwell Inn,2110 Tuttle Park Pl,"40.0048292","-83.01660658"
-Fisher Hall,2100 Neil Ave,"40.0049168","-83.01604067"
-Mason Hall,250 W Woodruff Ave,"40.00439826","-83.01546758"
-Schoenbaum Hall,210 W Woodruff Ave,"40.00432859","-83.01475293"
-Mendoza House,190 W Woodruff Ave,"40.00429995","-83.01418056"
-Scott House,160 W Woodruff Ave,"40.00438504","-83.01338547"
-Drackett Tower,191 W Lane Ave,"40.00553097","-83.01355031"
-Blackburn House,136 W Woodruff Ave,"40.00411991","-83.01256046"
-Haverfield House,112 W Woodruff Ave,"40.00410134","-83.01163725"
-Raney House,33 W Lane Ave,"40.00547485","-83.01002933"
-Bowen House,2125 N High St,"40.00536354","-83.00942096"
-Busch House,2115 N High St,"40.00475441","-83.00929663"
-Halloran House,60 W Woodruff Ave,"40.00457447","-83.0103805"
-Houck House,61 W Lane Ave,"40.00521286","-83.01110256"
-Jones Tower,123 W Lane Ave,"40.00534754","-83.01205943"
-Page Hall,1810 College Rd,"39.99915767","-83.00963725"
-Sullivant Hall,1813 N High St,"39.99945284","-83.00874701"
-Parking Garage - Ohio Union North,1780 College Rd,"39.99888119","-83.00893335"
-Parking Garage - Ohio Union South,1759 N High St,"39.99835062","-83.0088335"
-Ohio Union,1739 N High St,"39.99765973","-83.00864174"
-Drinko Hall,55 W 12th Ave,"39.99610527","-83.00827268"
-Baker Hall,"93, 113, & 129 W 12th Ave","39.99640032","-83.01033479"
-Smith-Steeb Hall,80 W 11th Ave,"39.99578145","-83.00948664"
-Park-Stradley Hall,120 W 11th Ave,"39.99583142","-83.01070492"
-Starling Loving Hall,320 W 10th Ave,"39.9949322","-83.01602227"
-Hamilton Hall,1645 Neil Ave,"39.99500717","-83.0151473"
-Bus Shelter 41 - Mack Hall,1716 Neil Ave,"39.9958848503","-83.0146039126"
-StateHouse Highline,1494 N High St,"39.9928371943","-83.0060813342"
+Bus Shelter 606 - Siebert Hall,184 W 11th Ave,39.99555757,-83.01196794
+Bus Shelter 410 - Eleventh Ave Garage,229 W 11th Ave,39.99539487,-83.01230886
+Bus Shelter 59 - Arps Hall,1990 College Rd,40.00271774,-83.01057556
+Weigel Hall,1866 College Rd,40.000686,-83.0098319
+Timashev Family Music Building,1900 College Rd,40.0010159,-83.01005911
+Ramseyer Hall,29 W Woodruff Ave,40.00330585,-83.00963518
+Arps Hall,1945 N High St,40.00193109,-83.00946551
+Blackwell Inn,2110 Tuttle Park Pl,40.0048292,-83.01660658
+Fisher Hall,2100 Neil Ave,40.0049168,-83.01604067
+Mason Hall,250 W Woodruff Ave,40.00439826,-83.01546758
+Schoenbaum Hall,210 W Woodruff Ave,40.00432859,-83.01475293
+Mendoza House,190 W Woodruff Ave,40.00429995,-83.01418056
+Scott House,160 W Woodruff Ave,40.00438504,-83.01338547
+Drackett Tower,191 W Lane Ave,40.00553097,-83.01355031
+Blackburn House,136 W Woodruff Ave,40.00411991,-83.01256046
+Haverfield House,112 W Woodruff Ave,40.00410134,-83.01163725
+Raney House,33 W Lane Ave,40.00547485,-83.01002933
+Bowen House,2125 N High St,40.00536354,-83.00942096
+Busch House,2115 N High St,40.00475441,-83.00929663
+Halloran House,60 W Woodruff Ave,40.00457447,-83.0103805
+Houck House,61 W Lane Ave,40.00521286,-83.01110256
+Jones Tower,123 W Lane Ave,40.00534754,-83.01205943
+Page Hall,1810 College Rd,39.99915767,-83.00963725
+Sullivant Hall,1813 N High St,39.99945284,-83.00874701
+Parking Garage - Ohio Union North,1780 College Rd,39.99888119,-83.00893335
+Parking Garage - Ohio Union South,1759 N High St,39.99835062,-83.0088335
+Ohio Union,1739 N High St,39.99765973,-83.00864174
+Drinko Hall,55 W 12th Ave,39.99610527,-83.00827268
+Baker Hall,93 113 & 129 W 12th Ave,39.99640032,-83.01033479
+Smith-Steeb Hall,80 W 11th Ave,39.99578145,-83.00948664
+Park-Stradley Hall,120 W 11th Ave,39.99583142,-83.01070492
+Starling Loving Hall,320 W 10th Ave,39.9949322,-83.01602227
+Hamilton Hall,1645 Neil Ave,39.99500717,-83.0151473
+Bus Shelter 41 - Mack Hall,1716 Neil Ave,39.99588485,-83.01460391
+StateHouse Highline,1494 N High St,39.99283719,-83.00608133
 ,,,
 ,,,
-Fawcett Center for Tomorrow,2400 Olentangy River Rd,"40.01071684","-83.02088082"
-Athletic Maintenance,2402 Fred Taylor Dr,"40.01107157","-83.02623545"
-Wetland Bike Shelter,352 W Dodridge St,"40.02071982","-83.01725697"
-Athletics Outdoor Facility Support Building,2661 Defiance Dr,"40.01582278","-83.02746635"
-Maintenance Storage Shed,2661 Defiance Dr,"40.01598211","-83.02774151"
-Heffner Wetland Research and Education,352 W Dodridge St,"40.01899584","-83.01961321"
-Longaberger Alumni House,2200 Olentangy River Rd,"40.00880122","-83.02129443"
-Lawrence Tower,328 W Lane Ave,"40.00724257","-83.01858715"
-Parking Garage - W Lane Ave,322 W Lane Ave,"40.00720963","-83.01796821"
-"Lane Ave, 300 W",300 W Lane Ave,"40.00665531","-83.01771224"
-Nicklaus Museum,2355 Olentangy River Rd,"40.00985166","-83.02361309"
-4-H Center,2201 Fred Taylor Dr,"40.00789332","-83.02851216"
-Bloch Cancer Survivors Plaza,2180 Olentangy River Rd,"40.00718474","-83.02268278"
-Buckeye Village Community Center,2724 Defiance Dr,"40.0151828","-83.02576169"
-Bill Davis Baseball Stadium,650 Borror Dr,"40.00938241","-83.02649134"
-Transmitter - WOSU-FM,350 W Dodridge St,"40.01736144","-83.01991447"
-"Dodridge St, 250 W",250 W Dodridge St,"40.01672107","-83.01893882"
-Gas House 12,2410 Olentangy River Rd,"40.01145999","-83.02083438"
-Woody Hayes Athletic Center,535 Irving Schottenstein Dr,"40.01239261","-83.02438206"
-Child Care Center,725 Ackerman Rd,"40.01656862","-83.02832247"
-Schottenstein Center,555 Borror Dr,"40.00758091","-83.02513483"
-"Ackerman Rd, 610",610 Ackerman Rd,"40.01971177","-83.0282947"
-Student Academic Services,281 W Lane Ave,"40.00601254","-83.01612716"
-Field Hockey and Outdoor Tennis Office,530 Irving Schottenstein Dr,"40.01437959","-83.02314944"
-"Dodridge St, 250 W - Shop",250 W Dodridge St,"40.0180500974","-83.0190390117"
-Schumaker Complex,615 Irving Schottenstein Dr,"40.012599","-83.025498"
-Varsity Outdoor Tennis Courts Control Room,530 Irving Schottenstein Dr,"40.01433968","-83.02393266"
-Sandefur Wetland Pavilion,352 W Dodridge St,"40.02039893","-83.01978065"
-Buckeye Field,2410 Fred Taylor Dr,"40.01172144","-83.0264057"
-Ty Tucker Tennis Center,600 Irving Schottenstein Dr,"40.0139804482952","-83.0249655588177"
-Jesse Owens Memorial Stadium,2450 Fred Taylor Dr,"40.01232112","-83.02802127"
-Field Hockey Press Box,550 Irving Schottenstein Dr,"40.01498458","-83.02416469"
-Lane Meter Building,2180 Olentangy River Rd,"40.0074134","-83.02244109"
-Lacrosse Stadium,630 Irving Schottenstein Dr,"40.0140630611751","-83.0264243231944"
-Lacrosse Locker Room Building,630 Irving Schottenstein Dr,"40.0146847422306","-83.025900532427"
-Covelli Center,2640 Fred Taylor Dr,"40.013862","-83.027722"
-Northwood-High Building,2231 N High St,"40.00773186","-83.01009907"
-Longaberger Alumni House - Club Car Garage,2200 Olentangy River Rd,"40.00885004","-83.02073367"
-"Dodridge St, 95 E",95 E Dodridge St,"40.01690064","-83.00934006"
-StateHouse Lane,150 W Lane Ave,"40.00655686","-83.01350408"
-StateHouse Norwich,250 W Norwich Ave,"40.00770886","-83.01632905"
-Bus Shelter 426 - Fred Taylor Dr,2450 Fred Taylor Dr,"40.0130588824","-83.0285241194"
-Torres House,187 W Lane Ave,"40.0059512","-83.01365501"
-Houston House,97 W Lane Ave,"40.00580503","-83.01166471"
-Taylor Tower,55 W Lane Ave,"40.00568221","-83.01068714"
-Jesse Owens Recreation Center North,2151 Neil Ave,"40.00592877","-83.01503422"
-Point on Lane,264 W Lane Ave,"40.0066155315","-83.0165925931"
-Parking Garage - Gateway E,75 E 11th Ave,"39.99405868","-83.00520016"
-Gateway F - North,43-71 E 11th Ave,"39.99455295","-83.00525888"
-Gateway F - South,42-68 E 9th Ave,"39.9935652","-83.00516118"
-Knight House,104 E 15th Ave,"40.00023807","-83.00511826"
-Graham Elementary & Middle School,140 E 16th Ave,"40.00145877","-83.00490167"
-Schoenbaum Family Center,175 E 7th Ave,"39.98950809","-83.00142636"
-"Fifth Ave, 1550 W","1550 W 5th Ave, Ste 100","39.9892448","-83.04796141"
-Galbreath Equine Center,685 Vernon Tharp St,"40.00119862","-83.02869861"
-Animal Science Building,2029 Fyffe Ct,"40.00363109","-83.02864867"
-"Ackerman Rd, 600",600 Ackerman Rd,"40.02007886","-83.02976835"
-Library Book Depository,2700 Kenny Rd,"40.01532159","-83.03620333"
-Stores and Receiving,2650 Kenny Rd,"40.01431382","-83.03555851"
-Printing Facility,2500 Kenny Rd,"40.01138284","-83.03433746"
-Waterman - Rothenbuhler Honey Bee Lab,2501 Carmack Rd,"40.01119055","-83.0406593"
-Turfgrass Foundation,2710 North Star Rd,"40.01360208","-83.04663208"
-Clinical Research and Innovation Facility,1960 Kenny Rd,"39.99944983","-83.0337253"
-"Kinnear Rd, 1275-1305",1275 Kinnear Rd,"39.99731478","-83.04246221"
-State of Ohio Computer Center,1320 Arthur Adams Dr,"40.00512874","-83.04659921"
-Sea Grant Boat Storage,1258 Kinnear Rd,"39.99980848","-83.0419671"
-Waterman - Turf Shed 1,2551 Carmack Rd,"40.01417674","-83.04544415"
-Waterman - Laboratory Headquarters,2490 Carmack Rd,"40.010336","-83.04005196"
-Quonset Hut 8,2383 Wood Ave,"40.00854445","-83.03393543"
-Quonset Hut 9,2381 Wood Ave,"40.00840763","-83.0338668"
-Grounds Maintenance Equipment Storage,2379 Wood Ave,"40.00827519","-83.03380757"
-Quonset Hut 11,2381 Wood Ave,"40.0079679","-83.03355194"
-Waterman - North Pole Barn,2623 Kenny Rd,"40.01489463","-83.04030533"
-Refuse Vehicle Storage,2564 Kenny Rd,"40.01260105","-83.03331935"
-Zoology Research Laboratory,1292 Kinnear Rd,"40.00045286","-83.04350089"
-Lacquer Paint House,1314 Kinnear Rd,"39.99979074","-83.04429814"
-"Ackerman Rd, 660",660 Ackerman Rd,"40.01890529","-83.03061545"
-Recreation Service,2200 Carmack Rd,"40.00566219","-83.03932984"
-"Kinnear Rd, 1165",1165 Kinnear Rd,"39.99741933","-83.03946659"
-"Kenny Rd, 1900",1900 Kenny Rd,"39.99840704","-83.03434362"
-"Kinnear Rd, 930 - Storage",930 Kinnear Rd,"39.99883468","-83.03240322"
-"Kinnear Rd, 1100",1100 Kinnear Rd,"39.99874651","-83.03782313"
-"Kinnear Rd, 960",960 Kinnear Rd,"39.99856903","-83.03367737"
-"Kenny Rd, 1929",1929 Kenny Rd,"39.99877781","-83.03557316"
-ElectroScience Laboratory,1320 Kinnear Rd,"39.99928514","-83.04512715"
-"Kinnear Rd, 1212-1218",1212-1218 Kinnear Rd,"39.99923032","-83.04029375"
-Research Center,1314 Kinnear Rd,"39.9990979","-83.0434438"
-Animal House Kinnear Research Center,1314 Kinnear Rd,"39.99952129","-83.04308026"
-Power House,1306 Kinnear Rd,"40.00001783","-83.04397711"
-"Kinnear Rd, 1224",1224 Kinnear Rd,"39.99990471","-83.0400604"
-Gas House 1,1224 Kinnear Rd,"40.0002555","-83.04043283"
-"Kenny Rd, 2006-2030",2006-2030 Kenny Rd,"40.00031651","-83.0332809"
-Center for Integrative Medicine,2000-2002 Kenny Rd,"40.00031545","-83.03421571"
-Morehouse Medical Plaza - Tower,2050 Kenny Rd,"40.00085331","-83.03386517"
-Reactor,1298 Kinnear Rd,"40.00112436","-83.04379943"
-Reactor Annex,1296 Kinnear Rd,"40.0013168","-83.04376079"
-Morehouse Medical Plaza - Concourse,2050 Kenny Rd,"40.00129371","-83.03154418"
-Morehouse Medical Plaza - Pavilion,2050 Kenny Rd,"40.00132283","-83.03287566"
-Bevis Hall,1080 Carmack Rd,"40.00287251","-83.03811302"
-Biotechnology Support Facility,1096 Carmack Rd,"40.00285581","-83.03874222"
-Adventure Recreation Center,855 Woody Hayes Dr,"40.00268456","-83.03176181"
-Rightmire Hall,1060 Carmack Rd,"40.00316116","-83.03744128"
-Scott Hall,1090 Carmack Rd,"40.00341844","-83.0387053"
-Pressey Hall,1070 Carmack Rd,"40.00394173","-83.03794182"
-Mount Hall,1050 Carmack Rd,"40.00405648","-83.0367706"
-Recreation Field Support and Utility,1048 Carmack Rd,"40.0045374","-83.03679375"
-Poultry Brooding House 2,722 W Lane Ave,"40.0072305","-83.02960829"
-Poultry Breeding House 3,708 W Lane Ave,"40.00738136","-83.02928301"
-"North Star Rd, 2470",2470 North Star Rd,"40.00846312","-83.04693935"
-Waterman - South Storage 2,2530 Carmack Rd,"40.01103499","-83.03836588"
-"Kinnear Rd, 760",760 Kinnear Rd,"39.99802775","-83.02913414"
-Salt Storage Shed,2570 Kenny Rd,"40.01224613","-83.03459517"
-Service Building Annex,2578 Kenny Rd,"40.01234885","-83.0358935"
-"Ackerman Rd, 700",700 Ackerman Rd,"40.01975019","-83.03312134"
-Steelwood Athletic Training Facility,1160 Steelwood Rd,"39.99600783","-83.03836571"
-"Kinnear Rd, 1315",1315 Kinnear Rd,"39.9971129","-83.04400189"
-Parker Food Science and Technology,2015 Fyffe Ct,"40.0029238","-83.02870006"
-Edison Joining Technology Center,1248 Arthur Adams Dr,"40.00625156","-83.04297216"
-"Kinnear Rd, 1260",1260 Kinnear Rd,"40.00004432","-83.04208351"
-Corrosive Storage,1264 Kinnear Rd,"40.00076305","-83.04205226"
-Waterman - South Storage 1,2510 Carmack Rd,"40.01084721","-83.03948922"
-OSU Histology Laboratory,1507 Chambers Rd,"39.99357645","-83.04772696"
-"Ackerman Rd, 690 - Shelter House",690 Ackerman Rd,"40.01945464","-83.03127181"
-"Ackerman Rd, 690 - Middle Storage",690 Ackerman Rd,"40.01924343","-83.03155186"
-"Ackerman Rd, 650",650 Ackerman Rd,"40.01899831","-83.02985918"
-"Kinnear Rd, 1245-1255",1245 Kinnear Rd,"39.99714962","-83.04122407"
-Satellite Communications Facility,1318 Kinnear Rd,"40.0026381","-83.04463609"
-Campus Shop,2469 Wood Ave,"40.01006119","-83.03457019"
-ElectroScience Laboratory Complex,1330 Kinnear Rd,"39.99890708","-83.04512908"
-Aquatic Ecology Laboratory Storage,1292 Kinnear Rd,"40.00044233","-83.04357352"
-Zoology Storage,1294 Kinnear Rd,"40.00015499","-83.04270122"
-Substation West Campus,1989 Kenny Road,"39.99970161","-83.03649937"
-Center for Automotive Research,930 Kinnear Rd,"39.99827884","-83.03277791"
-Sherman Studio Art Center,1055 Carmack Rd,"39.99973803","-83.03770611"
-Bulk Chemical Warehouse,2600 Kenny Rd,"40.01351979","-83.03507633"
-Waterman - Hort Shed 1,2511 Carmack Rd,"40.0113487959529","-83.0387625834979"
-Waterman - North Storage Shed 1,2623 Kenny Rd,"40.01499935","-83.0398659"
-enCORE Solar House,2235 Fred Taylor Dr,"40.00869521","-83.0299466"
-Sea Grant Boat Storage Shed 1,1258 Kinnear Rd,"39.99954421","-83.04204316"
-Sea Grant Boat Storage Shed 2,1258 Kinnear Rd,"39.99953","-83.04198024"
-"Ackerman Rd, 640",640 Ackerman Rd,"40.01955787","-83.0297919"
-"Ackerman Rd, 670",670 Ackerman Rd,"40.01954373","-83.03046938"
-"Ackerman Rd, 630",630 Ackerman Rd,"40.02003412","-83.02898894"
-"Ackerman Rd, 680",680 Ackerman Rd,"40.01996243","-83.03042543"
-Waterman - Pump House,2500 Carmack Rd,"40.0075133749843","-83.0375101863488"
-Bus Shelter 14 - Blankenship Hall,901 Woody Hayes Dr,"40.0031728816729","-83.0333386554954"
-Fisher Commons,900 Nettle Dr,"40.00565084","-83.03379149"
-Jameson Crane Sports Medicine Institute,2835 Fred Taylor Dr,"40.017874428187","-83.0319242609926"
-Bus Shelter 75 - Buckeye Lot Loop,2701 Fred Taylor Dr,"40.0159664151308","-83.0306716935348"
-Bus Shelter 94 - Carmack Lot 5 W,2133 Carmack Rd,"40.0027917026073","-83.0424467175499"
-Bus Shelter 95 - Carmack Lot 5 E,2133 Carmack Rd,"40.002907106509","-83.0411092100073"
-Aquatic Ecology Laboratory Boathouse,1296 Kinnear Rd,"40.0006021212663","-83.0435253482115"
-Zoology Research Laboratory Shed,1292 Kinnear Rd,"40.0006175015826","-83.042796334958"
-"W Lane Ave, 1285-1307",1285-1307 W Lane Ave,"40.00628283","-83.04451026"
-Child Care Center Garage,725 Ackerman Rd,"40.0167811582968","-83.0288078003416"
-Gas House 21,930 Kinnear Rd,"39.9979914999545","-83.0324760718833"
-Kunz-Brundige Extension Building,2548 Carmack Rd,"40.010954","-83.037663"
-Brine Building,2458 Wood Ave,"40.01031578","-83.03376333"
-Bus Shelter 404 - Carmack 3,1177 Carmack Rd,"40.00088084","-83.04017538"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Central Sterile Supply,2814 Kenny Rd,"40.0167943013882","-83.0361818753154"
-Cogeneration Plant,942 John H Herrick Dr,"40.0021659419582","-83.0290759896973"
-Waterman - Chemical Storage Building,,"40.0146606244329","-83.039928668837"
-Bus Shelter 18 - Kinnear Rd,1121 Kinnear Rd,"40.001743","-83.01039294"
-Andelyn Biosciences,1180 Arthur Adams Dr,"40.0064028552907","-83.0415739632155"
-Blankenship Hall,901 Woody Hayes Dr,"40.00231797","-83.03370875"
-4-H Center - Hoop Greenhouse A,2201 Fred Taylor Dr,"40.00793623","-83.02970933"
-4-H Center - Hoop Greenhouse D,2201 Fred Taylor Dr,"40.00756071","-83.02971494"
-4-H Center - Hoop Greenhouse B,2201 Fred Taylor Dr,"40.00779973","-83.02969812"
-4-H Center - Hoop Greenhouse C,2201 Fred Taylor Dr,"40.0076959","-83.02970589"
-Waterman - CEARC,2515 Carmack Rd,"40.0121487740192","-83.0395958213766"
-Equine Arena,836 John H Herrick Dr,"40.00075269","-83.0288126"
-Pelotonia Research Center,2255 Kenny Rd,"40.0051732804349","-83.0353333249338"
-Energy Advancement and Innovation Center,2281 Kenny Rd,"40.0058858654396","-83.0348617312896"
-James Outpatient Care,2121 Kenny Rd,"40.0021885024209","-83.0352458306515"
+Fawcett Center for Tomorrow,2400 Olentangy River Rd,40.01071684,-83.02088082
+Athletic Maintenance,2402 Fred Taylor Dr,40.01107157,-83.02623545
+Wetland Bike Shelter,352 W Dodridge St,40.02071982,-83.01725697
+Athletics Outdoor Facility Support Building,2661 Defiance Dr,40.01582278,-83.02746635
+Maintenance Storage Shed,2661 Defiance Dr,40.01598211,-83.02774151
+Heffner Wetland Research and Education,352 W Dodridge St,40.01899584,-83.01961321
+Longaberger Alumni House,2200 Olentangy River Rd,40.00880122,-83.02129443
+Lawrence Tower,328 W Lane Ave,40.00724257,-83.01858715
+Parking Garage - W Lane Ave,322 W Lane Ave,40.00720963,-83.01796821
+Lane Ave 300 W,300 W Lane Ave,40.00665531,-83.01771224
+Nicklaus Museum,2355 Olentangy River Rd,40.00985166,-83.02361309
+4-H Center,2201 Fred Taylor Dr,40.00789332,-83.02851216
+Bloch Cancer Survivors Plaza,2180 Olentangy River Rd,40.00718474,-83.02268278
+Buckeye Village Community Center,2724 Defiance Dr,40.0151828,-83.02576169
+Bill Davis Baseball Stadium,650 Borror Dr,40.00938241,-83.02649134
+Transmitter - WOSU-FM,350 W Dodridge St,40.01736144,-83.01991447
+Dodridge St 250 W,250 W Dodridge St,40.01672107,-83.01893882
+Gas House 12,2410 Olentangy River Rd,40.01145999,-83.02083438
+Woody Hayes Athletic Center,535 Irving Schottenstein Dr,40.01239261,-83.02438206
+Child Care Center,725 Ackerman Rd,40.01656862,-83.02832247
+Schottenstein Center,555 Borror Dr,40.00758091,-83.02513483
+Ackerman Rd 610,610 Ackerman Rd,40.01971177,-83.0282947
+Student Academic Services,281 W Lane Ave,40.00601254,-83.01612716
+Field Hockey and Outdoor Tennis Office,530 Irving Schottenstein Dr,40.01437959,-83.02314944
+Dodridge St 250 W - Shop,250 W Dodridge St,40.0180501,-83.01903901
+Schumaker Complex,615 Irving Schottenstein Dr,40.012599,-83.025498
+Varsity Outdoor Tennis Courts Control Room,530 Irving Schottenstein Dr,40.01433968,-83.02393266
+Sandefur Wetland Pavilion,352 W Dodridge St,40.02039893,-83.01978065
+Buckeye Field,2410 Fred Taylor Dr,40.01172144,-83.0264057
+Ty Tucker Tennis Center,600 Irving Schottenstein Dr,40.01398045,-83.02496556
+Jesse Owens Memorial Stadium,2450 Fred Taylor Dr,40.01232112,-83.02802127
+Field Hockey Press Box,550 Irving Schottenstein Dr,40.01498458,-83.02416469
+Lane Meter Building,2180 Olentangy River Rd,40.0074134,-83.02244109
+Lacrosse Stadium,630 Irving Schottenstein Dr,40.01406306,-83.02642432
+Lacrosse Locker Room Building,630 Irving Schottenstein Dr,40.01468474,-83.02590053
+Covelli Center,2640 Fred Taylor Dr,40.013862,-83.027722
+Northwood-High Building,2231 N High St,40.00773186,-83.01009907
+Longaberger Alumni House - Club Car Garage,2200 Olentangy River Rd,40.00885004,-83.02073367
+Dodridge St 95 E,95 E Dodridge St,40.01690064,-83.00934006
+StateHouse Lane,150 W Lane Ave,40.00655686,-83.01350408
+StateHouse Norwich,250 W Norwich Ave,40.00770886,-83.01632905
+Bus Shelter 426 - Fred Taylor Dr,2450 Fred Taylor Dr,40.01305888,-83.02852412
+Torres House,187 W Lane Ave,40.0059512,-83.01365501
+Houston House,97 W Lane Ave,40.00580503,-83.01166471
+Taylor Tower,55 W Lane Ave,40.00568221,-83.01068714
+Jesse Owens Recreation Center North,2151 Neil Ave,40.00592877,-83.01503422
+Point on Lane,264 W Lane Ave,40.00661553,-83.01659259
+Parking Garage - Gateway E,75 E 11th Ave,39.99405868,-83.00520016
+Gateway F - North,43-71 E 11th Ave,39.99455295,-83.00525888
+Gateway F - South,42-68 E 9th Ave,39.9935652,-83.00516118
+Knight House,104 E 15th Ave,40.00023807,-83.00511826
+Graham Elementary & Middle School,140 E 16th Ave,40.00145877,-83.00490167
+Schoenbaum Family Center,175 E 7th Ave,39.98950809,-83.00142636
+Fifth Ave 1550 W,1550 W 5th Ave Ste 100,39.9892448,-83.04796141
+Galbreath Equine Center,685 Vernon Tharp St,40.00119862,-83.02869861
+Animal Science Building,2029 Fyffe Ct,40.00363109,-83.02864867
+Ackerman Rd 600,600 Ackerman Rd,40.02007886,-83.02976835
+Library Book Depository,2700 Kenny Rd,40.01532159,-83.03620333
+Stores and Receiving,2650 Kenny Rd,40.01431382,-83.03555851
+Printing Facility,2500 Kenny Rd,40.01138284,-83.03433746
+Waterman - Rothenbuhler Honey Bee Lab,2501 Carmack Rd,40.01119055,-83.0406593
+Turfgrass Foundation,2710 North Star Rd,40.01360208,-83.04663208
+Clinical Research and Innovation Facility,1960 Kenny Rd,39.99944983,-83.0337253
+Kinnear Rd 1275-1305,1275 Kinnear Rd,39.99731478,-83.04246221
+State of Ohio Computer Center,1320 Arthur Adams Dr,40.00512874,-83.04659921
+Sea Grant Boat Storage,1258 Kinnear Rd,39.99980848,-83.0419671
+Waterman - Turf Shed 1,2551 Carmack Rd,40.01417674,-83.04544415
+Waterman - Laboratory Headquarters,2490 Carmack Rd,40.010336,-83.04005196
+Quonset Hut 8,2383 Wood Ave,40.00854445,-83.03393543
+Quonset Hut 9,2381 Wood Ave,40.00840763,-83.0338668
+Grounds Maintenance Equipment Storage,2379 Wood Ave,40.00827519,-83.03380757
+Quonset Hut 11,2381 Wood Ave,40.0079679,-83.03355194
+Waterman - North Pole Barn,2623 Kenny Rd,40.01489463,-83.04030533
+Refuse Vehicle Storage,2564 Kenny Rd,40.01260105,-83.03331935
+Zoology Research Laboratory,1292 Kinnear Rd,40.00045286,-83.04350089
+Lacquer Paint House,1314 Kinnear Rd,39.99979074,-83.04429814
+Ackerman Rd 660,660 Ackerman Rd,40.01890529,-83.03061545
+Recreation Service,2200 Carmack Rd,40.00566219,-83.03932984
+Kinnear Rd 1165,1165 Kinnear Rd,39.99741933,-83.03946659
+Kenny Rd 1900,1900 Kenny Rd,39.99840704,-83.03434362
+Kinnear Rd 930 - Storage,930 Kinnear Rd,39.99883468,-83.03240322
+Kinnear Rd 1100,1100 Kinnear Rd,39.99874651,-83.03782313
+Kinnear Rd 960,960 Kinnear Rd,39.99856903,-83.03367737
+Kenny Rd 1929,1929 Kenny Rd,39.99877781,-83.03557316
+ElectroScience Laboratory,1320 Kinnear Rd,39.99928514,-83.04512715
+Kinnear Rd 1212-1218,1212-1218 Kinnear Rd,39.99923032,-83.04029375
+Research Center,1314 Kinnear Rd,39.9990979,-83.0434438
+Animal House Kinnear Research Center,1314 Kinnear Rd,39.99952129,-83.04308026
+Power House,1306 Kinnear Rd,40.00001783,-83.04397711
+Kinnear Rd 1224,1224 Kinnear Rd,39.99990471,-83.0400604
+Gas House 1,1224 Kinnear Rd,40.0002555,-83.04043283
+Kenny Rd 2006-2030,2006-2030 Kenny Rd,40.00031651,-83.0332809
+Center for Integrative Medicine,2000-2002 Kenny Rd,40.00031545,-83.03421571
+Morehouse Medical Plaza - Tower,2050 Kenny Rd,40.00085331,-83.03386517
+Reactor,1298 Kinnear Rd,40.00112436,-83.04379943
+Reactor Annex,1296 Kinnear Rd,40.0013168,-83.04376079
+Morehouse Medical Plaza - Concourse,2050 Kenny Rd,40.00129371,-83.03154418
+Morehouse Medical Plaza - Pavilion,2050 Kenny Rd,40.00132283,-83.03287566
+Bevis Hall,1080 Carmack Rd,40.00287251,-83.03811302
+Biotechnology Support Facility,1096 Carmack Rd,40.00285581,-83.03874222
+Adventure Recreation Center,855 Woody Hayes Dr,40.00268456,-83.03176181
+Rightmire Hall,1060 Carmack Rd,40.00316116,-83.03744128
+Scott Hall,1090 Carmack Rd,40.00341844,-83.0387053
+Pressey Hall,1070 Carmack Rd,40.00394173,-83.03794182
+Mount Hall,1050 Carmack Rd,40.00405648,-83.0367706
+Recreation Field Support and Utility,1048 Carmack Rd,40.0045374,-83.03679375
+Poultry Brooding House 2,722 W Lane Ave,40.0072305,-83.02960829
+Poultry Breeding House 3,708 W Lane Ave,40.00738136,-83.02928301
+North Star Rd 2470,2470 North Star Rd,40.00846312,-83.04693935
+Waterman - South Storage 2,2530 Carmack Rd,40.01103499,-83.03836588
+Kinnear Rd 760,760 Kinnear Rd,39.99802775,-83.02913414
+Salt Storage Shed,2570 Kenny Rd,40.01224613,-83.03459517
+Service Building Annex,2578 Kenny Rd,40.01234885,-83.0358935
+Ackerman Rd 700,700 Ackerman Rd,40.01975019,-83.03312134
+Steelwood Athletic Training Facility,1160 Steelwood Rd,39.99600783,-83.03836571
+Kinnear Rd 1315,1315 Kinnear Rd,39.9971129,-83.04400189
+Parker Food Science and Technology,2015 Fyffe Ct,40.0029238,-83.02870006
+Edison Joining Technology Center,1248 Arthur Adams Dr,40.00625156,-83.04297216
+Kinnear Rd 1260,1260 Kinnear Rd,40.00004432,-83.04208351
+Corrosive Storage,1264 Kinnear Rd,40.00076305,-83.04205226
+Waterman - South Storage 1,2510 Carmack Rd,40.01084721,-83.03948922
+OSU Histology Laboratory,1507 Chambers Rd,39.99357645,-83.04772696
+Ackerman Rd 690 - Shelter House,690 Ackerman Rd,40.01945464,-83.03127181
+Ackerman Rd 690 - Middle Storage,690 Ackerman Rd,40.01924343,-83.03155186
+Ackerman Rd 650,650 Ackerman Rd,40.01899831,-83.02985918
+Kinnear Rd 1245-1255,1245 Kinnear Rd,39.99714962,-83.04122407
+Satellite Communications Facility,1318 Kinnear Rd,40.0026381,-83.04463609
+Campus Shop,2469 Wood Ave,40.01006119,-83.03457019
+ElectroScience Laboratory Complex,1330 Kinnear Rd,39.99890708,-83.04512908
+Aquatic Ecology Laboratory Storage,1292 Kinnear Rd,40.00044233,-83.04357352
+Zoology Storage,1294 Kinnear Rd,40.00015499,-83.04270122
+Substation West Campus,1989 Kenny Road,39.99970161,-83.03649937
+Center for Automotive Research,930 Kinnear Rd,39.99827884,-83.03277791
+Sherman Studio Art Center,1055 Carmack Rd,39.99973803,-83.03770611
+Bulk Chemical Warehouse,2600 Kenny Rd,40.01351979,-83.03507633
+Waterman - Hort Shed 1,2511 Carmack Rd,40.0113488,-83.03876258
+Waterman - North Storage Shed 1,2623 Kenny Rd,40.01499935,-83.0398659
+enCORE Solar House,2235 Fred Taylor Dr,40.00869521,-83.0299466
+Sea Grant Boat Storage Shed 1,1258 Kinnear Rd,39.99954421,-83.04204316
+Sea Grant Boat Storage Shed 2,1258 Kinnear Rd,39.99953,-83.04198024
+Ackerman Rd 640,640 Ackerman Rd,40.01955787,-83.0297919
+Ackerman Rd 670,670 Ackerman Rd,40.01954373,-83.03046938
+Ackerman Rd 630,630 Ackerman Rd,40.02003412,-83.02898894
+Ackerman Rd 680,680 Ackerman Rd,40.01996243,-83.03042543
+Waterman - Pump House,2500 Carmack Rd,40.00751337,-83.03751019
+Bus Shelter 14 - Blankenship Hall,901 Woody Hayes Dr,40.00317288,-83.03333866
+Fisher Commons,900 Nettle Dr,40.00565084,-83.03379149
+Jameson Crane Sports Medicine Institute,2835 Fred Taylor Dr,40.01787443,-83.03192426
+Bus Shelter 75 - Buckeye Lot Loop,2701 Fred Taylor Dr,40.01596642,-83.03067169
+Bus Shelter 94 - Carmack Lot 5 W,2133 Carmack Rd,40.0027917,-83.04244672
+Bus Shelter 95 - Carmack Lot 5 E,2133 Carmack Rd,40.00290711,-83.04110921
+Aquatic Ecology Laboratory Boathouse,1296 Kinnear Rd,40.00060212,-83.04352535
+Zoology Research Laboratory Shed,1292 Kinnear Rd,40.0006175,-83.04279633
+W Lane Ave 1285-1307,1285-1307 W Lane Ave,40.00628283,-83.04451026
+Child Care Center Garage,725 Ackerman Rd,40.01678116,-83.0288078
+Gas House 21,930 Kinnear Rd,39.9979915,-83.03247607
+Kunz-Brundige Extension Building,2548 Carmack Rd,40.010954,-83.037663
+Brine Building,2458 Wood Ave,40.01031578,-83.03376333
+Bus Shelter 404 - Carmack 3,1177 Carmack Rd,40.00088084,-83.04017538
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Central Sterile Supply,2814 Kenny Rd,40.0167943,-83.03618188
+Cogeneration Plant,942 John H Herrick Dr,40.00216594,-83.02907599
+Waterman - Chemical Storage Building,,40.01466062,-83.03992867
+Bus Shelter 18 - Kinnear Rd,1121 Kinnear Rd,40.001743,-83.01039294
+Andelyn Biosciences,1180 Arthur Adams Dr,40.00640286,-83.04157396
+Blankenship Hall,901 Woody Hayes Dr,40.00231797,-83.03370875
+4-H Center - Hoop Greenhouse A,2201 Fred Taylor Dr,40.00793623,-83.02970933
+4-H Center - Hoop Greenhouse D,2201 Fred Taylor Dr,40.00756071,-83.02971494
+4-H Center - Hoop Greenhouse B,2201 Fred Taylor Dr,40.00779973,-83.02969812
+4-H Center - Hoop Greenhouse C,2201 Fred Taylor Dr,40.0076959,-83.02970589
+Waterman - CEARC,2515 Carmack Rd,40.01214877,-83.03959582
+Equine Arena,836 John H Herrick Dr,40.00075269,-83.0288126
+Pelotonia Research Center,2255 Kenny Rd,40.00517328,-83.03533332
+Energy Advancement and Innovation Center,2281 Kenny Rd,40.00588587,-83.03486173
+James Outpatient Care,2121 Kenny Rd,40.0021885,-83.03524583
 Water Tanks,,,
 Mobile Boilers 1-6,,,
-Waterman - Commodity Barn,2439 Carmack Rd,"40.00910231","-83.04265743"
-Waterman - Multispecies Animal Learning Complex,2477 Carmack Rd,"40.00996087","-83.0422639"
+Waterman - Commodity Barn,2439 Carmack Rd,40.00910231,-83.04265743
+Waterman - Multispecies Animal Learning Complex,2477 Carmack Rd,40.00996087,-83.0422639
 Chiller Skids 1-9,,,
-Waterman - Nutrient Handling Facility,2445 Carmack Rd,"40.00916682","-83.04349661"
-Parking Garage - James Outpatient Care,2061 Kenny Rd,"40.0011071458661","-83.0352887183931"
-Waterman - Dairy,2433 Carmack Rd,"40.00888591","-83.04179006"
-Waterman - Student Farm High Tunnel,2511 Carmack Rd,"40.0090083918","-83.0371847295"
-Commercial Vehicle Innovation Laboratory,920 Kinnear Rd,"39.99930975","-83.0325471"
-"Kinnear Rd, 1200",1200 Kinnear Rd,"39.9986886","-83.0402752"
-Science Village,1381 Kinnear Rd,"39.9979843","-83.04574968"
-Fuel Station - Compressed Natural Gas,2578 Kenny Rd,"40.0127700683","-83.0362557652"
-Fuel Station - Diesel,2578 Kenny Rd,"40.0128504195","-83.0359581859"
-Fuel Station - Gasoline,2578 Kenny Rd,"40.0125969845","-83.0351880114"
-Timashev Technology Tower,951 W Lane Ave,"40.006446","-83.035380"
-"Chatham Ln, 941",941 Chatham Ln,"40.01902538","-83.03762138"
+Waterman - Nutrient Handling Facility,2445 Carmack Rd,40.00916682,-83.04349661
+Parking Garage - James Outpatient Care,2061 Kenny Rd,40.00110715,-83.03528872
+Waterman - Dairy,2433 Carmack Rd,40.00888591,-83.04179006
+Waterman - Student Farm High Tunnel,2511 Carmack Rd,40.00900839,-83.03718473
+Commercial Vehicle Innovation Laboratory,920 Kinnear Rd,39.99930975,-83.0325471
+Kinnear Rd 1200,1200 Kinnear Rd,39.9986886,-83.0402752
+Science Village,1381 Kinnear Rd,39.9979843,-83.04574968
+Fuel Station - Compressed Natural Gas,2578 Kenny Rd,40.01277007,-83.03625577
+Fuel Station - Diesel,2578 Kenny Rd,40.01285042,-83.03595819
+Fuel Station - Gasoline,2578 Kenny Rd,40.01259698,-83.03518801
+Timashev Technology Tower,951 W Lane Ave,40.006446,-83.03538
+Chatham Ln 941,941 Chatham Ln,40.01902538,-83.03762138
 MALC Outbuilding,,,
 MALC Outbuilding,,,
 MALC Outbuilding,,,
-Bus Shelter 102 - Stores and Receiving,2600 Kenny Rd,"40.0135788219","-83.0356927973"
-FAES International Programs Office,"921 Chatham Ln, Ste 111","40.0192198019198","-83.0367112093879"
-Pharmacy Medication Management Program,"921 Chatham Ln, Ste 100","40.0192095471401","-83.0364961588807"
-OSU Center for Human Resource Research,"921 Chatham Ln, Ste 200","40.01913503","-83.03661305"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Bus Shelter 403 - Carmack 2,1059 Carmack Rd,"40.00104391","-83.03718307"
-Parking Garage - Neil Ave,1801 Neil Ave,"39.99762339","-83.01742797"
-Converse Hall,2121 Tuttle Park Pl,"40.00509444","-83.01748953"
-Plumb Hall,2027 Coffey Rd,"40.00355924","-83.02666443"
-Agricultural Administration,2120 Fyffe Rd,"40.00542636","-83.02722587"
-Agricultural Engineering Building,590 Woody Hayes Dr,"40.00551784","-83.02498459"
-"Chiller Plant, South Campus Central",1740 Cannon Dr,"39.99662417","-83.02140535"
-Evans Hall,520 King Ave,"39.99105724","-83.02004795"
-Parking Garage - SafeAuto Hospitals,1585 Westpark St,"39.99345837","-83.01824208"
-"Herrick Dr, 393",393 John H Herrick Dr,"39.99705209","-83.01769688"
-Women's Field House,1790 Cannon Dr,"39.99810491","-83.02107561"
-Lincoln Tower,1800 Cannon Dr,"39.99846301","-83.02196661"
-Veterinary Medicine Academic,1900 Coffey Rd,"39.99952908","-83.02660826"
-Recreation and Physical Activity Center,337 Annie & John Glenn Ave,"39.9995101","-83.0183801"
-Morrill Tower,1900 Cannon Dr,"40.00003865","-83.02187836"
-Sisson Hall,1920 Coffey Rd,"40.00001366","-83.02565221"
-Goss Laboratory,1925 Coffey Rd,"39.99999697","-83.02755092"
-Physical Activity and Education Services - PAES,305 Annie & John Glenn Ave,"39.99983294","-83.01723863"
-Ornamental Plant Germplasm Center,670 Vernon Tharp St,"40.00191214","-83.02776636"
-Howlett Hall,2001 Fyffe Ct,"40.00272238","-83.02809523"
-Kottman Hall,2021 Coffey Rd,"40.00265631","-83.02684494"
-Ice Rink,390 Woody Hayes Dr,"40.0052673","-83.01826165"
-French Field House,460 Woody Hayes Dr,"40.00538261","-83.02040663"
-St John Arena,410 Woody Hayes Dr,"40.00533238","-83.0191574"
-McCorkle Aquatic Pavilion,1847 Neil Ave,"39.99837771","-83.01793427"
-OSU Electric Substation,1735 Cannon Dr,"39.99671651","-83.02253584"
-Gas Meter House,1925 Coffey Rd,"39.99954256","-83.02770963"
-Veterinary Medical Center,601 Vernon Tharp St,"40.00086499","-83.02768459"
-Learning Gardens Storage Shed,680 Vernon Tharp St,"40.00217422","-83.02844739"
-University Hospital - Doan Hall,410 W 10th Ave,"39.99561579","-83.01762976"
-"Twelfth Ave, 395 W",395 W 12th Ave,"39.99594271","-83.01792301"
-Comprehensive Cancer Center,410 W 12th Ave,"39.99658566","-83.01829262"
-Wiseman Hall,400 W 12th Ave,"39.99665128","-83.01806205"
-Tzagournis Medical Research Facility,420 W 12th Ave,"39.99643129","-83.01875106"
-Biomedical Research Tower,460 W 12th Ave,"39.99651244","-83.0193251"
-Biological Sciences Greenhouses,332 W 12th Ave,"39.99671921","-83.01744542"
-Parking Garage - Twelfth Ave,340 W 12th Ave,"39.99650726","-83.01740631"
-Riffe Building,496 W 12th Ave,"39.99674263","-83.02043704"
-Biological Sciences Building,484 W 12th Ave,"39.99649622","-83.02007965"
-Parks Hall,500 W 12th Ave,"39.99638371","-83.02093848"
-Parking Garage - Biological Science Building,484 W 12th Ave,"39.99635088","-83.02005397"
-Harding Hospital,1670 Upham Dr,"39.99563476","-83.01996908"
-Davis Heart and Lung Research Institute,473 W 12th Ave,"39.99567514","-83.01924594"
-Ross Heart Hospital,452 W 10th Ave,"39.99448108","-83.01843745"
-Atwell Hall,453 W 10th Ave,"39.9936196","-83.01875209"
-"Institute of Brain, Behavior and Immunology",460 Medical Center Dr,"39.99287527","-83.01880099"
-Davis Medical Research Center,480 Medical Center Dr,"39.99258136","-83.02013659"
-Dodd Hall,480 Medical Center Dr,"39.99285523","-83.01984032"
-McCampbell Hall,1581 Dodd Dr,"39.9935717","-83.02053873"
-Prior Hall,376 W 10th Ave,"39.99477158","-83.0170996"
-Howlett Greenhouses,680 Vernon Tharp St,"40.00210284","-83.02832483"
-University Hospital - Rhodes Hall,450 W 10th Ave,"39.99515458","-83.01805434"
-Bus Shelter 24 - St John Arena WB,380 Woody Hayes Dr,"40.0043070713","-83.0207602451"
-Bus Shelter 25 - Ag Campus WB,628 Woody Hayes Dr,"40.00457578","-83.02641389"
-Bus Shelter 20 - Ag Campus EB,629 Woody Hayes Dr,"40.00424973","-83.02653617"
-James Cancer Hospital,460 W 10th Ave,"39.99495612","-83.01966815"
-Bus Shelter 51 - RPAC Plaza,1901 Tuttle Park Pl,"40.000521977713","-83.0181986258651"
-Bus Shelter 23 - Mid Towers NB,1880 Cannon Dr,"39.9994281818202","-83.0222714584334"
-Bus Shelter 32 - Med Center and 9th Ave,325 Medical Center Dr,"39.9930498827488","-83.0172394977098"
-Gas House 22,2178 Olentangy River Rd,"40.0054998833934","-83.0230376474932"
-Ornamental Plant Germplasm Storage,670 Vernon Tharp St,"40.002191","-83.027793"
-Covered Walkway - Med Center,,"39.99658681","-83.01780528"
-Herrick Dr Transit Hub,384 John H Herrick Dr,"39.99765031","-83.01810148"
-Pump House - Cannon Dr,1543 Cannon Dr,"39.9918742331204","-83.0223978671074"
-Parking Garage - Wexner Medical Center,527 W 10th Ave,"39.9931513930257","-83.0213822512967"
-Stanton Veterinary Clinic,655 Vernon L Tharp St,"40.0010400270957","-83.0261652422607"
-University Hospital,520 W 10th Ave,"39.99494709","-83.02117783"
-Herrick Meter Building,621 John H Herrick Dr,"39.99771405","-83.02452751"
-Parking Garage - Old Cannon,1512 Old Cannon Dr,"39.9917219234193","-83.0198295015969"
-Coffey Rd Recreation Complex,1966 Coffey Rd,"40.0018199","-83.0259906"
-Ohio Stadium,411 Woody Hayes Dr,"40.00167046","-83.01972909"
-Maintenance Building,2000 Tuttle Park Pl,"40.0022105","-83.01753341"
-Water Treatment,1966 Tuttle Park Pl,"40.00136975","-83.01714332"
-Smith Electrical Substation,1960 Tuttle Park Pl,"40.0010852","-83.01763519"
-Underground Pump Station - Cannon Dr,1920 Cannon Dr,"40.00023328","-83.02110571"
-Chadwick Learning Gardens Gazebo,2001 Fyffe Ct,"40.003044","-83.027502"
-Parking Garage - Tuttle Park Pl,2050 Tuttle Park Pl,"40.00285342","-83.0171453"
-Bus Shelter 22 - Mid Towers SB,1880 Cannon Dr,"39.9992508372","-83.0225700768"
-Bus Shelter 401 - University Hospital W,500 W 12th Ave,"39.9958226583","-83.0207432696"
-Bus Shelter 401 - University Hospital E,500 W 12th Ave,"39.9958283337","-83.0206475616"
-Bus Shelter 21 - St John Arena EB,379 Woody Hayes Dr,"40.0040557612","-83.0207472852"
-Ohio Stadium Broadcast Support,1924 Cannon Dr,"40.000375","-83.021716"
-Recreation and Physical Activity Center,337 Annie & John Glenn Ave,"39.9995101","-83.0183801"
-Orton Hall,155 S Oval Mall,"39.99832824","-83.01193358"
-Hayes Hall,108 N Oval Mall,"40.00053815","-83.01116118"
-Hale Hall,154 W 12th Ave,"39.99701838","-83.01176493"
-Parking Garage - Ninth Ave W,355 W 9th Ave,"39.99273798","-83.01666659"
-Telecommunications Network Center,320 W 8th Ave,"39.99247931","-83.01522755"
-Mershon Center,1501 Neil Ave,"39.99182518","-83.014346"
-Pennsylvania Place,1478 Pennsylvania Ave,"39.99146045","-83.01481562"
-Jesse Owens Recreation Center South,175 W 11th Ave,"39.99501105","-83.01186051"
-Parking Garage - Eleventh Ave,229 W 11th Ave,"39.9951312","-83.01301546"
-William Hall Complex - Neil Building,1578 Neil Ave,"39.99383921","-83.01398829"
-William Hall Complex - Scholars House West,239 W 10th Ave,"39.99409928","-83.01351541"
-Pomerene Alumnae Scholarship House,231 W 10th Ave,"39.99407885","-83.01327442"
-Hanley Alumnae Scholarship House,225 W 10th Ave,"39.99409215","-83.01312409"
-William Hall Complex - Scholars House East,221 W 10th Ave,"39.99407695","-83.012897"
-William Hall Complex - Worthington Building,203 W 10th Ave,"39.9939961","-83.01251588"
-Siebert Hall,184 W 11th Ave,"39.99596568","-83.01228292"
-Paterson Hall,191 W 12th Ave,"39.99639008","-83.01253395"
-Fechko Alumnae Scholarship House,220-222 W 11th Ave,"39.99582458","-83.01325237"
-Canfield Hall,236 W 11th Ave,"39.99600422","-83.01349155"
-"Eleventh Ave, 53 W",53 W 11th Ave,"39.99511373","-83.00872633"
-"Eleventh Ave, 45 W",45 W 11th Ave,"39.99512087","-83.00858569"
-Barrett House,88 W Woodruff Ave,"40.00471762","-83.01101708"
-Norton House,2114 Neil Ave,"40.00482563","-83.013875"
-Archer House,2130 Neil Ave,"40.00527853","-83.0140993"
-Gateway C,1590 N High St,"39.99438927","-83.0062499"
-Gateway A,1595 N High St,"39.99466684","-83.00735996"
-Gateway B,1620 N High St,"39.99524398","-83.00666945"
-Parking Garage - Lane Ave,2105 Neil Ave,"40.00561224","-83.01617021"
-Mack Hall,1698 Neil Ave,"39.99598476","-83.0141905"
-Bradley Hall,221 W 12th Ave,"39.99656235","-83.01329387"
-Oxley Hall,1712 Neil Ave,"39.99654916","-83.01439966"
-Kennedy Commons,251 W 12th Ave,"39.99659471","-83.01398858"
-Kuhn Honors and Scholars House,220 W 12th Ave,"39.99733634","-83.01337357"
-Faculty Club,181 S Oval Mall,"39.99825997","-83.01269447"
-Psychology Building,1835 Neil Ave,"39.99852017","-83.01626613"
-Cunz Hall,1841 Neil Ave,"39.99865913","-83.01703571"
-Lazenby Hall,1827 Neil Ave Mall,"39.99857556","-83.01571289"
-Thompson Library,1858 Neil Ave Mall,"39.99925188","-83.01488152"
-Wilce Student Health Center,1875 Millikin Rd,"39.99958173","-83.01642728"
-Townshend Hall,1885 Neil Ave Mall,"39.99977583","-83.01579784"
-Independence Hall,1923 Neil Ave Mall,"40.00035766","-83.01575914"
-University Hall,230 N Oval Mall,"40.00052277","-83.01443196"
-Bricker Hall,190 N Oval Mall,"40.00062997","-83.01338995"
-Derby Hall,154 N Oval Mall,"40.00075608","-83.01242693"
-Hopkins Hall,128 N Oval Mall,"40.00087349","-83.01154836"
-Parking Garage - Arps,1990 College Rd,"40.00276967","-83.00996725"
-Pfahl Hall,280 W Woodruff Ave,"40.00432615","-83.01647741"
-Gerlach Hall,2108 Neil Ave,"40.00492136","-83.01489497"
-Jennings Hall,1735 Neil Ave,"39.99673985","-83.0156515"
-Parking Garage - Ninth Ave E,345 W 9th Ave,"39.99297309","-83.01557041"
-"Eleventh Ave, 33 W",33 W 11th Ave,"39.99501532","-83.00806834"
-Gateway D,1550 N High St,"39.99378009","-83.00620601"
-Younkin Success Center,1640 Neil Ave,"39.99483229","-83.01412854"
-"Highland St, 1615",1615 Highland St,"39.99478552","-83.01111431"
-German House,141 W 11th Ave,"39.99522027","-83.01112952"
-Mendenhall Laboratory,125 S Oval Mall,"39.99839396","-83.01114826"
-Wexner Center for the Arts,1871 N High St,"40.00082115","-83.00948504"
-"Chilled Water Plant, East Regional",30 W 18th Ave,"40.00264794","-83.0092664"
-Postle Hall,305 W 12th Ave,"39.99605682","-83.01614904"
-University Hospital - Pavilion,300 W 10th Ave,"39.99561053","-83.01644197"
-Aronoff Laboratory,318 W 12th Ave,"39.99678149","-83.01676517"
-Campbell Hall,1787 Neil Ave,"39.99775633","-83.01581751"
-Graves Hall,333 W 10th Ave,"39.99386197","-83.01585119"
-Newton Hall,295 W 10th Ave,"39.99398816","-83.01486554"
-Bus Shelter 44 - Ohio Union NB,1740 College Rd,"39.9978650140372","-83.0095650494792"
-Bus Shelter 43 - Ohio Union SB,1741 College Rd,"39.9978136661598","-83.0098297702932"
-Bus Shelter 55 - Blackburn House,116 W Woodruff Ave,"40.00401006","-83.01267848"
-Bus Shelter 58 - Fontana Lab,145 W Woodruff Ave,"40.0038264285489","-83.0128893860122"
-Bus Shelter 56 - Mason Hall,282 W Woodruff Ave,"40.0041226661981","-83.0155655950086"
-Bus Shelter 57 - Knowlton Hall,275 W Woodruff Ave,"40.0039781717356","-83.0161411189449"
-Curl Hall,80 W Woodruff Ave,"40.00428073","-83.01095109"
-Nosker House,124 W Woodruff Ave,"40.00484522","-83.01210824"
-Mirror Lake Pump House,1782 Neil Ave,"39.9979634125005","-83.0133192836673"
-"Highland St, 1619",1619 Highland St,"39.99489287","-83.01113462"
-Residence on Tenth,230 W 10th Ave,"39.9945947","-83.01292946"
-Bus Shelter 34 - Meiling Hall,370 W 9th Ave,"39.9934368007","-83.0167045482"
-Davis Tower,North Residential Town Square,"40.004958","-83.012943"
-"Highland St, 1596",1596 Highland St,"39.994478","-83.010739"
-"Neil Ave, 1618-1624",1618-1624 Neil Ave,"39.99451536","-83.01416092"
-Hughes Hall,1899 College Rd,"40.00087263","-83.01078816"
-"Theatre, Film and Media Arts Building",1932 College Rd,"40.0017902410817","-83.0101716327005"
-Morrison Tower,196 W 11th Ave,"39.99583711","-83.01278661"
-Mershon Auditorium,1871 N High St,"40.00054269","-83.00895461"
-Optometry Clinic,1664 Neil Ave,"39.9953445927001","-83.0140852292595"
-Heminger Hall,1577 Neil Ave,"39.9935607031221","-83.014780986786"
-"Eleventh Ave, 75 W",75 W 11th Ave,"39.9951718258586","-83.0094077707187"
+Bus Shelter 102 - Stores and Receiving,2600 Kenny Rd,40.01357882,-83.0356928
+FAES International Programs Office,921 Chatham Ln Ste 111,40.0192198,-83.03671121
+Pharmacy Medication Management Program,921 Chatham Ln Ste 100,40.01920955,-83.03649616
+OSU Center for Human Resource Research,921 Chatham Ln Ste 200,40.01913503,-83.03661305
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Bus Shelter 403 - Carmack 2,1059 Carmack Rd,40.00104391,-83.03718307
+Parking Garage - Neil Ave,1801 Neil Ave,39.99762339,-83.01742797
+Converse Hall,2121 Tuttle Park Pl,40.00509444,-83.01748953
+Plumb Hall,2027 Coffey Rd,40.00355924,-83.02666443
+Agricultural Administration,2120 Fyffe Rd,40.00542636,-83.02722587
+Agricultural Engineering Building,590 Woody Hayes Dr,40.00551784,-83.02498459
+Chiller Plant South Campus Central,1740 Cannon Dr,39.99662417,-83.02140535
+Evans Hall,520 King Ave,39.99105724,-83.02004795
+Parking Garage - SafeAuto Hospitals,1585 Westpark St,39.99345837,-83.01824208
+Herrick Dr 393,393 John H Herrick Dr,39.99705209,-83.01769688
+Women's Field House,1790 Cannon Dr,39.99810491,-83.02107561
+Lincoln Tower,1800 Cannon Dr,39.99846301,-83.02196661
+Veterinary Medicine Academic,1900 Coffey Rd,39.99952908,-83.02660826
+Recreation and Physical Activity Center,337 Annie & John Glenn Ave,39.9995101,-83.0183801
+Morrill Tower,1900 Cannon Dr,40.00003865,-83.02187836
+Sisson Hall,1920 Coffey Rd,40.00001366,-83.02565221
+Goss Laboratory,1925 Coffey Rd,39.99999697,-83.02755092
+Physical Activity and Education Services - PAES,305 Annie & John Glenn Ave,39.99983294,-83.01723863
+Ornamental Plant Germplasm Center,670 Vernon Tharp St,40.00191214,-83.02776636
+Howlett Hall,2001 Fyffe Ct,40.00272238,-83.02809523
+Kottman Hall,2021 Coffey Rd,40.00265631,-83.02684494
+Ice Rink,390 Woody Hayes Dr,40.0052673,-83.01826165
+French Field House,460 Woody Hayes Dr,40.00538261,-83.02040663
+St John Arena,410 Woody Hayes Dr,40.00533238,-83.0191574
+McCorkle Aquatic Pavilion,1847 Neil Ave,39.99837771,-83.01793427
+OSU Electric Substation,1735 Cannon Dr,39.99671651,-83.02253584
+Gas Meter House,1925 Coffey Rd,39.99954256,-83.02770963
+Veterinary Medical Center,601 Vernon Tharp St,40.00086499,-83.02768459
+Learning Gardens Storage Shed,680 Vernon Tharp St,40.00217422,-83.02844739
+University Hospital - Doan Hall,410 W 10th Ave,39.99561579,-83.01762976
+Twelfth Ave 395 W,395 W 12th Ave,39.99594271,-83.01792301
+Comprehensive Cancer Center,410 W 12th Ave,39.99658566,-83.01829262
+Wiseman Hall,400 W 12th Ave,39.99665128,-83.01806205
+Tzagournis Medical Research Facility,420 W 12th Ave,39.99643129,-83.01875106
+Biomedical Research Tower,460 W 12th Ave,39.99651244,-83.0193251
+Biological Sciences Greenhouses,332 W 12th Ave,39.99671921,-83.01744542
+Parking Garage - Twelfth Ave,340 W 12th Ave,39.99650726,-83.01740631
+Riffe Building,496 W 12th Ave,39.99674263,-83.02043704
+Biological Sciences Building,484 W 12th Ave,39.99649622,-83.02007965
+Parks Hall,500 W 12th Ave,39.99638371,-83.02093848
+Parking Garage - Biological Science Building,484 W 12th Ave,39.99635088,-83.02005397
+Harding Hospital,1670 Upham Dr,39.99563476,-83.01996908
+Davis Heart and Lung Research Institute,473 W 12th Ave,39.99567514,-83.01924594
+Ross Heart Hospital,452 W 10th Ave,39.99448108,-83.01843745
+Atwell Hall,453 W 10th Ave,39.9936196,-83.01875209
+Institute of Brain Behavior and Immunology,460 Medical Center Dr,39.99287527,-83.01880099
+Davis Medical Research Center,480 Medical Center Dr,39.99258136,-83.02013659
+Dodd Hall,480 Medical Center Dr,39.99285523,-83.01984032
+McCampbell Hall,1581 Dodd Dr,39.9935717,-83.02053873
+Prior Hall,376 W 10th Ave,39.99477158,-83.0170996
+Howlett Greenhouses,680 Vernon Tharp St,40.00210284,-83.02832483
+University Hospital - Rhodes Hall,450 W 10th Ave,39.99515458,-83.01805434
+Bus Shelter 24 - St John Arena WB,380 Woody Hayes Dr,40.00430707,-83.02076025
+Bus Shelter 25 - Ag Campus WB,628 Woody Hayes Dr,40.00457578,-83.02641389
+Bus Shelter 20 - Ag Campus EB,629 Woody Hayes Dr,40.00424973,-83.02653617
+James Cancer Hospital,460 W 10th Ave,39.99495612,-83.01966815
+Bus Shelter 51 - RPAC Plaza,1901 Tuttle Park Pl,40.00052198,-83.01819863
+Bus Shelter 23 - Mid Towers NB,1880 Cannon Dr,39.99942818,-83.02227146
+Bus Shelter 32 - Med Center and 9th Ave,325 Medical Center Dr,39.99304988,-83.0172395
+Gas House 22,2178 Olentangy River Rd,40.00549988,-83.02303765
+Ornamental Plant Germplasm Storage,670 Vernon Tharp St,40.002191,-83.027793
+Covered Walkway - Med Center,,39.99658681,-83.01780528
+Herrick Dr Transit Hub,384 John H Herrick Dr,39.99765031,-83.01810148
+Pump House - Cannon Dr,1543 Cannon Dr,39.99187423,-83.02239787
+Parking Garage - Wexner Medical Center,527 W 10th Ave,39.99315139,-83.02138225
+Stanton Veterinary Clinic,655 Vernon L Tharp St,40.00104003,-83.02616524
+University Hospital,520 W 10th Ave,39.99494709,-83.02117783
+Herrick Meter Building,621 John H Herrick Dr,39.99771405,-83.02452751
+Parking Garage - Old Cannon,1512 Old Cannon Dr,39.99172192,-83.0198295
+Coffey Rd Recreation Complex,1966 Coffey Rd,40.0018199,-83.0259906
+Ohio Stadium,411 Woody Hayes Dr,40.00167046,-83.01972909
+Maintenance Building,2000 Tuttle Park Pl,40.0022105,-83.01753341
+Water Treatment,1966 Tuttle Park Pl,40.00136975,-83.01714332
+Smith Electrical Substation,1960 Tuttle Park Pl,40.0010852,-83.01763519
+Underground Pump Station - Cannon Dr,1920 Cannon Dr,40.00023328,-83.02110571
+Chadwick Learning Gardens Gazebo,2001 Fyffe Ct,40.003044,-83.027502
+Parking Garage - Tuttle Park Pl,2050 Tuttle Park Pl,40.00285342,-83.0171453
+Bus Shelter 22 - Mid Towers SB,1880 Cannon Dr,39.99925084,-83.02257008
+Bus Shelter 401 - University Hospital W,500 W 12th Ave,39.99582266,-83.02074327
+Bus Shelter 401 - University Hospital E,500 W 12th Ave,39.99582833,-83.02064756
+Bus Shelter 21 - St John Arena EB,379 Woody Hayes Dr,40.00405576,-83.02074729
+Ohio Stadium Broadcast Support,1924 Cannon Dr,40.000375,-83.021716
+Recreation and Physical Activity Center,337 Annie & John Glenn Ave,39.9995101,-83.0183801
+Orton Hall,155 S Oval Mall,39.99832824,-83.01193358
+Hayes Hall,108 N Oval Mall,40.00053815,-83.01116118
+Hale Hall,154 W 12th Ave,39.99701838,-83.01176493
+Parking Garage - Ninth Ave W,355 W 9th Ave,39.99273798,-83.01666659
+Telecommunications Network Center,320 W 8th Ave,39.99247931,-83.01522755
+Mershon Center,1501 Neil Ave,39.99182518,-83.014346
+Pennsylvania Place,1478 Pennsylvania Ave,39.99146045,-83.01481562
+Jesse Owens Recreation Center South,175 W 11th Ave,39.99501105,-83.01186051
+Parking Garage - Eleventh Ave,229 W 11th Ave,39.9951312,-83.01301546
+William Hall Complex - Neil Building,1578 Neil Ave,39.99383921,-83.01398829
+William Hall Complex - Scholars House West,239 W 10th Ave,39.99409928,-83.01351541
+Pomerene Alumnae Scholarship House,231 W 10th Ave,39.99407885,-83.01327442
+Hanley Alumnae Scholarship House,225 W 10th Ave,39.99409215,-83.01312409
+William Hall Complex - Scholars House East,221 W 10th Ave,39.99407695,-83.012897
+William Hall Complex - Worthington Building,203 W 10th Ave,39.9939961,-83.01251588
+Siebert Hall,184 W 11th Ave,39.99596568,-83.01228292
+Paterson Hall,191 W 12th Ave,39.99639008,-83.01253395
+Fechko Alumnae Scholarship House,220-222 W 11th Ave,39.99582458,-83.01325237
+Canfield Hall,236 W 11th Ave,39.99600422,-83.01349155
+Eleventh Ave 53 W,53 W 11th Ave,39.99511373,-83.00872633
+Eleventh Ave 45 W,45 W 11th Ave,39.99512087,-83.00858569
+Barrett House,88 W Woodruff Ave,40.00471762,-83.01101708
+Norton House,2114 Neil Ave,40.00482563,-83.013875
+Archer House,2130 Neil Ave,40.00527853,-83.0140993
+Gateway C,1590 N High St,39.99438927,-83.0062499
+Gateway A,1595 N High St,39.99466684,-83.00735996
+Gateway B,1620 N High St,39.99524398,-83.00666945
+Parking Garage - Lane Ave,2105 Neil Ave,40.00561224,-83.01617021
+Mack Hall,1698 Neil Ave,39.99598476,-83.0141905
+Bradley Hall,221 W 12th Ave,39.99656235,-83.01329387
+Oxley Hall,1712 Neil Ave,39.99654916,-83.01439966
+Kennedy Commons,251 W 12th Ave,39.99659471,-83.01398858
+Kuhn Honors and Scholars House,220 W 12th Ave,39.99733634,-83.01337357
+Faculty Club,181 S Oval Mall,39.99825997,-83.01269447
+Psychology Building,1835 Neil Ave,39.99852017,-83.01626613
+Cunz Hall,1841 Neil Ave,39.99865913,-83.01703571
+Lazenby Hall,1827 Neil Ave Mall,39.99857556,-83.01571289
+Thompson Library,1858 Neil Ave Mall,39.99925188,-83.01488152
+Wilce Student Health Center,1875 Millikin Rd,39.99958173,-83.01642728
+Townshend Hall,1885 Neil Ave Mall,39.99977583,-83.01579784
+Independence Hall,1923 Neil Ave Mall,40.00035766,-83.01575914
+University Hall,230 N Oval Mall,40.00052277,-83.01443196
+Bricker Hall,190 N Oval Mall,40.00062997,-83.01338995
+Derby Hall,154 N Oval Mall,40.00075608,-83.01242693
+Hopkins Hall,128 N Oval Mall,40.00087349,-83.01154836
+Parking Garage - Arps,1990 College Rd,40.00276967,-83.00996725
+Pfahl Hall,280 W Woodruff Ave,40.00432615,-83.01647741
+Gerlach Hall,2108 Neil Ave,40.00492136,-83.01489497
+Jennings Hall,1735 Neil Ave,39.99673985,-83.0156515
+Parking Garage - Ninth Ave E,345 W 9th Ave,39.99297309,-83.01557041
+Eleventh Ave 33 W,33 W 11th Ave,39.99501532,-83.00806834
+Gateway D,1550 N High St,39.99378009,-83.00620601
+Younkin Success Center,1640 Neil Ave,39.99483229,-83.01412854
+Highland St 1615,1615 Highland St,39.99478552,-83.01111431
+German House,141 W 11th Ave,39.99522027,-83.01112952
+Mendenhall Laboratory,125 S Oval Mall,39.99839396,-83.01114826
+Wexner Center for the Arts,1871 N High St,40.00082115,-83.00948504
+Chilled Water Plant East Regional,30 W 18th Ave,40.00264794,-83.0092664
+Postle Hall,305 W 12th Ave,39.99605682,-83.01614904
+University Hospital - Pavilion,300 W 10th Ave,39.99561053,-83.01644197
+Aronoff Laboratory,318 W 12th Ave,39.99678149,-83.01676517
+Campbell Hall,1787 Neil Ave,39.99775633,-83.01581751
+Graves Hall,333 W 10th Ave,39.99386197,-83.01585119
+Newton Hall,295 W 10th Ave,39.99398816,-83.01486554
+Bus Shelter 44 - Ohio Union NB,1740 College Rd,39.99786501,-83.00956505
+Bus Shelter 43 - Ohio Union SB,1741 College Rd,39.99781367,-83.00982977
+Bus Shelter 55 - Blackburn House,116 W Woodruff Ave,40.00401006,-83.01267848
+Bus Shelter 58 - Fontana Lab,145 W Woodruff Ave,40.00382643,-83.01288939
+Bus Shelter 56 - Mason Hall,282 W Woodruff Ave,40.00412267,-83.0155656
+Bus Shelter 57 - Knowlton Hall,275 W Woodruff Ave,40.00397817,-83.01614112
+Curl Hall,80 W Woodruff Ave,40.00428073,-83.01095109
+Nosker House,124 W Woodruff Ave,40.00484522,-83.01210824
+Mirror Lake Pump House,1782 Neil Ave,39.99796341,-83.01331928
+Highland St 1619,1619 Highland St,39.99489287,-83.01113462
+Residence on Tenth,230 W 10th Ave,39.9945947,-83.01292946
+Bus Shelter 34 - Meiling Hall,370 W 9th Ave,39.9934368,-83.01670455
+Davis Tower,North Residential Town Square,40.004958,-83.012943
+Highland St 1596,1596 Highland St,39.994478,-83.010739
+Neil Ave 1618-1624,1618-1624 Neil Ave,39.99451536,-83.01416092
+Hughes Hall,1899 College Rd,40.00087263,-83.01078816
+Theatre Film and Media Arts Building,1932 College Rd,40.00179024,-83.01017163
+Morrison Tower,196 W 11th Ave,39.99583711,-83.01278661
+Mershon Auditorium,1871 N High St,40.00054269,-83.00895461
+Optometry Clinic,1664 Neil Ave,39.99534459,-83.01408523
+Heminger Hall,1577 Neil Ave,39.9935607,-83.01478099
+Eleventh Ave 75 W,75 W 11th Ave,39.99517183,-83.00940777
 St. Stephen's Episcopal Church,30 W Woodruff Ave,,
-University Square North,14 E 15th Ave,"40.000572495944","-83.0076911120617"
-University Square South,15 E 15th Ave,"39.9992401136102","-83.00742844231"
-WOSU,1800 N Pearl St,"39.9991877690328","-83.0068523177365"
-Creative Living 2,150 W 10th Ave,"39.9947038","-83.0115209"
-Enarson Classroom Building,2009 Millikin Rd,"40.00216943","-83.01683347"
-Generator Building,1982 Tuttle Park Pl,"40.00172751","-83.01690044"
-Dreese Laboratories,2015 Neil Ave,"40.00222129","-83.01599036"
-Baker Systems Engineering,1971 Neil Ave,"40.00159622","-83.01591664"
-Fry Hall,338 W 10th Ave,"39.99465239","-83.01635848"
-Meiling Hall,370 W 9th Ave,"39.99412359","-83.01688932"
-Pomerene Hall,1760 Neil Ave,"39.99735998","-83.01446185"
-Eighteenth Avenue Library,175 W 18th Ave,"40.0016329","-83.01333843"
-Hagerty Hall,1775 College Rd,"39.99860531","-83.01030783"
-North Recreation Center,149 W Lane Ave,"40.00528535","-83.01277456"
-Knowlton Hall,275 W Woodruff Ave,"40.00359907","-83.01678866"
-Engineering Research and Education Laboratories,2041 College Rd,"40.00353364","-83.01168483"
-Fontana Laboratories,140 W 19th Ave,"40.0033461930114","-83.0124051842146"
-CBEC,151 W Woodruff Ave,"40.00342244","-83.0134007"
-Physics Research Building,191 W Woodruff Ave,"40.00334823","-83.01424878"
-Smith Laboratory,174 W 18th Ave,"40.00243085","-83.01328279"
-McPherson Chemical Laboratory,140 W 18th Ave,"40.00252216","-83.01232949"
-Celeste Laboratory of Chemistry,120 W 18th Ave,"40.00269732","-83.01176721"
-Evans Laboratory,88 W 18th Ave,"40.00266349","-83.01109553"
-Newman and Wolfrom Laboratory of Chemistry,100 W 18th Ave,"40.0023758","-83.01136588"
-"Eighteenth Ave, 209 W",209 W 18th Ave,"40.00154113","-83.01416752"
-Mathematics Tower,231 W 18th Ave,"40.00150997","-83.01442906"
-Mathematics Building,231 W 18th Ave,"40.00147664","-83.01475734"
-Cockins Hall,1958 Neil Ave,"40.00124804","-83.01501866"
-Dulles Hall,230 Annie & John Glenn Ave,"40.00110502","-83.01440883"
-Denney Hall,164 Annie & John Glenn Ave,"40.00130993","-83.01252836"
-Stillman Hall,1947 College Rd,"40.00186513","-83.01099502"
-Scott Laboratory,201 W 19th Ave,"40.00231227","-83.01417566"
-Caldwell Laboratory,2024 Neil Ave,"40.00243311","-83.01503371"
-Journalism Building,242 W 18th Ave,"40.00199533","-83.01504486"
-Hitchcock Hall,2070 Neil Ave,"40.00357404","-83.01528456"
-Bolz Hall,2036 Neil Ave Mall,"40.00310156","-83.01502321"
-Parking Garage - Northwest,271 Ives Dr,"40.00295087","-83.01618113"
-Central Service Building,2003 Millikin Rd,"40.00180119","-83.01661558"
-McCracken Power Plant,2001 Millikin Rd,"40.00115169","-83.0166511"
+University Square North,14 E 15th Ave,40.0005725,-83.00769111
+University Square South,15 E 15th Ave,39.99924011,-83.00742844
+WOSU,1800 N Pearl St,39.99918777,-83.00685232
+Creative Living 2,150 W 10th Ave,39.9947038,-83.0115209
+Enarson Classroom Building,2009 Millikin Rd,40.00216943,-83.01683347
+Generator Building,1982 Tuttle Park Pl,40.00172751,-83.01690044
+Dreese Laboratories,2015 Neil Ave,40.00222129,-83.01599036
+Baker Systems Engineering,1971 Neil Ave,40.00159622,-83.01591664
+Fry Hall,338 W 10th Ave,39.99465239,-83.01635848
+Meiling Hall,370 W 9th Ave,39.99412359,-83.01688932
+Pomerene Hall,1760 Neil Ave,39.99735998,-83.01446185
+Eighteenth Avenue Library,175 W 18th Ave,40.0016329,-83.01333843
+Hagerty Hall,1775 College Rd,39.99860531,-83.01030783
+North Recreation Center,149 W Lane Ave,40.00528535,-83.01277456
+Knowlton Hall,275 W Woodruff Ave,40.00359907,-83.01678866
+Engineering Research and Education Laboratories,2041 College Rd,40.00353364,-83.01168483
+Fontana Laboratories,140 W 19th Ave,40.00334619,-83.01240518
+CBEC,151 W Woodruff Ave,40.00342244,-83.0134007
+Physics Research Building,191 W Woodruff Ave,40.00334823,-83.01424878
+Smith Laboratory,174 W 18th Ave,40.00243085,-83.01328279
+McPherson Chemical Laboratory,140 W 18th Ave,40.00252216,-83.01232949
+Celeste Laboratory of Chemistry,120 W 18th Ave,40.00269732,-83.01176721
+Evans Laboratory,88 W 18th Ave,40.00266349,-83.01109553
+Newman and Wolfrom Laboratory of Chemistry,100 W 18th Ave,40.0023758,-83.01136588
+Eighteenth Ave 209 W,209 W 18th Ave,40.00154113,-83.01416752
+Mathematics Tower,231 W 18th Ave,40.00150997,-83.01442906
+Mathematics Building,231 W 18th Ave,40.00147664,-83.01475734
+Cockins Hall,1958 Neil Ave,40.00124804,-83.01501866
+Dulles Hall,230 Annie & John Glenn Ave,40.00110502,-83.01440883
+Denney Hall,164 Annie & John Glenn Ave,40.00130993,-83.01252836
+Stillman Hall,1947 College Rd,40.00186513,-83.01099502
+Scott Laboratory,201 W 19th Ave,40.00231227,-83.01417566
+Caldwell Laboratory,2024 Neil Ave,40.00243311,-83.01503371
+Journalism Building,242 W 18th Ave,40.00199533,-83.01504486
+Hitchcock Hall,2070 Neil Ave,40.00357404,-83.01528456
+Bolz Hall,2036 Neil Ave Mall,40.00310156,-83.01502321
+Parking Garage - Northwest,271 Ives Dr,40.00295087,-83.01618113
+Central Service Building,2003 Millikin Rd,40.00180119,-83.01661558
+McCracken Power Plant,2001 Millikin Rd,40.00115169,-83.0166511
 Non-OSU,,,
-Bus Shelter 606 - Siebert Hall,184 W 11th Ave,"39.9955575680","-83.0119679429"
-Bus Shelter 410 - Eleventh Ave Garage,229 W 11th Ave,"39.9953948701","-83.0123088586"
-Bus Shelter 59 - Arps Hall,1990 College Rd,"40.0027177356","-83.0105755631"
-Weigel Hall,1866 College Rd,"40.000686","-83.0098319"
-Timashev Family Music Building,1900 College Rd,"40.001015898286","-83.010059111684"
-Ramseyer Hall,29 W Woodruff Ave,"40.00330585","-83.00963518"
-Arps Hall,1945 N High St,"40.00193109","-83.00946551"
-Blackwell Inn,2110 Tuttle Park Pl,"40.0048292","-83.01660658"
-Fisher Hall,2100 Neil Ave,"40.0049168","-83.01604067"
-Mason Hall,250 W Woodruff Ave,"40.00439826","-83.01546758"
-Schoenbaum Hall,210 W Woodruff Ave,"40.00432859","-83.01475293"
-Mendoza House,190 W Woodruff Ave,"40.00429995","-83.01418056"
-Scott House,160 W Woodruff Ave,"40.00438504","-83.01338547"
-Drackett Tower,191 W Lane Ave,"40.00553097","-83.01355031"
-Blackburn House,136 W Woodruff Ave,"40.00411991","-83.01256046"
-Haverfield House,112 W Woodruff Ave,"40.00410134","-83.01163725"
-Raney House,33 W Lane Ave,"40.00547485","-83.01002933"
-Bowen House,2125 N High St,"40.00536354","-83.00942096"
-Busch House,2115 N High St,"40.00475441","-83.00929663"
-Halloran House,60 W Woodruff Ave,"40.00457447","-83.0103805"
-Houck House,61 W Lane Ave,"40.00521286","-83.01110256"
-Jones Tower,123 W Lane Ave,"40.00534754","-83.01205943"
-Page Hall,1810 College Rd,"39.99915767","-83.00963725"
-Sullivant Hall,1813 N High St,"39.99945284","-83.00874701"
-Parking Garage - Ohio Union North,1780 College Rd,"39.99888119","-83.00893335"
-Parking Garage - Ohio Union South,1759 N High St,"39.99835062","-83.0088335"
-Ohio Union,1739 N High St,"39.99765973","-83.00864174"
-Drinko Hall,55 W 12th Ave,"39.99610527","-83.00827268"
-Baker Hall,"93, 113, & 129 W 12th Ave","39.99640032","-83.01033479"
-Smith-Steeb Hall,80 W 11th Ave,"39.99578145","-83.00948664"
-Park-Stradley Hall,120 W 11th Ave,"39.99583142","-83.01070492"
-Starling Loving Hall,320 W 10th Ave,"39.9949322","-83.01602227"
-Hamilton Hall,1645 Neil Ave,"39.99500717","-83.0151473"
-Bus Shelter 41 - Mack Hall,1716 Neil Ave,"39.9958848503","-83.0146039126"
-StateHouse Highline,1494 N High St,"39.9928371943","-83.0060813342"
+Bus Shelter 606 - Siebert Hall,184 W 11th Ave,39.99555757,-83.01196794
+Bus Shelter 410 - Eleventh Ave Garage,229 W 11th Ave,39.99539487,-83.01230886
+Bus Shelter 59 - Arps Hall,1990 College Rd,40.00271774,-83.01057556
+Weigel Hall,1866 College Rd,40.000686,-83.0098319
+Timashev Family Music Building,1900 College Rd,40.0010159,-83.01005911
+Ramseyer Hall,29 W Woodruff Ave,40.00330585,-83.00963518
+Arps Hall,1945 N High St,40.00193109,-83.00946551
+Blackwell Inn,2110 Tuttle Park Pl,40.0048292,-83.01660658
+Fisher Hall,2100 Neil Ave,40.0049168,-83.01604067
+Mason Hall,250 W Woodruff Ave,40.00439826,-83.01546758
+Schoenbaum Hall,210 W Woodruff Ave,40.00432859,-83.01475293
+Mendoza House,190 W Woodruff Ave,40.00429995,-83.01418056
+Scott House,160 W Woodruff Ave,40.00438504,-83.01338547
+Drackett Tower,191 W Lane Ave,40.00553097,-83.01355031
+Blackburn House,136 W Woodruff Ave,40.00411991,-83.01256046
+Haverfield House,112 W Woodruff Ave,40.00410134,-83.01163725
+Raney House,33 W Lane Ave,40.00547485,-83.01002933
+Bowen House,2125 N High St,40.00536354,-83.00942096
+Busch House,2115 N High St,40.00475441,-83.00929663
+Halloran House,60 W Woodruff Ave,40.00457447,-83.0103805
+Houck House,61 W Lane Ave,40.00521286,-83.01110256
+Jones Tower,123 W Lane Ave,40.00534754,-83.01205943
+Page Hall,1810 College Rd,39.99915767,-83.00963725
+Sullivant Hall,1813 N High St,39.99945284,-83.00874701
+Parking Garage - Ohio Union North,1780 College Rd,39.99888119,-83.00893335
+Parking Garage - Ohio Union South,1759 N High St,39.99835062,-83.0088335
+Ohio Union,1739 N High St,39.99765973,-83.00864174
+Drinko Hall,55 W 12th Ave,39.99610527,-83.00827268
+Baker Hall,93 113 & 129 W 12th Ave,39.99640032,-83.01033479
+Smith-Steeb Hall,80 W 11th Ave,39.99578145,-83.00948664
+Park-Stradley Hall,120 W 11th Ave,39.99583142,-83.01070492
+Starling Loving Hall,320 W 10th Ave,39.9949322,-83.01602227
+Hamilton Hall,1645 Neil Ave,39.99500717,-83.0151473
+Bus Shelter 41 - Mack Hall,1716 Neil Ave,39.99588485,-83.01460391
+StateHouse Highline,1494 N High St,39.99283719,-83.00608133
 ,,,
 ,,,
-Fawcett Center for Tomorrow,2400 Olentangy River Rd,"40.01071684","-83.02088082"
-Athletic Maintenance,2402 Fred Taylor Dr,"40.01107157","-83.02623545"
-Wetland Bike Shelter,352 W Dodridge St,"40.02071982","-83.01725697"
-Athletics Outdoor Facility Support Building,2661 Defiance Dr,"40.01582278","-83.02746635"
-Maintenance Storage Shed,2661 Defiance Dr,"40.01598211","-83.02774151"
-Heffner Wetland Research and Education,352 W Dodridge St,"40.01899584","-83.01961321"
-Longaberger Alumni House,2200 Olentangy River Rd,"40.00880122","-83.02129443"
-Lawrence Tower,328 W Lane Ave,"40.00724257","-83.01858715"
-Parking Garage - W Lane Ave,322 W Lane Ave,"40.00720963","-83.01796821"
-"Lane Ave, 300 W",300 W Lane Ave,"40.00665531","-83.01771224"
-Nicklaus Museum,2355 Olentangy River Rd,"40.00985166","-83.02361309"
-4-H Center,2201 Fred Taylor Dr,"40.00789332","-83.02851216"
-Bloch Cancer Survivors Plaza,2180 Olentangy River Rd,"40.00718474","-83.02268278"
-Buckeye Village Community Center,2724 Defiance Dr,"40.0151828","-83.02576169"
-Bill Davis Baseball Stadium,650 Borror Dr,"40.00938241","-83.02649134"
-Transmitter - WOSU-FM,350 W Dodridge St,"40.01736144","-83.01991447"
-"Dodridge St, 250 W",250 W Dodridge St,"40.01672107","-83.01893882"
-Gas House 12,2410 Olentangy River Rd,"40.01145999","-83.02083438"
-Woody Hayes Athletic Center,535 Irving Schottenstein Dr,"40.01239261","-83.02438206"
-Child Care Center,725 Ackerman Rd,"40.01656862","-83.02832247"
-Schottenstein Center,555 Borror Dr,"40.00758091","-83.02513483"
-"Ackerman Rd, 610",610 Ackerman Rd,"40.01971177","-83.0282947"
-Student Academic Services,281 W Lane Ave,"40.00601254","-83.01612716"
-Field Hockey and Outdoor Tennis Office,530 Irving Schottenstein Dr,"40.01437959","-83.02314944"
-"Dodridge St, 250 W - Shop",250 W Dodridge St,"40.0180500974","-83.0190390117"
-Schumaker Complex,615 Irving Schottenstein Dr,"40.012599","-83.025498"
-Varsity Outdoor Tennis Courts Control Room,530 Irving Schottenstein Dr,"40.01433968","-83.02393266"
-Sandefur Wetland Pavilion,352 W Dodridge St,"40.02039893","-83.01978065"
-Buckeye Field,2410 Fred Taylor Dr,"40.01172144","-83.0264057"
-Ty Tucker Tennis Center,600 Irving Schottenstein Dr,"40.0139804482952","-83.0249655588177"
-Jesse Owens Memorial Stadium,2450 Fred Taylor Dr,"40.01232112","-83.02802127"
-Field Hockey Press Box,550 Irving Schottenstein Dr,"40.01498458","-83.02416469"
-Lane Meter Building,2180 Olentangy River Rd,"40.0074134","-83.02244109"
-Lacrosse Stadium,630 Irving Schottenstein Dr,"40.0140630611751","-83.0264243231944"
-Lacrosse Locker Room Building,630 Irving Schottenstein Dr,"40.0146847422306","-83.025900532427"
-Covelli Center,2640 Fred Taylor Dr,"40.013862","-83.027722"
-Northwood-High Building,2231 N High St,"40.00773186","-83.01009907"
-Longaberger Alumni House - Club Car Garage,2200 Olentangy River Rd,"40.00885004","-83.02073367"
-"Dodridge St, 95 E",95 E Dodridge St,"40.01690064","-83.00934006"
-StateHouse Lane,150 W Lane Ave,"40.00655686","-83.01350408"
-StateHouse Norwich,250 W Norwich Ave,"40.00770886","-83.01632905"
-Bus Shelter 426 - Fred Taylor Dr,2450 Fred Taylor Dr,"40.0130588824","-83.0285241194"
-Torres House,187 W Lane Ave,"40.0059512","-83.01365501"
-Houston House,97 W Lane Ave,"40.00580503","-83.01166471"
-Taylor Tower,55 W Lane Ave,"40.00568221","-83.01068714"
-Jesse Owens Recreation Center North,2151 Neil Ave,"40.00592877","-83.01503422"
-Point on Lane,264 W Lane Ave,"40.0066155315","-83.0165925931"
-Parking Garage - Gateway E,75 E 11th Ave,"39.99405868","-83.00520016"
-Gateway F - North,43-71 E 11th Ave,"39.99455295","-83.00525888"
-Gateway F - South,42-68 E 9th Ave,"39.9935652","-83.00516118"
-"Seventeenth Ave, 237 E",237 E 17th Ave,"40.00155208","-83.0018376"
-Knight House,104 E 15th Ave,"40.00023807","-83.00511826"
-Graham Elementary & Middle School,140 E 16th Ave,"40.00145877","-83.00490167"
-"Nineteenth Ave, 420 E",420 E 19th Ave,"40.003864","-82.997041"
-"Seventeenth Ave, 237 E - Shed",237 E 17th Ave,"40.00150076","-83.0019783"
+Fawcett Center for Tomorrow,2400 Olentangy River Rd,40.01071684,-83.02088082
+Athletic Maintenance,2402 Fred Taylor Dr,40.01107157,-83.02623545
+Wetland Bike Shelter,352 W Dodridge St,40.02071982,-83.01725697
+Athletics Outdoor Facility Support Building,2661 Defiance Dr,40.01582278,-83.02746635
+Maintenance Storage Shed,2661 Defiance Dr,40.01598211,-83.02774151
+Heffner Wetland Research and Education,352 W Dodridge St,40.01899584,-83.01961321
+Longaberger Alumni House,2200 Olentangy River Rd,40.00880122,-83.02129443
+Lawrence Tower,328 W Lane Ave,40.00724257,-83.01858715
+Parking Garage - W Lane Ave,322 W Lane Ave,40.00720963,-83.01796821
+Lane Ave 300 W,300 W Lane Ave,40.00665531,-83.01771224
+Nicklaus Museum,2355 Olentangy River Rd,40.00985166,-83.02361309
+4-H Center,2201 Fred Taylor Dr,40.00789332,-83.02851216
+Bloch Cancer Survivors Plaza,2180 Olentangy River Rd,40.00718474,-83.02268278
+Buckeye Village Community Center,2724 Defiance Dr,40.0151828,-83.02576169
+Bill Davis Baseball Stadium,650 Borror Dr,40.00938241,-83.02649134
+Transmitter - WOSU-FM,350 W Dodridge St,40.01736144,-83.01991447
+Dodridge St 250 W,250 W Dodridge St,40.01672107,-83.01893882
+Gas House 12,2410 Olentangy River Rd,40.01145999,-83.02083438
+Woody Hayes Athletic Center,535 Irving Schottenstein Dr,40.01239261,-83.02438206
+Child Care Center,725 Ackerman Rd,40.01656862,-83.02832247
+Schottenstein Center,555 Borror Dr,40.00758091,-83.02513483
+Ackerman Rd 610,610 Ackerman Rd,40.01971177,-83.0282947
+Student Academic Services,281 W Lane Ave,40.00601254,-83.01612716
+Field Hockey and Outdoor Tennis Office,530 Irving Schottenstein Dr,40.01437959,-83.02314944
+Dodridge St 250 W - Shop,250 W Dodridge St,40.0180501,-83.01903901
+Schumaker Complex,615 Irving Schottenstein Dr,40.012599,-83.025498
+Varsity Outdoor Tennis Courts Control Room,530 Irving Schottenstein Dr,40.01433968,-83.02393266
+Sandefur Wetland Pavilion,352 W Dodridge St,40.02039893,-83.01978065
+Buckeye Field,2410 Fred Taylor Dr,40.01172144,-83.0264057
+Ty Tucker Tennis Center,600 Irving Schottenstein Dr,40.01398045,-83.02496556
+Jesse Owens Memorial Stadium,2450 Fred Taylor Dr,40.01232112,-83.02802127
+Field Hockey Press Box,550 Irving Schottenstein Dr,40.01498458,-83.02416469
+Lane Meter Building,2180 Olentangy River Rd,40.0074134,-83.02244109
+Lacrosse Stadium,630 Irving Schottenstein Dr,40.01406306,-83.02642432
+Lacrosse Locker Room Building,630 Irving Schottenstein Dr,40.01468474,-83.02590053
+Covelli Center,2640 Fred Taylor Dr,40.013862,-83.027722
+Northwood-High Building,2231 N High St,40.00773186,-83.01009907
+Longaberger Alumni House - Club Car Garage,2200 Olentangy River Rd,40.00885004,-83.02073367
+Dodridge St 95 E,95 E Dodridge St,40.01690064,-83.00934006
+StateHouse Lane,150 W Lane Ave,40.00655686,-83.01350408
+StateHouse Norwich,250 W Norwich Ave,40.00770886,-83.01632905
+Bus Shelter 426 - Fred Taylor Dr,2450 Fred Taylor Dr,40.01305888,-83.02852412
+Torres House,187 W Lane Ave,40.0059512,-83.01365501
+Houston House,97 W Lane Ave,40.00580503,-83.01166471
+Taylor Tower,55 W Lane Ave,40.00568221,-83.01068714
+Jesse Owens Recreation Center North,2151 Neil Ave,40.00592877,-83.01503422
+Point on Lane,264 W Lane Ave,40.00661553,-83.01659259
+Parking Garage - Gateway E,75 E 11th Ave,39.99405868,-83.00520016
+Gateway F - North,43-71 E 11th Ave,39.99455295,-83.00525888
+Gateway F - South,42-68 E 9th Ave,39.9935652,-83.00516118
+Seventeenth Ave 237 E,237 E 17th Ave,40.00155208,-83.0018376
+Knight House,104 E 15th Ave,40.00023807,-83.00511826
+Graham Elementary & Middle School,140 E 16th Ave,40.00145877,-83.00490167
+Nineteenth Ave 420 E,420 E 19th Ave,40.003864,-82.997041
+Seventeenth Ave 237 E - Shed,237 E 17th Ave,40.00150076,-83.0019783

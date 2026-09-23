@@ -2,6 +2,29 @@ import java.io.File;
 import java.util.Scanner;
 
 public class App {
+    //function to calculate the distance using two points' coordinates on the earth's surface using the Haversine formula
+    public static double distanceInMiles(double lat1, double long1, double lat2, double long2) {
+        final double EARTH_RADIUS_MILES = 3959; //wiki: https://en.wikipedia.org/wiki/Earth_radius
+
+        // Convert degrees to radians
+        double latitudeDifference = Math.toRadians(lat2 - lat1);
+        double longitudeDifference = Math.toRadians(long2 - long1);
+        double latitude1 = Math.toRadians(lat1);
+        double latitude2 = Math.toRadians(lat2);
+
+        // Haversine formula wiki: https://en.wikipedia.org/wiki/Haversine_formula
+        double a = Math.pow(Math.sin(latitudeDifference / 2), 2)
+                + Math.cos(latitude1) * Math.cos(latitude2)
+                * Math.pow(Math.sin(longitudeDifference / 2), 2);
+
+        // Keep a between 0 and 1 to avoid decimal rouding problems
+        a = Math.max(0, Math.min(1, a));
+
+        double c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+
+        return EARTH_RADIUS_MILES * c;
+    }
+
     public static void main(String[] args) throws Exception {
         // Ask for the building name before searching the file
         Scanner input = new Scanner(System.in);
