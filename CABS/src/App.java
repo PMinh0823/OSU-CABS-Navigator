@@ -4,9 +4,10 @@ import java.util.Scanner;
 public class App {
     public static void main(String[] args) throws Exception {
         // Ask for the building name before searching the file
-        Scanner inputScanner = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
         System.out.print("Enter the exact building name: ");
-        String buildingName = inputScanner.nextLine();
+        String buildingName = input.nextLine();
+        input.close();
 
         //File to locate the Buildings.csv and use Scanner to read the file
         File buildingsFile = new File("../data/Buildings.csv");
