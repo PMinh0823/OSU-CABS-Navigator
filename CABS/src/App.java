@@ -30,48 +30,88 @@ public class App {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter the exact building name: ");
         String buildingName = input.nextLine();
+
+        // Ask for the bus stop name to calculate the distance from the building
+        System.out.print("Enter the exact bus stop name: ");
+        String stopName = input.nextLine();
         input.close();
 
         //File to locate the Buildings.csv and use Scanner to read the file
-        File buildingsFile = new File("../data/Buildings.csv");
+        File buildingsFile = new File("data/Buildings.csv");
         Scanner buildingsReader = new Scanner(buildingsFile);
 
         buildingsReader.nextLine(); // Skip the header row
-        boolean found = false;
+        boolean buildingFound = false;
+        double buildingLat = 0;
+        double buildingLong = 0;
 
-        // For now, assume building names and addresses do not contain commas
+        // Search for the building name in the Buildings.csv file and print the latitude and longitude if found
         while (buildingsReader.hasNextLine()) {
             String line = buildingsReader.nextLine();
             String[] columns = line.split(",", -1); //-1 means include trailing empty strings
 
-            // Compare the full building name (column 0)
+            // Compare the full building name (column 0) and retrieve the latitude and longitude (columns 2 and 3)
             if (columns[0].equals(buildingName)) {
-                System.out.println("Found it!");
-                System.out.println("Latitude: " + columns[2]);
-                System.out.println("Longitude: " + columns[3]);
-                found = true;
+                // Coordinates are the last two columns; remove CSV quotation marks.
+                String latitude = columns[columns.length - 2].replace("\"", "");
+                String longitude = columns[columns.length - 1].replace("\"", "");
+                if (latitude.isBlank() || longitude.isBlank()) { //check if either coordinate is missing
+                    break;
+                }
+                System.out.print("Found Building!");
+                System.out.println(" Latitude: " + latitude + " Longitude: " + longitude);
+                buildingLat = Double.parseDouble(latitude);
+                buildingLong = Double.parseDouble(longitude);
+                buildingFound = true;
                 break; // Stop searching after a match
             }
         }
-
-        if (!found) {
-            System.out.println("Building not found.");
+        if (!buildingFound) {
+            System.out.println("Building not found or coordinates are missing.");
         }
 
         buildingsReader.close();
 
         //File to locate the CABS_Stops.csv and use Scanner to read the file
-        File stopsFile = new File("../data/CABS_Stops.csv");
+        File stopsFile = new File("data/CABS_Stops.csv");
         Scanner stopsReader = new Scanner(stopsFile);
 
-        // //read the file line by line and print first 5 lines to the console
-        // System.out.println();
-        // for (int i = 0; i < 5 && stopsReader.hasNextLine(); i++) {
-        //     String line = stopsReader.nextLine();
-        //     System.out.println(line);
-        // }
+        stopsReader.nextLine(); // Skip the header row
+        boolean stopFound = false;
+        double stopLat = 0;
+        double stopLong = 0;
+
+        // Search for the bus stop name in the CABS_Stops.csv file and print the latitude and longitude if found
+        while (stopsReader.hasNextLine()) {
+            String line = stopsReader.nextLine();
+            String[] columns = line.split(",", -1); //-1 means include trailing empty strings
+
+            // Stop name is column 0; the final columns are latitude, then longitude.
+            if (columns[0].equals(stopName)) {
+                String latitude = columns[columns.length - 2].replace("\"", "");
+                String longitude = columns[columns.length - 1].replace("\"", "");
+                if (latitude.isBlank() || longitude.isBlank()) { //check if either coordinate is missing
+                    break;
+                }
+                System.out.print("Found Bus Stop!");
+                System.out.println(" Latitude: " + latitude + " Longitude: " + longitude);
+                stopLat = Double.parseDouble(latitude);
+                stopLong = Double.parseDouble(longitude);
+                stopFound = true;
+                break; // Stop searching after a match
+            }
+        }
+        if (!stopFound) {
+            System.out.println("Bus stop not found or coordinates are missing.");
+        }
 
         stopsReader.close();
+
+        // Only calculate and print the distance when both locations were found.
+        if (buildingFound && stopFound) {
+            double distance = distanceInMiles(buildingLat, buildingLong, stopLat, stopLong);
+            System.out.println("Distance: " + distance + " miles");
+        }
 
     }
 }
