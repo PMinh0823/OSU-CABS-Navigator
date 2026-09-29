@@ -1,4 +1,5 @@
 import java.io.File;
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class App {
@@ -31,9 +32,6 @@ public class App {
         System.out.print("Enter the exact building name: ");
         String buildingName = input.nextLine();
 
-        // Ask for the bus stop name to calculate the distance from the building
-        System.out.print("Enter the exact bus stop name: ");
-        String stopName = input.nextLine();
         input.close();
 
         //File to locate the Buildings.csv and use Scanner to read the file
@@ -66,52 +64,76 @@ public class App {
                 break; // Stop searching after a match
             }
         }
+        buildingsReader.close();
+
         if (!buildingFound) {
             System.out.println("Building not found or coordinates are missing.");
+            return; // End main because we cannot calculate distances without a building
         }
-
-        buildingsReader.close();
 
         //File to locate the CABS_Stops.csv and use Scanner to read the file
         File stopsFile = new File("data/CABS_Stops.csv");
         Scanner stopsReader = new Scanner(stopsFile);
 
         stopsReader.nextLine(); // Skip the header row
-        boolean stopFound = false;
-        double stopLat = 0;
-        double stopLong = 0;
+        // Matching positions belong together: stopNames.get(0) uses distances.get(0).
+        ArrayList<String> stopNames = new ArrayList<>();
+        ArrayList<Double> distances = new ArrayList<>();
 
-        // Search for the bus stop name in the CABS_Stops.csv file and print the latitude and longitude if found
+        // Read every stop and calculate its distance from the building.
         while (stopsReader.hasNextLine()) {
             String line = stopsReader.nextLine();
-            String[] columns = line.split(",", -1); //-1 means include trailing empty strings
+            String[] columns = line.split(",", -1);
+            String stopName = columns[0];
 
-            // Stop name is column 0; the final columns are latitude, then longitude.
-            if (columns[0].equals(stopName)) {
-                String latitude = columns[columns.length - 2].replace("\"", "");
-                String longitude = columns[columns.length - 1].replace("\"", "");
-                if (latitude.isBlank() || longitude.isBlank()) { //check if either coordinate is missing
-                    break;
-                }
-                System.out.print("Found Bus Stop!");
-                System.out.println(" Latitude: " + latitude + " Longitude: " + longitude);
-                stopLat = Double.parseDouble(latitude);
-                stopLong = Double.parseDouble(longitude);
-                stopFound = true;
-                break; // Stop searching after a match
+            // Some stops appear more than once in the CSV. Only add each name once.
+            if (stopNames.contains(stopName)) {
+                continue; // Skip this row and move to the next one
             }
-        }
-        if (!stopFound) {
-            System.out.println("Bus stop not found or coordinates are missing.");
+
+            String latitude = columns[columns.length - 2].replace("\"", "");
+            String longitude = columns[columns.length - 1].replace("\"", "");
+            if (latitude.isBlank() || longitude.isBlank()) {
+                continue;
+            }
+
+            double stopLat = Double.parseDouble(latitude);
+            double stopLong = Double.parseDouble(longitude);
+            double distance = distanceInMiles(buildingLat, buildingLong, stopLat, stopLong);
+
+            // Only keep stops that are at most half a mile away.
+            if (distance <= 0.3) {
+                stopNames.add(stopName);
+                distances.add(distance);
+            }
         }
 
         stopsReader.close();
 
-        // Only calculate and print the distance when both locations were found.
-        if (buildingFound && stopFound) {
-            double distance = distanceInMiles(buildingLat, buildingLong, stopLat, stopLong);
-            System.out.println("Distance: " + distance + " miles");
+        if (stopNames.isEmpty()) {
+            System.out.println("No bus stops found within 0.3 miles.");
+            return;
         }
 
+        System.out.println("Bus stops within 0.3 miles (nearest to furthest, straight-line distance):");
+        // Keep printing the nearest remaining stop until the list is empty.
+        for (int rank = 1; !stopNames.isEmpty(); rank++) {
+            int nearestIndex = 0;
+
+            // Find the position of the smallest distance still in the list.
+            for (int i = 1; i < distances.size(); i++) {
+                if (distances.get(i) < distances.get(nearestIndex)) {
+                    nearestIndex = i;
+                }
+            }
+
+            // %.3f prints the distance with three decimal places. %n starts a new line.
+            System.out.printf("%d. %s: %.3f miles%n",
+                    rank, stopNames.get(nearestIndex), distances.get(nearestIndex));
+
+            // Remove both items so the next search finds the next nearest stop.
+            stopNames.remove(nearestIndex);
+            distances.remove(nearestIndex);
+        }
     }
 }
