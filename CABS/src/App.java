@@ -26,6 +26,74 @@ public class App {
         return EARTH_RADIUS_MILES * c;
     }
 
+    // Print nearby stops for any building's latitude and longitude.
+    public static void findNearbyStops(double buildingLat, double buildingLong) throws Exception {
+        //File to locate the CABS_Stops.csv and use Scanner to read the file
+        File stopsFile = new File("data/CABS_Stops.csv");
+        Scanner stopsReader = new Scanner(stopsFile);
+
+        stopsReader.nextLine(); // Skip the header row
+        // Matching positions belong together: stopNames.get(0) uses distances.get(0).
+        ArrayList<String> stopNames = new ArrayList<>();
+        ArrayList<Double> distances = new ArrayList<>();
+
+        // Read every stop and calculate its distance from the building.
+        while (stopsReader.hasNextLine()) {
+            String line = stopsReader.nextLine();
+            String[] columns = line.split(",", -1);
+            String stopName = columns[0];
+
+            // Some stops appear more than once in the CSV. Only add each name once.
+            if (stopNames.contains(stopName)) {
+                continue; // Skip this row and move to the next one
+            }
+
+            String latitude = columns[columns.length - 2].replace("\"", "");
+            String longitude = columns[columns.length - 1].replace("\"", "");
+            if (latitude.isBlank() || longitude.isBlank()) {
+                continue;
+            }
+
+            double stopLat = Double.parseDouble(latitude);
+            double stopLong = Double.parseDouble(longitude);
+            double distance = distanceInMiles(buildingLat, buildingLong, stopLat, stopLong);
+
+            // Only keep stops that are at most 0.3 miles away.
+            if (distance <= 0.3) {
+                stopNames.add(stopName);
+                distances.add(distance);
+            }
+        }
+
+        stopsReader.close();
+
+        if (stopNames.isEmpty()) {
+            System.out.println("No bus stops found within 0.3 miles.");
+            return;
+        }
+
+        System.out.println("Bus stops within 0.3 miles (nearest to furthest, straight-line distance):");
+        // Keep printing the nearest remaining stop until the list is empty.
+        for (int rank = 1; !stopNames.isEmpty(); rank++) {
+            int nearestIndex = 0;
+
+            // Find the position of the smallest distance still in the list.
+            for (int i = 1; i < distances.size(); i++) {
+                if (distances.get(i) < distances.get(nearestIndex)) {
+                    nearestIndex = i;
+                }
+            }
+
+            // %.3f prints the distance with three decimal places. %n starts a new line.
+            System.out.printf("%d. %s: %.3f miles%n",
+                    rank, stopNames.get(nearestIndex), distances.get(nearestIndex));
+
+            // Remove both items so the next search finds the next nearest stop.
+            stopNames.remove(nearestIndex);
+            distances.remove(nearestIndex);
+        }
+    }
+
     public static void main(String[] args) throws Exception {
         // Ask for the building name before searching the file
         Scanner input = new Scanner(System.in);
@@ -71,69 +139,7 @@ public class App {
             return; // End main because we cannot calculate distances without a building
         }
 
-        //File to locate the CABS_Stops.csv and use Scanner to read the file
-        File stopsFile = new File("data/CABS_Stops.csv");
-        Scanner stopsReader = new Scanner(stopsFile);
-
-        stopsReader.nextLine(); // Skip the header row
-        // Matching positions belong together: stopNames.get(0) uses distances.get(0).
-        ArrayList<String> stopNames = new ArrayList<>();
-        ArrayList<Double> distances = new ArrayList<>();
-
-        // Read every stop and calculate its distance from the building.
-        while (stopsReader.hasNextLine()) {
-            String line = stopsReader.nextLine();
-            String[] columns = line.split(",", -1);
-            String stopName = columns[0];
-
-            // Some stops appear more than once in the CSV. Only add each name once.
-            if (stopNames.contains(stopName)) {
-                continue; // Skip this row and move to the next one
-            }
-
-            String latitude = columns[columns.length - 2].replace("\"", "");
-            String longitude = columns[columns.length - 1].replace("\"", "");
-            if (latitude.isBlank() || longitude.isBlank()) {
-                continue;
-            }
-
-            double stopLat = Double.parseDouble(latitude);
-            double stopLong = Double.parseDouble(longitude);
-            double distance = distanceInMiles(buildingLat, buildingLong, stopLat, stopLong);
-
-            // Only keep stops that are at most half a mile away.
-            if (distance <= 0.3) {
-                stopNames.add(stopName);
-                distances.add(distance);
-            }
-        }
-
-        stopsReader.close();
-
-        if (stopNames.isEmpty()) {
-            System.out.println("No bus stops found within 0.3 miles.");
-            return;
-        }
-
-        System.out.println("Bus stops within 0.3 miles (nearest to furthest, straight-line distance):");
-        // Keep printing the nearest remaining stop until the list is empty.
-        for (int rank = 1; !stopNames.isEmpty(); rank++) {
-            int nearestIndex = 0;
-
-            // Find the position of the smallest distance still in the list.
-            for (int i = 1; i < distances.size(); i++) {
-                if (distances.get(i) < distances.get(nearestIndex)) {
-                    nearestIndex = i;
-                }
-            }
-
-            // %.3f prints the distance with three decimal places. %n starts a new line.
-            System.out.printf("%d. %s: %.3f miles%n",
-                    rank, stopNames.get(nearestIndex), distances.get(nearestIndex));
-
-            // Remove both items so the next search finds the next nearest stop.
-            stopNames.remove(nearestIndex);
-            distances.remove(nearestIndex);
-        }
+        findNearbyStops(buildingLat, buildingLong);
     }
+
 }
