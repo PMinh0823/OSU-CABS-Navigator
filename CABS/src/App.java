@@ -26,8 +26,8 @@ public class App {
         return EARTH_RADIUS_MILES * c;
     }
 
-    // Print nearby stops for any building's latitude and longitude.
-    public static void findNearbyStops(double buildingLat, double buildingLong) throws Exception {
+    // Return nearby stop names, ordered from nearest to furthest.
+    public static ArrayList<String> findNearbyStops(double buildingLat, double buildingLong) throws Exception {
         //File to locate the CABS_Stops.csv and use Scanner to read the file
         File stopsFile = new File("data/CABS_Stops.csv");
         Scanner stopsReader = new Scanner(stopsFile);
@@ -67,14 +67,9 @@ public class App {
 
         stopsReader.close();
 
-        if (stopNames.isEmpty()) {
-            System.out.println("No bus stops found within 0.3 miles.");
-            return;
-        }
-
-        System.out.println("Bus stops within 0.3 miles (nearest to furthest, straight-line distance):");
-        // Keep printing the nearest remaining stop until the list is empty.
-        for (int rank = 1; !stopNames.isEmpty(); rank++) {
+        ArrayList<String> nearbyStops = new ArrayList<>();
+        // Save the nearest remaining stop until the working list is empty.
+        while (!stopNames.isEmpty()) {
             int nearestIndex = 0;
 
             // Find the position of the smallest distance still in the list.
@@ -84,14 +79,13 @@ public class App {
                 }
             }
 
-            // %.3f prints the distance with three decimal places. %n starts a new line.
-            System.out.printf("%d. %s: %.3f miles%n",
-                    rank, stopNames.get(nearestIndex), distances.get(nearestIndex));
+            nearbyStops.add(stopNames.get(nearestIndex));
 
             // Remove both items so the next search finds the next nearest stop.
             stopNames.remove(nearestIndex);
             distances.remove(nearestIndex);
         }
+        return nearbyStops; // An empty list means no stops are within 0.3 miles.
     }
 
     public static void main(String[] args) throws Exception {
@@ -157,11 +151,16 @@ public class App {
             return; // Only search for stops when both buildings have coordinates
         }
 
-        System.out.println("\nOrigin: " + originName);
-        findNearbyStops(originLat, originLong);
+        // Keep both lists so we can use them for route matching next.
+        ArrayList<String> originStops = findNearbyStops(originLat, originLong);
+        ArrayList<String> destinationStops = findNearbyStops(destinationLat, destinationLong);
 
-        System.out.println("\nDestination: " + destinationName);
-        findNearbyStops(destinationLat, destinationLong);
+        if (originStops.isEmpty()) {
+            System.out.println("No bus stops found within 0.3 miles of the origin.");
+        }
+        if (destinationStops.isEmpty()) {
+            System.out.println("No bus stops found within 0.3 miles of the destination.");
+        }
     }
 
 }
