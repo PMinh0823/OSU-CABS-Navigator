@@ -95,51 +95,73 @@ public class App {
     }
 
     public static void main(String[] args) throws Exception {
-        // Ask for the building name before searching the file
         Scanner input = new Scanner(System.in);
-        System.out.print("Enter the exact building name: ");
-        String buildingName = input.nextLine();
-
+        System.out.print("Enter the exact origin building name: ");
+        String originName = input.nextLine();
+        System.out.print("Enter the exact destination building name: ");
+        String destinationName = input.nextLine();
         input.close();
 
-        //File to locate the Buildings.csv and use Scanner to read the file
         File buildingsFile = new File("data/Buildings.csv");
         Scanner buildingsReader = new Scanner(buildingsFile);
-
         buildingsReader.nextLine(); // Skip the header row
-        boolean buildingFound = false;
-        double buildingLat = 0;
-        double buildingLong = 0;
 
-        // Search for the building name in the Buildings.csv file and print the latitude and longitude if found
+        // Each building needs its own coordinates and found flag.
+        boolean originFound = false;
+        boolean destinationFound = false;
+        double originLat = 0;
+        double originLong = 0;
+        double destinationLat = 0;
+        double destinationLong = 0;
+
+        // Look for both buildings while reading the file.
         while (buildingsReader.hasNextLine()) {
             String line = buildingsReader.nextLine();
-            String[] columns = line.split(",", -1); //-1 means include trailing empty strings
+            String[] columns = line.split(",", -1);
+            String buildingName = columns[0];
 
-            // Compare the full building name (column 0) and retrieve the latitude and longitude (columns 2 and 3)
-            if (columns[0].equals(buildingName)) {
-                // Coordinates are the last two columns; remove CSV quotation marks.
+            if (buildingName.equals(originName) || buildingName.equals(destinationName)) {
                 String latitude = columns[columns.length - 2].replace("\"", "");
                 String longitude = columns[columns.length - 1].replace("\"", "");
-                if (latitude.isBlank() || longitude.isBlank()) { //check if either coordinate is missing
-                    break;
+                if (latitude.isBlank() || longitude.isBlank()) {
+                    continue; // Skip buildings without coordinates
                 }
-                System.out.print("Found Building!");
-                System.out.println(" Latitude: " + latitude + " Longitude: " + longitude);
-                buildingLat = Double.parseDouble(latitude);
-                buildingLong = Double.parseDouble(longitude);
-                buildingFound = true;
-                break; // Stop searching after a match
+
+                if (buildingName.equals(originName)) {
+                    originLat = Double.parseDouble(latitude);
+                    originLong = Double.parseDouble(longitude);
+                    originFound = true;
+                }
+
+                // A separate if lets the same building be both origin and destination.
+                if (buildingName.equals(destinationName)) {
+                    destinationLat = Double.parseDouble(latitude);
+                    destinationLong = Double.parseDouble(longitude);
+                    destinationFound = true;
+                }
+            }
+
+            if (originFound && destinationFound) {
+                break; // Both buildings have been found
             }
         }
         buildingsReader.close();
 
-        if (!buildingFound) {
-            System.out.println("Building not found or coordinates are missing.");
-            return; // End main because we cannot calculate distances without a building
+        if (!originFound) {
+            System.out.println("Origin building not found or coordinates are missing.");
+        }
+        if (!destinationFound) {
+            System.out.println("Destination building not found or coordinates are missing.");
+        }
+        if (!originFound || !destinationFound) {
+            return; // Only search for stops when both buildings have coordinates
         }
 
-        findNearbyStops(buildingLat, buildingLong);
+        System.out.println("\nOrigin: " + originName);
+        findNearbyStops(originLat, originLong);
+
+        System.out.println("\nDestination: " + destinationName);
+        findNearbyStops(destinationLat, destinationLong);
     }
 
 }
