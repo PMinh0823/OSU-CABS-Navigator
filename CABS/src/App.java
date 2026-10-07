@@ -88,6 +88,53 @@ public class App {
         return nearbyStops; // An empty list means no stops are within 0.3 miles.
     }
 
+    // Find routes serving each stop list, then return the routes they share.
+    public static ArrayList<String> findSharedRoutes(ArrayList<String> originStops,
+            ArrayList<String> destinationStops) throws Exception {
+        ArrayList<String> originRoutes = new ArrayList<>();
+        ArrayList<String> destinationRoutes = new ArrayList<>();
+        ArrayList<String> sharedRoutes = new ArrayList<>();
+
+        File routesFile = new File("data/CABS_Routes.csv");
+        Scanner routesReader = new Scanner(routesFile);
+        routesReader.nextLine(); // Skip the header row
+
+        while (routesReader.hasNextLine()) {
+            String line = routesReader.nextLine();
+            String[] columns = line.split(",", -1);
+            String route = columns[0];
+            String stopName = columns[2];
+            // Column 1 is stop_order; we will use it for travel direction later.
+
+            // Add a route only once, even if it serves several nearby stops.
+            if (originStops.contains(stopName) && !originRoutes.contains(route)) {
+                originRoutes.add(route);
+            }
+            if (destinationStops.contains(stopName) && !destinationRoutes.contains(route)) {
+                destinationRoutes.add(route);
+            }
+        }
+        routesReader.close();
+
+        System.out.println("Origin routes: " + originRoutes);
+        System.out.println("Destination routes: " + destinationRoutes);
+
+        // Check which origin routes also appear in the destination routes.
+        for (int i = 0; i < originRoutes.size(); i++) {
+            String route = originRoutes.get(i);
+            if (destinationRoutes.contains(route)) {
+                sharedRoutes.add(route);
+            }
+        }
+
+        if (sharedRoutes.isEmpty()) {
+            System.out.println("No shared routes found.");
+        } else {
+            System.out.println("Shared routes: " + sharedRoutes);
+        }
+        return sharedRoutes;
+    }
+
     public static void main(String[] args) throws Exception {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter the exact origin building name: ");
@@ -161,6 +208,9 @@ public class App {
         if (destinationStops.isEmpty()) {
             System.out.println("No bus stops found within 0.3 miles of the destination.");
         }
+
+        // Save the shared routes for the next step: checking stop order.
+        ArrayList<String> sharedRoutes = findSharedRoutes(originStops, destinationStops);
     }
 
 }
