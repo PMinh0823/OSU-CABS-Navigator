@@ -3,6 +3,15 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class App {
+    // Find the CSV files when running from either the project root or CABS.
+    public static File dataFile(String name) {
+        File folder = new File("data");
+        if (!folder.isDirectory()) {
+            folder = new File("../data");
+        }
+        return new File(folder, name);
+    }
+
     //function to calculate the distance using two points' coordinates on the earth's surface using the Haversine formula
     public static double distanceInMiles(double lat1, double long1, double lat2, double long2) {
         final double EARTH_RADIUS_MILES = 3959; //wiki: https://en.wikipedia.org/wiki/Earth_radius
@@ -29,7 +38,7 @@ public class App {
     // Return nearby stop names, ordered from nearest to furthest.
     public static ArrayList<String> findNearbyStops(double buildingLat, double buildingLong) throws Exception {
         //File to locate the CABS_Stops.csv and use Scanner to read the file
-        File stopsFile = new File("data/CABS_Stops.csv");
+        File stopsFile = dataFile("CABS_Stops.csv");
         Scanner stopsReader = new Scanner(stopsFile);
 
         stopsReader.nextLine(); // Skip the header row
@@ -95,7 +104,7 @@ public class App {
         ArrayList<String> destinationRoutes = new ArrayList<>();
         ArrayList<String> sharedRoutes = new ArrayList<>();
 
-        File routesFile = new File("data/CABS_Routes.csv");
+        File routesFile = dataFile("CABS_Routes.csv");
         Scanner routesReader = new Scanner(routesFile);
         routesReader.nextLine(); // Skip the header row
 
@@ -104,7 +113,7 @@ public class App {
             String[] columns = line.split(",", -1);
             String route = columns[0];
             String stopName = columns[2];
-            // Column 1 is stop_order; we will use it for travel direction later.
+            // Column 1 is stop_order; readRouteStops uses it for travel direction.
 
             // Add a route only once, even if it serves several nearby stops.
             if (originStops.contains(stopName) && !originRoutes.contains(route)) {
@@ -135,15 +144,120 @@ public class App {
         return sharedRoutes;
     }
 
+    // Read one route's stops into the positions given by stop_order.
+    public static ArrayList<String> readRouteStops(String routeName) throws Exception {
+        ArrayList<String> routeStops = new ArrayList<>();
+        Scanner reader = new Scanner(dataFile("CABS_Routes.csv"));
+        reader.nextLine(); // Skip the header
+
+        while (reader.hasNextLine()) {
+            String[] columns = reader.nextLine().split(",", -1);
+            if (columns[0].equals(routeName)) {
+                int order = Integer.parseInt(columns[1]);
+                // Make room for this stop, even if CSV rows are out of order.
+                while (routeStops.size() < order) {
+                    routeStops.add("");
+                }
+                if (order < 1 || !routeStops.get(order - 1).isEmpty()) {
+                    reader.close();
+                    throw new Exception("Invalid or duplicate stop_order for " + routeName);
+                }
+                routeStops.set(order - 1, columns[2]);
+            }
+        }
+        reader.close();
+        if (routeStops.contains("")) {
+            throw new Exception("Missing stop_order for " + routeName);
+        }
+        return routeStops;
+    }
+
+    // Try the nearby stops in nearest-first order, then choose a bus for that pair.
+    public static void printTrip(String originName, String destinationName,
+            ArrayList<String> originStops, ArrayList<String> destinationStops,
+            ArrayList<String> sharedRoutes) throws Exception {
+        for (String boardingStop : originStops) {
+            for (String exitStop : destinationStops) {
+                if (boardingStop.equals(exitStop)) {
+                    continue; // A bus ride must start and end at different stops.
+                }
+
+                String bestRoute = "";
+                ArrayList<String> bestRouteStops = new ArrayList<>();
+                int bestBoardIndex = -1;
+                int bestExitIndex = -1;
+                int fewestStops = Integer.MAX_VALUE;
+
+                for (String route : sharedRoutes) {
+                    ArrayList<String> routeStops = readRouteStops(route);
+                    int boardIndex = routeStops.indexOf(boardingStop);
+                    int exitIndex = routeStops.indexOf(exitStop);
+                    if (boardIndex == -1 || exitIndex == -1) {
+                        continue; // This route does not serve both stops.
+                    }
+
+                    int stopsToRide = exitIndex - boardIndex;
+                    // These six CABS routes loop in the direction of stop_order.
+                    // Source: ttm.osu.edu/sites/default/files/documents/cabs-system-map.pdf
+                    boolean isLoop = route.equals("BE") || route.equals("CC") || route.equals("CLS")
+                            || route.equals("ER") || route.equals("MC") || route.equals("NWC");
+                    if (stopsToRide < 0) {
+                        if (!isLoop) {
+                            continue; // Never travel backward through a non-loop route.
+                        }
+                        // Reach the end of the list, then continue from the first stop.
+                        stopsToRide += routeStops.size();
+                    }
+
+                    if (stopsToRide < fewestStops) {
+                        bestRoute = route;
+                        bestRouteStops = routeStops;
+                        bestBoardIndex = boardIndex;
+                        bestExitIndex = exitIndex;
+                        fewestStops = stopsToRide;
+                    }
+                }
+
+                if (bestRoute.isEmpty()) {
+                    continue; // Try another pair of nearby stops.
+                }
+
+                int nextIndex = (bestBoardIndex + 1) % bestRouteStops.size();
+                System.out.println("\nOrigin: " + originName);
+                System.out.println("Destination: " + destinationName);
+                System.out.println("1. Start at " + originName + ".");
+                System.out.println("2. Walk to " + boardingStop + " bus stop.");
+                System.out.println("3. Take " + bestRoute + " toward "
+                        + bestRouteStops.get(nextIndex) + " (the next stop).");
+                System.out.println("   Ride " + fewestStops + " stop(s) after boarding.");
+
+                // Print the actual forward sequence so the direction is clear.
+                System.out.print("   Bus stops: " + boardingStop);
+                for (int step = 1; step <= fewestStops; step++) {
+                    int index = (bestBoardIndex + step) % bestRouteStops.size();
+                    System.out.print(" -> " + bestRouteStops.get(index));
+                }
+                System.out.println();
+                if (bestExitIndex < bestBoardIndex) {
+                    System.out.println("   Continue around the loop past the last listed stop.");
+                }
+                System.out.println("4. Get off at " + exitStop + " bus stop.");
+                System.out.println("5. Walk to " + destinationName + ".");
+                return; // One complete itinerary is enough for this milestone.
+            }
+        }
+        System.out.println("No valid single-route trip found between nearby stops.");
+    }
+
     public static void main(String[] args) throws Exception {
         Scanner input = new Scanner(System.in);
         System.out.print("Enter the exact origin building name: ");
-        String originName = input.nextLine();
+        String originName = input.nextLine().trim();
         System.out.print("Enter the exact destination building name: ");
-        String destinationName = input.nextLine();
+        String destinationName = input.nextLine().trim();
         input.close();
 
-        File buildingsFile = new File("data/Buildings.csv");
+        File buildingsFile = dataFile("Buildings.csv");
         Scanner buildingsReader = new Scanner(buildingsFile);
         buildingsReader.nextLine(); // Skip the header row
 
@@ -198,7 +312,12 @@ public class App {
             return; // Only search for stops when both buildings have coordinates
         }
 
-        // Keep both lists so we can use them for route matching next.
+        if (originName.equals(destinationName)) {
+            System.out.println("You are already at the destination. No bus is needed.");
+            return;
+        }
+
+        // Keep both lists for choosing the boarding and exit stops.
         ArrayList<String> originStops = findNearbyStops(originLat, originLong);
         ArrayList<String> destinationStops = findNearbyStops(destinationLat, destinationLong);
 
@@ -209,8 +328,18 @@ public class App {
             System.out.println("No bus stops found within 0.3 miles of the destination.");
         }
 
-        // Save the shared routes for the next step: checking stop order.
+        if (originStops.isEmpty() || destinationStops.isEmpty()) {
+            return;
+        }
+
         ArrayList<String> sharedRoutes = findSharedRoutes(originStops, destinationStops);
+        if (sharedRoutes.isEmpty()) {
+            return;
+        }
+        printTrip(originName, destinationName, originStops, destinationStops, sharedRoutes);
+        double directDistance = distanceInMiles(originLat, originLong, destinationLat, destinationLong);
+        System.out.printf("Straight-line distance from origin to destination: %.3f miles.%n", directDistance);
+        System.out.println("This uses static routes and approximate distances; bus arrivals are not included.");
     }
 
 }
