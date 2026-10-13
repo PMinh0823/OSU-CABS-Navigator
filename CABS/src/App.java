@@ -172,78 +172,117 @@ public class App {
         return routeStops;
     }
 
-    // Try the nearby stops in nearest-first order, then choose a bus for that pair.
+    // Return a stop's latitude and longitude, in that order.
+    public static double[] stopCoordinates(String stopName) throws Exception {
+        Scanner reader = new Scanner(dataFile("CABS_Stops.csv"));
+        reader.nextLine(); // Skip the header
+        while (reader.hasNextLine()) {
+            String[] columns = reader.nextLine().split(",", -1);
+            if (columns[0].equals(stopName)) {
+                double latitude = Double.parseDouble(columns[columns.length - 2].replace("\"", ""));
+                double longitude = Double.parseDouble(columns[columns.length - 1].replace("\"", ""));
+                reader.close();
+                return new double[] {latitude, longitude};
+            }
+        }
+        reader.close();
+        throw new Exception("Coordinates not found for bus stop: " + stopName);
+    }
+
+    // Prefer a nearby stop where the bus starts toward the exit.
+    // If every trip starts with a detour, allow those trips on the second attempt.
     public static void printTrip(String originName, String destinationName,
             ArrayList<String> originStops, ArrayList<String> destinationStops,
             ArrayList<String> sharedRoutes) throws Exception {
-        for (String boardingStop : originStops) {
-            for (String exitStop : destinationStops) {
-                if (boardingStop.equals(exitStop)) {
-                    continue; // A bus ride must start and end at different stops.
-                }
-
-                String bestRoute = "";
-                ArrayList<String> bestRouteStops = new ArrayList<>();
-                int bestBoardIndex = -1;
-                int bestExitIndex = -1;
-                int fewestStops = Integer.MAX_VALUE;
-
-                for (String route : sharedRoutes) {
-                    ArrayList<String> routeStops = readRouteStops(route);
-                    int boardIndex = routeStops.indexOf(boardingStop);
-                    int exitIndex = routeStops.indexOf(exitStop);
-                    if (boardIndex == -1 || exitIndex == -1) {
-                        continue; // This route does not serve both stops.
+        for (int attempt = 0; attempt < 2; attempt++) {
+            for (String boardingStop : originStops) {
+                for (String exitStop : destinationStops) {
+                    if (boardingStop.equals(exitStop)) {
+                        continue; // A bus ride must start and end at different stops.
                     }
 
-                    int stopsToRide = exitIndex - boardIndex;
-                    // These six CABS routes loop in the direction of stop_order.
-                    // Source: ttm.osu.edu/sites/default/files/documents/cabs-system-map.pdf
-                    boolean isLoop = route.equals("BE") || route.equals("CC") || route.equals("CLS")
-                            || route.equals("ER") || route.equals("MC") || route.equals("NWC");
-                    if (stopsToRide < 0) {
-                        if (!isLoop) {
-                            continue; // Never travel backward through a non-loop route.
+                    String bestRoute = "";
+                    ArrayList<String> bestRouteStops = new ArrayList<>();
+                    int bestBoardIndex = -1;
+                    int bestExitIndex = -1;
+                    int fewestStops = Integer.MAX_VALUE;
+                    ArrayList<String> possibleRoutes = new ArrayList<>();
+
+                    for (String route : sharedRoutes) {
+                        ArrayList<String> routeStops = readRouteStops(route);
+                        int boardIndex = routeStops.indexOf(boardingStop);
+                        int exitIndex = routeStops.indexOf(exitStop);
+                        if (boardIndex == -1 || exitIndex == -1) {
+                            continue; // This route does not serve both stops.
                         }
-                        // Reach the end of the list, then continue from the first stop.
-                        stopsToRide += routeStops.size();
+
+                        int stopsToRide = exitIndex - boardIndex;
+                        // These six CABS routes loop in the direction of stop_order.
+                        // Source: ttm.osu.edu/sites/default/files/documents/cabs-system-map.pdf
+                        boolean isLoop = route.equals("BE") || route.equals("CC") || route.equals("CLS")
+                                || route.equals("ER") || route.equals("MC") || route.equals("NWC");
+                        if (stopsToRide < 0) {
+                            if (!isLoop) {
+                                continue; // Never travel backward through a non-loop route.
+                            }
+                            // Reach the end of the list, then continue from the first stop.
+                            stopsToRide += routeStops.size();
+                        }
+
+                        // Keep every route that can travel between these exact stops.
+                        possibleRoutes.add(route + " (" + stopsToRide + " stops)");
+
+                        if (attempt == 0) {
+                            int nextIndex = (boardIndex + 1) % routeStops.size();
+                            double[] boardCoordinates = stopCoordinates(boardingStop);
+                            double[] nextCoordinates = stopCoordinates(routeStops.get(nextIndex));
+                            double[] exitCoordinates = stopCoordinates(exitStop);
+                            double boardDistance = distanceInMiles(boardCoordinates[0], boardCoordinates[1],
+                                    exitCoordinates[0], exitCoordinates[1]);
+                            double nextDistance = distanceInMiles(nextCoordinates[0], nextCoordinates[1],
+                                    exitCoordinates[0], exitCoordinates[1]);
+                            if (nextDistance >= boardDistance) {
+                                continue; // Try a stop where the bus starts toward the exit instead.
+                            }
+                        }
+
+                        if (stopsToRide < fewestStops) {
+                            bestRoute = route;
+                            bestRouteStops = routeStops;
+                            bestBoardIndex = boardIndex;
+                            bestExitIndex = exitIndex;
+                            fewestStops = stopsToRide;
+                        }
                     }
 
-                    if (stopsToRide < fewestStops) {
-                        bestRoute = route;
-                        bestRouteStops = routeStops;
-                        bestBoardIndex = boardIndex;
-                        bestExitIndex = exitIndex;
-                        fewestStops = stopsToRide;
+                    if (bestRoute.isEmpty()) {
+                        continue; // Try another pair of nearby stops.
                     }
-                }
 
-                if (bestRoute.isEmpty()) {
-                    continue; // Try another pair of nearby stops.
-                }
+                    int nextIndex = (bestBoardIndex + 1) % bestRouteStops.size();
+                    System.out.println("\nOrigin: " + originName);
+                    System.out.println("Destination: " + destinationName);
+                    System.out.println("1. Start at " + originName + ".");
+                    System.out.println("2. Walk to " + boardingStop + " bus stop.");
+                    System.out.println("   Possible routes to " + exitStop + ": " + possibleRoutes);
+                    System.out.println("3. Take " + bestRoute + " toward "
+                            + bestRouteStops.get(nextIndex) + " (the next stop).");
+                    System.out.println("   Ride " + fewestStops + " stop(s) after boarding.");
 
-                int nextIndex = (bestBoardIndex + 1) % bestRouteStops.size();
-                System.out.println("\nOrigin: " + originName);
-                System.out.println("Destination: " + destinationName);
-                System.out.println("1. Start at " + originName + ".");
-                System.out.println("2. Walk to " + boardingStop + " bus stop.");
-                System.out.println("3. Take " + bestRoute + " toward "
-                        + bestRouteStops.get(nextIndex) + " (the next stop).");
-                System.out.println("   Ride " + fewestStops + " stop(s) after boarding.");
-
-                // Print the actual forward sequence so the direction is clear.
-                System.out.print("   Bus stops: " + boardingStop);
-                for (int step = 1; step <= fewestStops; step++) {
-                    int index = (bestBoardIndex + step) % bestRouteStops.size();
-                    System.out.print(" -> " + bestRouteStops.get(index));
+                    // Print the actual forward sequence so the direction is clear.
+                    System.out.print("   Bus stops: " + boardingStop);
+                    for (int step = 1; step <= fewestStops; step++) {
+                        int index = (bestBoardIndex + step) % bestRouteStops.size();
+                        System.out.print(" -> " + bestRouteStops.get(index));
+                    }
+                    System.out.println();
+                    if (bestExitIndex < bestBoardIndex) {
+                        System.out.println("   Continue around the loop past the last listed stop.");
+                    }
+                    System.out.println("4. Get off at " + exitStop + " bus stop.");
+                    System.out.println("5. Walk to " + destinationName + ".");
+                    return; // One complete itinerary is enough for this milestone.
                 }
-                System.out.println();
-                if (bestExitIndex < bestBoardIndex) {
-                    System.out.println("   Continue around the loop past the last listed stop.");
-                }
-                System.out.println("4. Get off at " + exitStop + " bus stop.");
-                System.out.println("5. Walk to " + destinationName + ".");
-                return; // One complete itinerary is enough for this milestone.
             }
         }
         System.out.println("No valid single-route trip found between nearby stops.");
