@@ -3,6 +3,8 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class App {
+    private static final double WALKING_SPEED_MPH = 3.0;
+
     // Find the CSV files when running from either the project root or CABS.
     public static File dataFile(String name) {
         File folder = new File("data");
@@ -33,6 +35,11 @@ public class App {
         double c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 
         return EARTH_RADIUS_MILES * c;
+    }
+
+    // Estimate walking time using the same assumed pace for every walking segment.
+    public static double walkingMinutes(double distanceMiles) {
+        return distanceMiles / WALKING_SPEED_MPH * 60;
     }
 
     // Return nearby stop names, ordered from nearest to furthest.
@@ -193,7 +200,8 @@ public class App {
     // If every trip starts with a detour, allow those trips on the second attempt.
     public static void printTrip(String originName, String destinationName,
             ArrayList<String> originStops, ArrayList<String> destinationStops,
-            ArrayList<String> sharedRoutes) throws Exception {
+            ArrayList<String> sharedRoutes, double originLat, double originLong,
+            double destinationLat, double destinationLong) throws Exception {
         for (int attempt = 0; attempt < 2; attempt++) {
             for (String boardingStop : originStops) {
                 for (String exitStop : destinationStops) {
@@ -259,11 +267,22 @@ public class App {
                         continue; // Try another pair of nearby stops.
                     }
 
+                    double[] boardCoordinates = stopCoordinates(boardingStop);
+                    double[] exitCoordinates = stopCoordinates(exitStop);
+                    double walkToStop = distanceInMiles(originLat, originLong,
+                            boardCoordinates[0], boardCoordinates[1]);
+                    double walkFromStop = distanceInMiles(exitCoordinates[0], exitCoordinates[1],
+                            destinationLat, destinationLong);
+                    double totalWalking = walkToStop + walkFromStop;
+                    double directDistance = distanceInMiles(originLat, originLong,
+                            destinationLat, destinationLong);
+
                     int nextIndex = (bestBoardIndex + 1) % bestRouteStops.size();
                     System.out.println("\nOrigin: " + originName);
                     System.out.println("Destination: " + destinationName);
                     System.out.println("1. Start at " + originName + ".");
-                    System.out.println("2. Walk to " + boardingStop + " bus stop.");
+                    System.out.printf("2. Walk to %s bus stop (%.3f miles, about %.1f minutes).%n",
+                            boardingStop, walkToStop, walkingMinutes(walkToStop));
                     System.out.println("   Possible routes to " + exitStop + ": " + possibleRoutes);
                     System.out.println("3. Take " + bestRoute + " toward "
                             + bestRouteStops.get(nextIndex) + " (the next stop).");
@@ -280,7 +299,25 @@ public class App {
                         System.out.println("   Continue around the loop past the last listed stop.");
                     }
                     System.out.println("4. Get off at " + exitStop + " bus stop.");
-                    System.out.println("5. Walk to " + destinationName + ".");
+                    System.out.printf("5. Walk to %s (%.3f miles, about %.1f minutes).%n",
+                            destinationName, walkFromStop, walkingMinutes(walkFromStop));
+
+                    System.out.printf("%nTotal walking with CABS: %.3f miles (about %.1f minutes).%n",
+                            totalWalking, walkingMinutes(totalWalking));
+                    System.out.printf("Walking directly from origin to destination: %.3f miles "
+                            + "(about %.1f minutes).%n", directDistance, walkingMinutes(directDistance));
+                    double walkingSaved = directDistance - totalWalking;
+                    if (Math.abs(walkingSaved) < 0.0005) {
+                        System.out.println("Both options require about the same amount of walking.");
+                    } else if (walkingSaved > 0) {
+                        System.out.printf("Taking CABS saves %.3f miles of walking "
+                                + "(about %.1f minutes of walking).%n",
+                                walkingSaved, walkingMinutes(walkingSaved));
+                    } else {
+                        System.out.printf("Walking directly saves %.3f miles of walking "
+                                + "compared with this CABS trip (about %.1f minutes of walking).%n",
+                                -walkingSaved, walkingMinutes(-walkingSaved));
+                    }
                     return; // One complete itinerary is enough for this milestone.
                 }
             }
@@ -375,10 +412,11 @@ public class App {
         if (sharedRoutes.isEmpty()) {
             return;
         }
-        printTrip(originName, destinationName, originStops, destinationStops, sharedRoutes);
-        double directDistance = distanceInMiles(originLat, originLong, destinationLat, destinationLong);
-        System.out.printf("Straight-line distance from origin to destination: %.3f miles.%n", directDistance);
-        System.out.println("This uses static routes and approximate distances; bus arrivals are not included.");
+        printTrip(originName, destinationName, originStops, destinationStops, sharedRoutes,
+                originLat, originLong, destinationLat, destinationLong);
+        System.out.printf("Walking times assume %.1f mph and straight-line distances; "
+                + "actual walking paths may be longer.%n", WALKING_SPEED_MPH);
+        System.out.println("This uses static routes; bus ride and waiting times are not included.");
     }
 
 }
